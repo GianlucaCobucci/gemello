@@ -30,20 +30,52 @@ function recall(key, dflt) { try { return JSON.parse(localStorage.getItem(key)) 
 function $(sel, root) { return (root || document).querySelector(sel); }
 
 /* ----------------------------------------------------------------- search data */
+var TOKEN_P = /\{[^}]+\}|[a-z]+|\d+|[+\-−]\d+|[,:;.•—]/g;
+var TRIGGER = /^(when|whenever|at|if|as)$/;
+
+/* Per line: words, clause starts (a word that follows , : ; . bullet or dash, or opens the line) and
+   coreStart, the first word of the effect itself after an activation cost ("{2}, {T}:") or a trigger ("When X,"). */
 function normLines(row) {
   var name = row[ROW.name];
   var names = [name].concat(name.indexOf(" // ") > -1 ? name.split(" // ") : []);
-  var raws = [], seqs = [];
+  var raws = [], seqs = [], bounds = [], cores = [];
   row[ROW.text].split("\n").forEach(function (raw) {
     var line = raw.replace(/\([^)]*\)/g, "").trim();
     if (!line) return;
     names.forEach(function (n) {
       line = line.split(n).join("~").split(n.split(",")[0]).join("~");
     });
-    raws.push(raw);
-    seqs.push(line.toLowerCase().match(TOKEN) || []);
+    var seq = [], bnd = [], after = true, lastColon = -1, firstComma = -1;
+    (line.toLowerCase().match(TOKEN_P) || []).forEach(function (t) {
+      if (/^[,:;.•—]$/.test(t)) {
+        if (t === ":") lastColon = seq.length;
+        if (t === "," && firstComma < 0 && seq.length) firstComma = seq.length;
+        after = true;
+        return;
+      }
+      seq.push(t); bnd.push(after ? 1 : 0); after = false;
+    });
+    var core = 0;
+    if (lastColon > 0 && lastColon < seq.length) core = lastColon;
+    else if (seq.length && TRIGGER.test(seq[0]) && firstComma > 0 && firstComma < seq.length) core = firstComma;
+    if (seq.length - core < 2) core = 0;
+    raws.push(raw); seqs.push(seq); bounds.push(bnd); cores.push(core);
   });
-  return { raws: raws, seqs: seqs };
+  return { raws: raws, seqs: seqs, bounds: bounds, cores: cores };
+}
+
+var KEYWORD = new RegExp("^(flash|flying|first strike|double strike|deathtouch|haste|hexproof|indestructible|lifelink|menace|reach|trample|" +
+  "vigilance|defender|prowess|ward|cycling|[a-z]+cycling|kicker|multikicker|equip|flashback|enchant [a-z ]+|crew|embalm|eternalize|unearth|" +
+  "escape|madness|morph|megamorph|suspend|bestow|dash|echo|fabricate|miracle|ninjutsu|overload|prototype|rebound|replicate|retrace|scavenge|" +
+  "spectacle|surge|storm|cascade|convoke|delve|affinity|changeling|devoid|evolve|exalted|extort|improvise|infect|intimidate|fear|shroud|skulk|" +
+  "soulbond|undying|persist|wither|split second|partner|companion|reconfigure|channel|living weapon|toxic|training|riot|myriad|unleash|decayed)\\b");
+function keywordOnly(raw) {
+  var t = raw.replace(/\([^)]*\)/g, "").trim().toLowerCase();
+  if (!t) return true;
+  return t.split(/[,;]/).every(function (p) {
+    p = p.trim();
+    return KEYWORD.test(p) && (p.match(TOKEN_P) || []).length <= 6;
+  });
 }
 
 function tokenSet(seq) {
@@ -55,11 +87,13 @@ function tokenSet(seq) {
 function load() {
   if (DB) return Promise.resolve(DB);
   return fetch("data/cards.json").then(function (r) { return r.json(); }).then(function (d) {
-    var db = { cards: d.cards, tags: d.tags, byName: new Map(), lines: [], seqs: [], inv: new Map(), tagDf: new Map() };
+    var db = { cards: d.cards, tags: d.tags, byName: new Map(), lines: [], seqs: [], bounds: [], cores: [], inv: new Map(), tagDf: new Map() };
     d.cards.forEach(function (row, i) {
       var n = normLines(row);
       db.lines.push(n.raws);
       db.seqs.push(n.seqs);
+      db.bounds.push(n.bounds);
+      db.cores.push(n.cores);
       var key = row[ROW.name].toLowerCase();
       if (!db.byName.has(key)) db.byName.set(key, i);
       if (key.indexOf(" // ") > -1) key.split(" // ").forEach(function (p) { if (!db.byName.has(p)) db.byName.set(p, i); });
@@ -98,68 +132,114 @@ function costDistance(a, b) {
   return Math.abs(mv(pa) - mv(pb)) + 0.5 * pips;
 }
 
-/* The searched wording must open a line of the candidate unchanged; anything may follow.
-   A mana symbol right after the phrase means a bigger amount ({C}{C} is not {C}{C}{C}). */
-function opensLine(seq, phrase) {
+/* Does `phrase` start at word `at` of `seq`? A mana symbol right after it means a bigger amount
+   ({C}{C} is not {C}{C}{C}). */
+function matchAt(seq, at, phrase) {
   var n = phrase.length;
-  if (seq.length < n) return false;
-  for (var i = 0; i < n; i++) if (seq[i] !== phrase[i]) return false;
-  return !(phrase[n - 1][0] === "{" && seq.length > n && seq[n][0] === "{");
+  if (seq.length < at + n) return false;
+  for (var i = 0; i < n; i++) if (seq[at + i] !== phrase[i]) return false;
+  return !(phrase[n - 1][0] === "{" && seq.length > at + n && seq[at + n][0] === "{");
+}
+
+var TAIL = /( you don t control| you do not control| an opponent controls| that player controls| this turn| until end of turn)$/;
+var MIN_WORDS = 3;
+
+/* The effect to look for: lines of real substance only, cost/trigger prefix cut off, trailing qualifiers cut off. */
+function effectPhrases(qi, picked) {
+  var seqs = DB.seqs[qi], raws = DB.lines[qi], cores = DB.cores[qi];
+  var idx = picked.filter(function (i) { return i < seqs.length; });
+  var auto = !idx.length;
+  if (auto) {
+    idx = seqs.map(function (_, i) { return i; }).filter(function (i) { return !keywordOnly(raws[i]); });
+    if (!idx.length) idx = seqs.map(function (_, i) { return i; });
+  }
+  var phrases = idx.map(function (i) {
+    var core = seqs[i].slice(cores[i]);
+    var m = TAIL.exec(" " + core.join(" "));
+    if (m) {
+      var cut = m[0].trim().split(" ").length;
+      if (core.length - cut >= MIN_WORDS) core = core.slice(0, core.length - cut);
+    }
+    return { line: i, full: seqs[i], core: core };
+  });
+  return { auto: auto, phrases: phrases };
 }
 
 var cache = {};
 function similar(qi, picked, tagReq) {
   var key = [qi, picked.join(","), tagReq.join(",")].join("|");
   if (cache[key]) return cache[key];
-  var q = DB.cards[qi], qseqs = DB.seqs[qi];
-  var use = (picked.length ? picked : qseqs.map(function (_, i) { return i; })).filter(function (i) { return i < qseqs.length; });
-  var res = [];
-  if (use.length) {
-    var phrases = use.map(function (i) { return qseqs[i]; });
-    var qwords = phrases.reduce(function (s, p) { return s + p.length; }, 0);
-    var pool = null;
-    use.forEach(function (li) {
-      var toks = tokenSet(qseqs[li]).sort(function (a, b) {
-        return (DB.inv.get(a) || []).length - (DB.inv.get(b) || []).length;
-      });
-      if (!toks.length) return;
-      var ids = new Set(DB.inv.get(toks[0]) || []);
-      for (var k = 1; k < toks.length && ids.size; k++) {
-        var next = new Set(DB.inv.get(toks[k]) || []);
-        ids.forEach(function (x) { if (!next.has(x)) ids.delete(x); });
-      }
-      if (pool === null) pool = ids;
-      else pool.forEach(function (x) { if (!ids.has(x)) pool.delete(x); });
+  var eff = effectPhrases(qi, picked);
+  var trimmed = false, list = [];
+  for (;;) {
+    list = run(qi, eff.phrases, tagReq);
+    if (list.length) break;
+    var shrunk = false;
+    eff.phrases.forEach(function (p) {
+      if (p.core.length > MIN_WORDS) { p.core = p.core.slice(0, -1); shrunk = true; }
     });
-    var qtags = q[ROW.tags];
-    (pool || new Set()).forEach(function (ci) {
-      if (ci === qi) return;
-      var c = DB.cards[ci];
-      if (!c[ROW.legal]) return;
-      if (tagReq.length && !tagReq.every(function (t) { return c[ROW.tags].indexOf(t) > -1; })) return;
-      var cs = DB.seqs[ci], hit = [];
-      for (var p = 0; p < phrases.length; p++) {
-        var j = -1;
-        for (var k = 0; k < cs.length; k++) if (opensLine(cs[k], phrases[p])) { j = k; break; }
-        if (j < 0) return;
-        hit.push(j);
-      }
-      var total = cs.reduce(function (s, l) { return s + l.length; }, 0);
-      var extra = Math.max(0, total - qwords);
-      var shared = qtags.filter(function (t) { return c[ROW.tags].indexOf(t) > -1; })
-        .sort(function (a, b) { return DB.tagDf.get(a) - DB.tagDf.get(b); }).slice(0, 3);
-      res.push({
-        idx: ci, pct: total ? Math.round(100 * qwords / total) : 100, tier: extra === 0 ? 0 : 1,
-        dist: costDistance(q[ROW.cost], c[ROW.cost]), extra: extra, shared: shared,
-        line: DB.lines[ci][hit[0]]
-      });
-    });
+    if (!shrunk) break;
+    trimmed = true;
   }
+  return (cache[key] = { list: list, auto: eff.auto, trimmed: trimmed, phrases: eff.phrases });
+}
+
+function run(qi, phrases, tagReq) {
+  var q = DB.cards[qi], res = [];
+  if (!phrases.length) return res;
+  var pool = null;
+  phrases.forEach(function (p) {
+    var toks = tokenSet(p.core).sort(function (a, b) {
+      return (DB.inv.get(a) || []).length - (DB.inv.get(b) || []).length;
+    });
+    var ids = new Set(DB.inv.get(toks[0]) || []);
+    for (var k = 1; k < toks.length && ids.size; k++) {
+      var next = new Set(DB.inv.get(toks[k]) || []);
+      ids.forEach(function (x) { if (!next.has(x)) ids.delete(x); });
+    }
+    if (pool === null) pool = ids;
+    else pool.forEach(function (x) { if (!ids.has(x)) pool.delete(x); });
+  });
+  var qtags = q[ROW.tags];
+  pool.forEach(function (ci) {
+    if (ci === qi) return;
+    var c = DB.cards[ci];
+    if (!c[ROW.legal]) return;
+    if (tagReq.length && !tagReq.every(function (t) { return c[ROW.tags].indexOf(t) > -1; })) return;
+    var cs = DB.seqs[ci], bs = DB.bounds[ci], hit = [], words = 0;
+    var shifted = 0;
+    for (var p = 0; p < phrases.length; p++) {
+      var ph = phrases[p], found = -1, used = 0;
+      for (var k = 0; k < cs.length && found < 0; k++) {
+        if (matchAt(cs[k], 0, ph.full)) { found = k; used = ph.full.length; }
+      }
+      for (var k2 = 0; k2 < cs.length && found < 0; k2++) {
+        for (var s = 0; s + ph.core.length <= cs[k2].length; s++) {
+          if (bs[k2][s] && matchAt(cs[k2], s, ph.core)) {
+            found = k2; used = ph.core.length;
+            // the searched card has no cost/trigger prefix but this one wraps the effect in one
+            if (s > 0 && ph.core.length === ph.full.length) shifted = 1;
+            break;
+          }
+        }
+      }
+      if (found < 0) return;
+      hit.push(found); words += used;
+    }
+    var total = cs.reduce(function (n, l) { return n + l.length; }, 0);
+    var extra = Math.max(0, total - words);
+    var shared = qtags.filter(function (t) { return c[ROW.tags].indexOf(t) > -1; })
+      .sort(function (a, b) { return DB.tagDf.get(a) - DB.tagDf.get(b); }).slice(0, 3);
+    res.push({
+      idx: ci, pct: total ? Math.round(100 * words / total) : 100, tier: extra === 0 ? 0 : 1,
+      dist: costDistance(q[ROW.cost], c[ROW.cost]), extra: extra, shifted: shifted, shared: shared, line: DB.lines[ci][hit[0]]
+    });
+  });
   res.sort(function (a, b) {
-    return a.tier - b.tier || a.dist - b.dist || a.extra - b.extra ||
+    return a.tier - b.tier || a.shifted - b.shifted || a.dist - b.dist || a.extra - b.extra ||
       (DB.cards[a.idx][0] < DB.cards[b.idx][0] ? -1 : 1);
   });
-  return (cache[key] = res);
+  return res;
 }
 
 /* ---------------------------------------------------------------------- UI */
@@ -287,7 +367,7 @@ function renderSearch(db, qi, params, main) {
   document.title = "Gemelli di " + name + " - Gemello";
   var picked = (params.get("lines") || "").split(",").filter(function (x) { return /^\d+$/.test(x); }).map(Number);
   var tagReq = (params.get("tags") || "").split(",").filter(function (x) { return /^\d+$/.test(x); }).map(Number);
-  var res = similar(qi, picked, tagReq);
+  var found = similar(qi, picked, tagReq), res = found.list;
   var anchor = { usd: c[ROW.usd], age: ageYears(c[ROW.rel]) };
 
   var recent = recall("recent_searches", []).filter(function (n) { return n !== name; });
@@ -302,9 +382,9 @@ function renderSearch(db, qi, params, main) {
     '<section class="searched"><div class="frame"><img alt="' + esc(name) + '" width="488" height="680"></div>' +
     '<div class="info"><h1>' + esc(name) + ' <span>' + manaHTML(c[ROW.cost], "lg") + '</span></h1>' +
     '<p class="type-line">' + esc(cardType(c)) + '</p><p class="figures">' + figures.join("") + "</p>" +
-    '<div class="oracle"></div><div class="chips"></div><p class="hint">Clicca una riga per cercare solo quella</p></div></section>' +
+    '<div class="oracle"></div><div class="chips"></div><p class="hint">La riga in ambra è l\'effetto che cerco. Clicca una riga per sceglierla tu.</p></div></section>' +
     '<h2 class="results-title">' + res.length + " gemelli di " + esc(name) + '</h2>' +
-    '<p class="results-sub">Prima lo stesso effetto, poi le varianti. In ogni gruppo vince il costo più vicino al tuo.</p>' +
+    '<p class="results-sub"></p>' +
     '<div class="grid"></div><button class="load-more" type="button">Mostra altre 20</button>';
 
   var img = $(".searched img", main); img.src = FRONT + c[ROW.img];
@@ -313,6 +393,7 @@ function renderSearch(db, qi, params, main) {
     var d = document.createElement("div");
     d.className = "oracle-line"; d.setAttribute("role", "button"); d.tabIndex = 0;
     d.setAttribute("aria-pressed", picked.indexOf(i) > -1 ? "true" : "false");
+    if (found.auto && found.phrases.some(function (p) { return p.line === i; })) d.className += " auto";
     d.innerHTML = manaHTML(raw);
     function toggle() {
       var p = qs(), list = p.get("lines") ? p.get("lines").split(",") : [], k = list.indexOf(String(i));
@@ -338,7 +419,13 @@ function renderSearch(db, qi, params, main) {
     };
     chips.appendChild(b);
   });
-  if (!res.length) $(".results-sub", main).textContent = "Nessun gemello trovato. Prova a togliere un filtro o a scegliere solo una riga.";
+  var used = found.phrases.map(function (p) {
+    return "«" + p.core.map(function (t) { return t[0] === "{" ? t.toUpperCase() : t; }).join(" ") + "»";
+  }).join(" + ");
+  $(".results-sub", main).innerHTML = (res.length ? "Cerco l'effetto " : "Nessun gemello per l'effetto ") + manaHTML(used) +
+    (found.trimmed ? ", accorciato perché nessuna carta lo contiene intero" : "") +
+    (res.length ? ". Prima lo stesso effetto, poi le varianti. In ogni gruppo vince il costo più vicino al tuo." :
+      ". Prova a togliere un filtro o a scegliere un'altra riga.");
 
   var grid = $(".grid", main), btn = $(".load-more", main), shown = 0, lastTier = -1;
   var LABEL = ["Solo questo effetto <small>costo più vicino per primo</small>",

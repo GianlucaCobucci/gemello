@@ -16,13 +16,16 @@
   <h1>Come funziona Gemello</h1>
   <p class="lead-dark">Scrivi il nome di una carta. Gemello cerca quelle che fanno la stessa identica cosa e le ordina dalla più vicina come costo di mana. Nessuna sintassi da imparare.</p>
 
-  <h2>1. L'effetto deve restare identico</h2>
-  <p>Il testo delle regole viene diviso in righe e ripulito (testo di richiamo tolto, nome della carta sostituito). Una carta è un gemello se contiene la tua riga <b>parola per parola, all'inizio di una sua riga</b>. Quello che segue è libero, quello che modifica la frase no: <i>Counter target spell. Draw a card.</i> va bene, <i>Counter target noncreature spell.</i> no. Anche i simboli di mana contano esattamente: <code>{C}{C}</code> non è <code>{C}{C}{C}</code>.</p>
+  <h2>1. Capire l'effetto importante</h2>
+  <p>Gemello ignora le righe di sole keyword (Flash, Flying, Cycling…) e toglie il prefisso di costo o trigger: di <i>When you cycle this card, counter target activated or triggered ability you don't control.</i> cerca <b>counter target activated or triggered ability</b>. La riga che sta cercando è evidenziata in ambra, e puoi cliccare un'altra riga per scegliere tu.</p>
 
-  <h2>2. Due gruppi</h2>
+  <h2>2. L'effetto deve restare identico</h2>
+  <p>La carta candidata deve contenere quella frase <b>parola per parola</b>, all'inizio di una riga o di una proposizione. Quello che segue è libero, quello che modifica la frase no: <i>Counter target spell. Draw a card.</i> va bene, <i>Counter target noncreature spell.</i> no. Anche i simboli di mana contano esattamente: <code>{C}{C}</code> non è <code>{C}{C}{C}</code>. Se nessuna carta contiene l'effetto intero, Gemello lo accorcia una parola alla volta e te lo dice.</p>
+
+  <h2>Due gruppi</h2>
   <ul>
     <li><b>Solo questo effetto</b>: la carta non dice nient'altro.</li>
-    <li><b>Questo effetto più qualcosa in più</b>: la carta ha altro testo dopo, e accanto al costo vedi quante parole in più ha.</li>
+    <li><b>Questo effetto più qualcosa in più</b>: la carta ha altro testo, e accanto al costo vedi quante parole in più ha.</li>
   </ul>
   <p>In entrambi i gruppi vince il costo di mana più vicino al tuo; a parità, la carta con meno testo aggiunto.</p>
 

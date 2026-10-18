@@ -74,6 +74,7 @@ main{width:100%;max-width:1180px;margin:0 auto;padding:0 20px;flex:1}
 .figures{display:flex;gap:14px;font-size:13px;font-weight:600;color:var(--muted);margin:6px 0 14px}
 .oracle{margin:0 0 12px}
 .oracle-line{padding:8px 12px;border-radius:8px;cursor:pointer;border:1px solid transparent;background:var(--panel);margin-bottom:6px;max-width:560px}
+.oracle-line.auto{border-left:4px solid var(--amber)}
 .oracle-line:hover{border-color:var(--line-strong)}
 .oracle-line[aria-pressed="true"]{border-color:var(--accent);background:var(--wash)}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
