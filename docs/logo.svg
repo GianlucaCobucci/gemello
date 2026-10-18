@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Gemello">
+  <rect x="9" y="12" width="30" height="42" rx="5" transform="rotate(-9 24 33)" fill="#7c6cf0"/>
+  <rect x="25" y="10" width="30" height="42" rx="5" transform="rotate(8 40 31)" fill="#f5b942"/>
+  <path d="M33 25h14M33 32h14M33 39h9" stroke="#1a1633" stroke-width="3" stroke-linecap="round" transform="rotate(8 40 31)"/>
+</svg>
