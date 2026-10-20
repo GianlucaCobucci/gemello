@@ -7,8 +7,19 @@ Sito statico: tutta la ricerca gira nel browser, non serve un server.
 ## Regole di ricerca
 - Il tool individua l'**effetto importante** della carta: ignora le righe di sole keyword (Flash, Flying, Cycling…), toglie il prefisso di costo o trigger (`{2}{U}, Discard:` / `When you cycle this card,`) e le code qualificative (`you don't control`, `this turn`). Se nessuna carta lo contiene intero, lo accorcia di una parola alla volta e lo dice.
 - La carta candidata deve contenere quell'effetto **parola per parola**, all'inizio di una riga o di una proposizione (dopo `,` `:` `.`). Quello che segue è libero, quello che modifica la frase no (`Counter target spell.` sì, `Counter target noncreature spell.` no).
-- Due gruppi: **solo questo effetto** e **questo effetto più qualcosa in più**. In ogni gruppo si ordina per costo di mana più vicino, poi per meno testo aggiunto.
+- Tre gruppi: **solo questo effetto**, **questo effetto più qualcosa in più** (con etichetta ⚠ se segue una condizione come `unless`, `if`, `only`, e in quel caso viene dopo le aggiunte semplici) e **stesso effetto con un numero diverso** (danni, costi, carte; vengono prima i numeri più vicini). In ogni gruppo si ordina per costo di mana più vicino, poi per meno testo aggiunto.
+- "This creature", "this artifact" e il nome della carta contano come la stessa cosa.
+- La parte di testo che combacia è evidenziata nei risultati. Il link **Segnala** apre una issue GitHub già compilata.
 - La riga evidenziata in ambra è quella cercata. Cliccando un'altra riga si sceglie a mano; cliccando un tag si tengono solo i gemelli con quel tag.
+
+## Test
+`docs/engine.js` è il motore di ricerca (nessuna dipendenza dal browser). I casi corretti a mano (Nimble Obstructionist, Counterspell, Sol Ring, Lightning Bolt, Mana Leak) sono in `tests/regression.test.js`:
+
+```bash
+node tests/regression.test.js
+```
+
+Ogni correzione nuova va aggiunta lì, così non si rompe quella precedente.
 
 ## Rigenerare i dati
 `docs/data/cards.json` viene dai bulk di [Scryfall](https://scryfall.com/docs/api/bulk-data) (`oracle_cards`, `oracle_tags`, `default_cards`):

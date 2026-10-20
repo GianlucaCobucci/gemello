@@ -4,7 +4,7 @@
 var PAGE = 20;
 var SEEDS = ["Sol Ring", "Counterspell", "Lightning Bolt", "Swords to Plowshares", "Rhystic Study", "Cultivate",
   "Path to Exile", "Arcane Signet", "Birds of Paradise", "Demonic Tutor", "Cyclonic Rift", "Brainstorm"];
-var ROW = { name: 0, cost: 1, cmc: 2, img: 3, back: 4, text: 5, usd: 6, rel: 7, legal: 8, tags: 9, type: 10 };
+var ROW = Engine.ROW;
 var FRONT = "https://cards.scryfall.io/normal/front/";
 var BACK = "https://cards.scryfall.io/normal/back/";
 var TOKEN = /\{[^}]+\}|[a-z]+|\d+|[+\-−]\d+/g;
@@ -29,217 +29,31 @@ function store(key, val) { try { localStorage.setItem(key, JSON.stringify(val));
 function recall(key, dflt) { try { return JSON.parse(localStorage.getItem(key)) || dflt; } catch (e) { return dflt; } }
 function $(sel, root) { return (root || document).querySelector(sel); }
 
-/* ----------------------------------------------------------------- search data */
-var TOKEN_P = /\{[^}]+\}|[a-z]+|\d+|[+\-−]\d+|[,:;.•—]/g;
-var TRIGGER = /^(when|whenever|at|if|as)$/;
-
-/* Per line: words, clause starts (a word that follows , : ; . bullet or dash, or opens the line) and
-   coreStart, the first word of the effect itself after an activation cost ("{2}, {T}:") or a trigger ("When X,"). */
-function normLines(row) {
-  var name = row[ROW.name];
-  var names = [name].concat(name.indexOf(" // ") > -1 ? name.split(" // ") : []);
-  var raws = [], seqs = [], bounds = [], cores = [];
-  row[ROW.text].split("\n").forEach(function (raw) {
-    var line = raw.replace(/\([^)]*\)/g, "").trim();
-    if (!line) return;
-    names.forEach(function (n) {
-      line = line.split(n).join("~").split(n.split(",")[0]).join("~");
-    });
-    var seq = [], bnd = [], after = true, lastColon = -1, firstComma = -1;
-    (line.toLowerCase().match(TOKEN_P) || []).forEach(function (t) {
-      if (/^[,:;.•—]$/.test(t)) {
-        if (t === ":") lastColon = seq.length;
-        if (t === "," && firstComma < 0 && seq.length) firstComma = seq.length;
-        after = true;
-        return;
-      }
-      seq.push(t); bnd.push(after ? 1 : 0); after = false;
-    });
-    var core = 0;
-    if (lastColon > 0 && lastColon < seq.length) core = lastColon;
-    else if (seq.length && TRIGGER.test(seq[0]) && firstComma > 0 && firstComma < seq.length) core = firstComma;
-    if (seq.length - core < 2) core = 0;
-    raws.push(raw); seqs.push(seq); bounds.push(bnd); cores.push(core);
-  });
-  return { raws: raws, seqs: seqs, bounds: bounds, cores: cores };
-}
-
-var KEYWORD = new RegExp("^(flash|flying|first strike|double strike|deathtouch|haste|hexproof|indestructible|lifelink|menace|reach|trample|" +
-  "vigilance|defender|prowess|ward|cycling|[a-z]+cycling|kicker|multikicker|equip|flashback|enchant [a-z ]+|crew|embalm|eternalize|unearth|" +
-  "escape|madness|morph|megamorph|suspend|bestow|dash|echo|fabricate|miracle|ninjutsu|overload|prototype|rebound|replicate|retrace|scavenge|" +
-  "spectacle|surge|storm|cascade|convoke|delve|affinity|changeling|devoid|evolve|exalted|extort|improvise|infect|intimidate|fear|shroud|skulk|" +
-  "soulbond|undying|persist|wither|split second|partner|companion|reconfigure|channel|living weapon|toxic|training|riot|myriad|unleash|decayed)\\b");
-function keywordOnly(raw) {
-  var t = raw.replace(/\([^)]*\)/g, "").trim().toLowerCase();
-  if (!t) return true;
-  return t.split(/[,;]/).every(function (p) {
-    p = p.trim();
-    return KEYWORD.test(p) && (p.match(TOKEN_P) || []).length <= 6;
-  });
-}
-
-function tokenSet(seq) {
-  var seen = {}, out = [];
-  seq.forEach(function (t) { seen[t] = (seen[t] || 0) + 1; out.push(t + "#" + seen[t]); });
-  return out;
-}
-
+/* ------------------------------------------------------- data (engine.js does the matching) */
 function load() {
   if (DB) return Promise.resolve(DB);
   return fetch("data/cards.json").then(function (r) { return r.json(); }).then(function (d) {
-    var db = { cards: d.cards, tags: d.tags, byName: new Map(), lines: [], seqs: [], bounds: [], cores: [], inv: new Map(), tagDf: new Map() };
-    d.cards.forEach(function (row, i) {
-      var n = normLines(row);
-      db.lines.push(n.raws);
-      db.seqs.push(n.seqs);
-      db.bounds.push(n.bounds);
-      db.cores.push(n.cores);
-      var key = row[ROW.name].toLowerCase();
-      if (!db.byName.has(key)) db.byName.set(key, i);
-      if (key.indexOf(" // ") > -1) key.split(" // ").forEach(function (p) { if (!db.byName.has(p)) db.byName.set(p, i); });
-      var seen = new Set();
-      n.seqs.forEach(function (s) { tokenSet(s).forEach(function (t) { seen.add(t); }); });
-      seen.forEach(function (t) {
-        var a = db.inv.get(t);
-        if (a) a.push(i); else db.inv.set(t, [i]);
-      });
-      row[ROW.tags].forEach(function (t) { db.tagDf.set(t, (db.tagDf.get(t) || 0) + 1); });
-    });
-    DB = db;
-    return db;
+    DB = Engine.build(d);
+    return DB;
   });
 }
+function similar(qi, picked, tagReq) { return Engine.similar(DB, qi, picked, tagReq); }
 
-/* ------------------------------------------------------------------ matching */
-function costProfile(cost) {
-  var generic = 0, col = {};
-  (cost.match(/\{[^}]+\}/g) || []).forEach(function (m) {
-    var sym = m.slice(1, -1);
-    if (/^\d+$/.test(sym)) generic += parseInt(sym, 10);
-    else if (sym !== "X") {
-      var c = sym.split("/")[0].replace(/[^WUBRGC]/g, "");
-      if (c) col[c[0]] = (col[c[0]] || 0) + 1;
-    }
-  });
-  return { generic: generic, col: col };
-}
-function costDistance(a, b) {
-  var pa = costProfile(a), pb = costProfile(b);
-  function mv(p) { return p.generic + Object.keys(p.col).reduce(function (s, k) { return s + p.col[k]; }, 0); }
-  var keys = {};
-  Object.keys(pa.col).concat(Object.keys(pb.col)).forEach(function (k) { keys[k] = 1; });
-  var pips = Object.keys(keys).reduce(function (s, k) { return s + Math.abs((pa.col[k] || 0) - (pb.col[k] || 0)); }, 0);
-  return Math.abs(mv(pa) - mv(pb)) + 0.5 * pips;
-}
+function reEsc(t) { return t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); }
 
-/* Does `phrase` start at word `at` of `seq`? A mana symbol right after it means a bigger amount
-   ({C}{C} is not {C}{C}{C}). */
-function matchAt(seq, at, phrase) {
-  var n = phrase.length;
-  if (seq.length < at + n) return false;
-  for (var i = 0; i < n; i++) if (seq[at + i] !== phrase[i]) return false;
-  return !(phrase[n - 1][0] === "{" && seq.length > at + n && seq[at + n][0] === "{");
-}
-
-var TAIL = /( you don t control| you do not control| an opponent controls| that player controls| this turn| until end of turn)$/;
-var MIN_WORDS = 3;
-
-/* The effect to look for: lines of real substance only, cost/trigger prefix cut off, trailing qualifiers cut off. */
-function effectPhrases(qi, picked) {
-  var seqs = DB.seqs[qi], raws = DB.lines[qi], cores = DB.cores[qi];
-  var idx = picked.filter(function (i) { return i < seqs.length; });
-  var auto = !idx.length;
-  if (auto) {
-    idx = seqs.map(function (_, i) { return i; }).filter(function (i) { return !keywordOnly(raws[i]); });
-    if (!idx.length) idx = seqs.map(function (_, i) { return i; });
-  }
-  var phrases = idx.map(function (i) {
-    var core = seqs[i].slice(cores[i]);
-    var m = TAIL.exec(" " + core.join(" "));
-    if (m) {
-      var cut = m[0].trim().split(" ").length;
-      if (core.length - cut >= MIN_WORDS) core = core.slice(0, core.length - cut);
-    }
-    return { line: i, full: seqs[i], core: core };
-  });
-  return { auto: auto, phrases: phrases };
-}
-
-var cache = {};
-function similar(qi, picked, tagReq) {
-  var key = [qi, picked.join(","), tagReq.join(",")].join("|");
-  if (cache[key]) return cache[key];
-  var eff = effectPhrases(qi, picked);
-  var trimmed = false, list = [];
-  for (;;) {
-    list = run(qi, eff.phrases, tagReq);
-    if (list.length) break;
-    var shrunk = false;
-    eff.phrases.forEach(function (p) {
-      if (p.core.length > MIN_WORDS) { p.core = p.core.slice(0, -1); shrunk = true; }
-    });
-    if (!shrunk) break;
-    trimmed = true;
-  }
-  return (cache[key] = { list: list, auto: eff.auto, trimmed: trimmed, phrases: eff.phrases });
-}
-
-function run(qi, phrases, tagReq) {
-  var q = DB.cards[qi], res = [];
-  if (!phrases.length) return res;
-  var pool = null;
-  phrases.forEach(function (p) {
-    var toks = tokenSet(p.core).sort(function (a, b) {
-      return (DB.inv.get(a) || []).length - (DB.inv.get(b) || []).length;
-    });
-    var ids = new Set(DB.inv.get(toks[0]) || []);
-    for (var k = 1; k < toks.length && ids.size; k++) {
-      var next = new Set(DB.inv.get(toks[k]) || []);
-      ids.forEach(function (x) { if (!next.has(x)) ids.delete(x); });
-    }
-    if (pool === null) pool = ids;
-    else pool.forEach(function (x) { if (!ids.has(x)) pool.delete(x); });
-  });
-  var qtags = q[ROW.tags];
-  pool.forEach(function (ci) {
-    if (ci === qi) return;
-    var c = DB.cards[ci];
-    if (!c[ROW.legal]) return;
-    if (tagReq.length && !tagReq.every(function (t) { return c[ROW.tags].indexOf(t) > -1; })) return;
-    var cs = DB.seqs[ci], bs = DB.bounds[ci], hit = [], words = 0;
-    var shifted = 0;
-    for (var p = 0; p < phrases.length; p++) {
-      var ph = phrases[p], found = -1, used = 0;
-      for (var k = 0; k < cs.length && found < 0; k++) {
-        if (matchAt(cs[k], 0, ph.full)) { found = k; used = ph.full.length; }
-      }
-      for (var k2 = 0; k2 < cs.length && found < 0; k2++) {
-        for (var s = 0; s + ph.core.length <= cs[k2].length; s++) {
-          if (bs[k2][s] && matchAt(cs[k2], s, ph.core)) {
-            found = k2; used = ph.core.length;
-            // the searched card has no cost/trigger prefix but this one wraps the effect in one
-            if (s > 0 && ph.core.length === ph.full.length) shifted = 1;
-            break;
-          }
-        }
-      }
-      if (found < 0) return;
-      hit.push(found); words += used;
-    }
-    var total = cs.reduce(function (n, l) { return n + l.length; }, 0);
-    var extra = Math.max(0, total - words);
-    var shared = qtags.filter(function (t) { return c[ROW.tags].indexOf(t) > -1; })
-      .sort(function (a, b) { return DB.tagDf.get(a) - DB.tagDf.get(b); }).slice(0, 3);
-    res.push({
-      idx: ci, pct: total ? Math.round(100 * words / total) : 100, tier: extra === 0 ? 0 : 1,
-      dist: costDistance(q[ROW.cost], c[ROW.cost]), extra: extra, shifted: shifted, shared: shared, line: DB.lines[ci][hit[0]]
-    });
-  });
-  res.sort(function (a, b) {
-    return a.tier - b.tier || a.shifted - b.shifted || a.dist - b.dist || a.extra - b.extra ||
-      (DB.cards[a.idx][0] < DB.cards[b.idx][0] ? -1 : 1);
-  });
-  return res;
+/* Bold the part of `raw` that matched. `toks` are the candidate's own words, so the pattern is rebuilt
+   loosely: any punctuation between words, and the card's name or "this <type>" for the "~" placeholder. */
+function highlight(raw, toks, name) {
+  if (!toks || !toks.length) return manaHTML(raw);
+  var names = [name, name.split(",")[0]].concat(name.indexOf(" // ") > -1 ? name.split(" // ") : []);
+  var self = "(?:" + names.map(reEsc).join("|") +
+    "|this (?:creature|artifact|enchantment|land|permanent|card|spell|planeswalker|vehicle|equipment|aura|saga|battle|token|class|case|siege))";
+  var parts = toks.map(function (t) { return t === "~" ? self : reEsc(t); });
+  var re;
+  try { re = new RegExp((/^[a-z]/.test(toks[0]) ? "\\b" : "") + parts.join("[^A-Za-z0-9{}~]*"), "i"); } catch (e) { return manaHTML(raw); }
+  var m = re.exec(raw);
+  if (!m) return manaHTML(raw);
+  return manaHTML(raw.slice(0, m.index)) + "<mark>" + manaHTML(m[0]) + "</mark>" + manaHTML(raw.slice(m.index + m[0].length));
 }
 
 /* ---------------------------------------------------------------------- UI */
@@ -429,7 +243,8 @@ function renderSearch(db, qi, params, main) {
 
   var grid = $(".grid", main), btn = $(".load-more", main), shown = 0, lastTier = -1;
   var LABEL = ["Solo questo effetto <small>costo più vicino per primo</small>",
-    "Questo effetto più qualcosa in più <small>costo più vicino per primo</small>"];
+    "Questo effetto più qualcosa in più <small>costo più vicino per primo</small>",
+    "Stesso effetto con un numero diverso <small>numero più vicino per primo</small>"];
   function more() {
     res.slice(shown, shown + PAGE).forEach(function (r) {
       if (r.tier !== lastTier) {
@@ -459,14 +274,19 @@ function resultCard(db, r, qname, anchor) {
   }
   meta.push("<span>" + ageYears(c[ROW.rel]).toFixed(1) + " anni</span>");
   meta.push('<a href="https://scryfall.com/search?q=' + encodeURIComponent('!"' + name + '"') + '" target="_blank" rel="noopener">Scryfall ↗</a>');
+  if (r.cond) meta.push('<span class="cond" title="Dopo il tuo effetto la carta aggiunge una condizione che può indebolirlo">⚠ ' + esc(r.cond) + "</span>");
+  var issue = "https://github.com/GianlucaCobucci/gemello/issues/new?title=" +
+    encodeURIComponent("Risultato sbagliato: " + qname + " → " + name) + "&body=" +
+    encodeURIComponent("Carta cercata: " + qname + "\nRisultato: " + name + "\nGruppo: " + r.tier + "\n\nPerché non è un gemello:\n");
+  meta.push('<a href="' + issue + '" target="_blank" rel="noopener" title="Apre una segnalazione su GitHub">Segnala</a>');
   div.innerHTML =
     '<div class="frame"><a href="' + href + '" title="Cerca i gemelli di ' + esc(name) + '"><img class="card" alt="' + esc(name) + '" width="488" height="680" loading="lazy"></a>' +
     (back ? '<button type="button" class="flip">⇄ gira</button>' : "") + "</div>" +
-    '<div class="result-name"><a href="' + href + '">' + esc(name) + '</a><span class="pct" title="' + (r.tier ? "la tua frase è il " + r.pct + "% del testo di questa carta" : "nessun testo aggiuntivo") + '">' + r.pct + "%</span></div>" +
+    '<div class="result-name"><a href="' + href + '">' + esc(name) + '</a><span class="pct" title="' + (r.tier === 2 ? "stesso effetto, ma con un numero diverso dal tuo" : r.tier ? "la tua frase è il " + r.pct + "% del testo di questa carta" : "nessun testo aggiuntivo") + '">' + r.pct + "%</span></div>" +
     '<div class="cost-row">' + manaHTML(c[ROW.cost]) + '<span class="cost-diff ' + dist[1] + '">' + dist[0] + "</span>" +
     (r.tier ? '<span class="cost-diff">+' + r.extra + (r.extra > 1 ? " parole" : " parola") + "</span>" : "") + "</div>" +
     '<div class="meta">' + meta.join("") + "</div>" +
-    '<div class="match-line">' + manaHTML(r.line) + "</div>" +
+    '<div class="match-line">' + highlight(r.line, r.hl, name) + "</div>" +
     (r.shared.length ? '<div class="shared">' + r.shared.map(function (t) { return esc(db.tags[t]); }).join(", ") + "</div>" : "");
   var img = $("img.card", div); img.src = FRONT + c[ROW.img];
   if (back) {

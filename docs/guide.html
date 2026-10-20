@@ -22,12 +22,13 @@
   <h2>2. L'effetto deve restare identico</h2>
   <p>La carta candidata deve contenere quella frase <b>parola per parola</b>, all'inizio di una riga o di una proposizione. Quello che segue è libero, quello che modifica la frase no: <i>Counter target spell. Draw a card.</i> va bene, <i>Counter target noncreature spell.</i> no. Anche i simboli di mana contano esattamente: <code>{C}{C}</code> non è <code>{C}{C}{C}</code>. Se nessuna carta contiene l'effetto intero, Gemello lo accorcia una parola alla volta e te lo dice.</p>
 
-  <h2>Due gruppi</h2>
+  <h2>Tre gruppi</h2>
   <ul>
     <li><b>Solo questo effetto</b>: la carta non dice nient'altro.</li>
-    <li><b>Questo effetto più qualcosa in più</b>: la carta ha altro testo, e accanto al costo vedi quante parole in più ha.</li>
+    <li><b>Questo effetto più qualcosa in più</b>: la carta ha altro testo, e accanto al costo vedi quante parole in più ha. Se subito dopo il tuo effetto compare una condizione che lo può indebolire (<i>unless, if, except, only, instead, can't</i>), la carta ha un'etichetta ⚠ e viene dopo le aggiunte semplici.</li>
+    <li><b>Stesso effetto con un numero diverso</b>: cambiano solo danni, costi da pagare, carte pescate. Vengono prima i numeri più vicini al tuo.</li>
   </ul>
-  <p>In entrambi i gruppi vince il costo di mana più vicino al tuo; a parità, la carta con meno testo aggiunto.</p>
+  <p>In ogni gruppo vince il costo di mana più vicino al tuo; a parità, la carta con meno testo aggiunto. Nel testo di ogni risultato, la parte che combacia è evidenziata. Se un risultato è sbagliato, il link <b>Segnala</b> apre una segnalazione già compilata.</p>
 
   <h2>3. Vicinanza di costo</h2>
   <p>La distanza è la differenza di valore di mana totale, più mezzo punto per ogni simbolo colorato diverso. Costo identico significa distanza zero.</p>
@@ -35,12 +36,16 @@
   <h2>Filtrare per riga o per tag</h2>
   <p>Nella pagina di una carta puoi cliccare una riga di testo per cercare solo quella. I tag della community (da Scryfall Tagger) sono mostrati come contesto: ti dicono a che famiglia appartiene la carta.</p>
 
+  <h2>Sinonimi</h2>
+  <p>"This creature", "this artifact" e il nome della carta contano come la stessa cosa.</p>
+
   <h2>Dati</h2>
   <p>Carte, immagini e prezzi vengono da <a href="https://scryfall.com">Scryfall</a>, i tag da Scryfall Tagger. Il prezzo è quello della stampa più economica, l'età parte dalla prima stampa. Gemello è un progetto non ufficiale: non è prodotto né approvato da Wizards of the Coast.</p>
 </article>
 
 </main>
 <p class="foot">Carte, immagini e prezzi da <a href="https://scryfall.com">Scryfall</a>. Progetto non ufficiale, non prodotto né approvato da Wizards of the Coast.</p>
+<script src="engine.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
