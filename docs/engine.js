@@ -3,10 +3,11 @@
   "use strict";
 
   var ROW = { name: 0, cost: 1, cmc: 2, img: 3, back: 4, text: 5, usd: 6, rel: 7, legal: 8, tags: 9, type: 10 };
-  var TOKEN_P = /\{[^}]+\}|[a-z]+|\d+|[+\-−]\d+|[,:;.•—]/g;
+  var TOKEN_P = /~|\{[^}]+\}|[a-z]+|\d+|[+\-−]\d+|[,:;.•—]/g;
   var TRIGGER = /^(when|whenever|at|if|as)$/;
   // Oracle refers to the card itself either by name or as "this <type>": both become "~"
-  var SELF = /\bthis (creature|artifact|enchantment|land|permanent|card|spell|planeswalker|vehicle|equipment|aura|saga|battle|token|class|case|siege)\b/gi;
+  var SELF_TYPES = "creature|artifact|enchantment|land|permanent|card|spell|planeswalker|vehicle|equipment|aura|saga|battle|token|class|case|siege";
+  var SELF = new RegExp("\\bthis (" + SELF_TYPES + ")\\b", "gi");
 
   /* ------------------------------------------------------------ tokenising */
   function isNum(t) { return /^([+\-−]?\d+|\{\d+\}|\{x\}|one|two|three|four|five|six|seven|eight|nine|ten)$/.test(t); }
@@ -46,7 +47,7 @@
       var core = 0;
       if (lastColon > 0 && lastColon < seq.length) core = lastColon;
       else if (seq.length && TRIGGER.test(seq[0]) && firstComma > 0 && firstComma < seq.length) core = firstComma;
-      if (seq.length - core < 2) core = 0;
+      if (seq.length - core < 3) core = 0;   // a 2-word remainder ("sacrifice ~") is too generic to stand without its trigger
       raws.push(raw); seqs.push(seq); bounds.push(bnd); cores.push(core);
     });
     return { raws: raws, seqs: seqs, bounds: bounds, cores: cores };
@@ -70,6 +71,21 @@
     var seen = {}, out = [];
     seq.forEach(function (t) { seen[t] = (seen[t] || 0) + 1; out.push(t + "#" + seen[t]); });
     return out;
+  }
+
+  /* ------------------------------------------------------------ highlighting */
+  function reEsc(t) { return t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); }
+
+  /* Where in `raw` the words `toks` (a candidate's own, lowercased) sit: [start, end] or null.
+     Punctuation between words is loose, and "~" stands for the card's name or "this <type>". */
+  function matchSpan(raw, toks, name) {
+    if (!toks || !toks.length) return null;
+    var names = [name, name.split(",")[0]].concat(name.indexOf(" // ") > -1 ? name.split(" // ") : []);
+    var self = "(?:" + names.map(reEsc).join("|") + "|this (?:" + SELF_TYPES + "))";
+    var parts = toks.map(function (t) { return t === "~" ? self : reEsc(t); });
+    var m;
+    try { m = new RegExp((/^[a-z]/.test(toks[0]) ? "\\b" : "") + parts.join("[^A-Za-z0-9{}~]*"), "i").exec(raw); } catch (e) { return null; }
+    return m ? [m.index, m.index + m[0].length] : null;
   }
 
   /* ----------------------------------------------------------------- index */
@@ -169,18 +185,29 @@
     var key = [qi, picked.join(","), tagReq.join(",")].join("|");
     if (db.cache[key]) return db.cache[key];
     var eff = effectPhrases(db, qi, picked);
-    var trimmed = false, list = [];
-    for (;;) {
-      list = run(db, qi, eff.phrases, tagReq);
-      if (list.length) break;
+    var list = run(db, qi, eff.phrases, tagReq), fallback = false, trimmed = false;
+
+    // nothing has every line: search the single line that has twins and the fewest of them (the most specific)
+    if (!list.length && eff.auto && eff.phrases.length > 1) {
+      var best = null;
+      eff.phrases.forEach(function (p) {
+        var l = run(db, qi, [p], tagReq);
+        if (l.length && (!best || l.length < best.list.length)) best = { phrase: p, list: l };
+      });
+      if (best) { eff.phrases = [best.phrase]; list = best.list; fallback = true; }
+    }
+
+    // still nothing: shorten the effect one word at a time
+    while (!list.length) {
       var shrunk = false;
       eff.phrases.forEach(function (p) {
         if (p.core.length > MIN_WORDS) { p.core = p.core.slice(0, -1); shrunk = true; }
       });
       if (!shrunk) break;
       trimmed = true;
+      list = run(db, qi, eff.phrases, tagReq);
     }
-    return (db.cache[key] = { list: list, auto: eff.auto, trimmed: trimmed, phrases: eff.phrases });
+    return (db.cache[key] = { list: list, auto: eff.auto, trimmed: trimmed, fallback: fallback, phrases: eff.phrases });
   }
 
   /* tiers: 0 only this effect, 1 this effect plus something, 2 same effect with a different number */
@@ -274,7 +301,7 @@
     return res;
   }
 
-  var api = { ROW: ROW, build: build, similar: similar, normLines: normLines, keywordOnly: keywordOnly, costDistance: costDistance, isNum: isNum };
+  var api = { ROW: ROW, build: build, similar: similar, matchSpan: matchSpan, normLines: normLines, keywordOnly: keywordOnly, costDistance: costDistance, isNum: isNum };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.Engine = api;
 })(typeof window !== "undefined" ? window : this);

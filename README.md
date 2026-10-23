@@ -5,7 +5,7 @@ Trova il gemello di ogni carta Magic: scrivi una carta e vedi quelle che fanno l
 Sito statico: tutta la ricerca gira nel browser, non serve un server.
 
 ## Regole di ricerca
-- Il tool individua l'**effetto importante** della carta: ignora le righe di sole keyword (Flash, Flying, Cycling…), toglie il prefisso di costo o trigger (`{2}{U}, Discard:` / `When you cycle this card,`) e le code qualificative (`you don't control`, `this turn`). Se nessuna carta lo contiene intero, lo accorcia di una parola alla volta e lo dice.
+- Il tool individua l'**effetto importante** della carta: ignora le righe di sole keyword (Flash, Flying, Cycling…), toglie il prefisso di costo o trigger (`{2}{U}, Discard:` / `When you cycle this card,`) e le code qualificative (`you don't control`, `this turn`). Se nessuna carta ha tutte le righe, cerca la riga più specifica che ha dei gemelli; se ancora niente, lo accorcia di una parola alla volta (minimo 3). In entrambi i casi la pagina lo dice.
 - La carta candidata deve contenere quell'effetto **parola per parola**, all'inizio di una riga o di una proposizione (dopo `,` `:` `.`). Quello che segue è libero, quello che modifica la frase no (`Counter target spell.` sì, `Counter target noncreature spell.` no).
 - Tre gruppi: **solo questo effetto**, **questo effetto più qualcosa in più** (con etichetta ⚠ se segue una condizione come `unless`, `if`, `only`, e in quel caso viene dopo le aggiunte semplici) e **stesso effetto con un numero diverso** (danni, costi, carte; vengono prima i numeri più vicini). In ogni gruppo si ordina per costo di mana più vicino, poi per meno testo aggiunto.
 - "This creature", "this artifact" e il nome della carta contano come la stessa cosa.

@@ -93,5 +93,70 @@ test("keyword-only detection", () => {
   assert.ok(!Engine.keywordOnly("Counter target spell."));
 });
 
+// ---- self reference ("~") and highlighting
+const rowOf = (name, text) => [name, "", 0, "", "", text, null, "", 1, [], ""];
+
+test("the card's own name is a word of its own ('~'), not dropped", () => {
+  const a = Engine.normLines(rowOf("Golden Egg", "When this artifact enters, draw a card."));
+  const b = Engine.normLines(rowOf("Golden Egg", "When Golden Egg enters, draw a card."));
+  assert.ok(a.seqs[0].includes("~"), "tokens: " + a.seqs[0].join(" "));
+  assert.deepStrictEqual(a.seqs, b.seqs);
+});
+
+test("highlight finds a line again when it says 'this artifact'", () => {
+  const raw = "When this artifact enters, draw a card.";
+  const toks = Engine.normLines(rowOf("Golden Egg", raw)).seqs[0];
+  const span = Engine.matchSpan(raw, toks, "Golden Egg");
+  assert.ok(span, "no span for: " + toks.join(" "));
+  assert.strictEqual(raw.slice(span[0], span[1]), raw.slice(0, -1));
+});
+
+// seeded sample of legal cards that have text, so the numbers below are repeatable
+function sample(n) {
+  let seed = 42;
+  const rnd = () => (seed = (seed * 1664525 + 1013904223) % 4294967296) / 4294967296;
+  const pool = [];
+  db.cards.forEach((c, i) => { if (c[R.legal] && db.seqs[i].length) pool.push(i); });
+  const out = [];
+  while (out.length < n) out.push(pool[Math.floor(rnd() * pool.length)]);
+  return out;
+}
+const SAMPLE = sample(300);
+
+test("highlight: at least 99% of shown results can be highlighted", () => {
+  let total = 0, failed = 0;
+  SAMPLE.slice(0, 150).forEach((qi) => {
+    Engine.similar(db, qi, [], []).list.slice(0, 20).forEach((r) => {
+      total++;
+      if (!Engine.matchSpan(r.line, r.hl, db.cards[r.idx][R.name])) failed++;
+    });
+  });
+  assert.ok(failed / total <= 0.01, failed + " of " + total + " highlights failed");
+});
+
+// ---- cards with several lines
+test("Icy Prison: no card has all three lines, so the most specific single line is searched", () => {
+  const s = search("Icy Prison");
+  assert.ok(s.rows.length > 0, "no results at all");
+  assert.strictEqual(s.found.fallback, true);
+  assert.strictEqual(s.found.phrases.length, 1);
+});
+
+test("a card whose lines all match together does not fall back", () => {
+  assert.ok(!search("Nimble Obstructionist").found.fallback);
+  assert.ok(!search("Counterspell").found.fallback);
+});
+
+test("fewer than 10% of cards are left without any twin", () => {
+  const empty = SAMPLE.filter((qi) => !Engine.similar(db, qi, [], []).list.length).length;
+  assert.ok(empty / SAMPLE.length < 0.10, empty + " of " + SAMPLE.length + " cards have no twin");
+});
+
+test("a two-word remainder after a trigger is too generic: keep the trigger (Covetous Dragon)", () => {
+  const s = search("Covetous Dragon");
+  s.found.phrases.forEach((p) => assert.ok(p.core.length >= 3, "searching only: " + p.core.join(" ")));
+  assert.ok(s.rows.length < 300, s.rows.length + " results is far too broad");
+});
+
 console.log(failed ? "\n" + failed + " test(s) failed" : "\nall tests passed");
 process.exit(failed ? 1 : 0);

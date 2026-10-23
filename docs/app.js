@@ -39,21 +39,11 @@ function load() {
 }
 function similar(qi, picked, tagReq) { return Engine.similar(DB, qi, picked, tagReq); }
 
-function reEsc(t) { return t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); }
-
-/* Bold the part of `raw` that matched. `toks` are the candidate's own words, so the pattern is rebuilt
-   loosely: any punctuation between words, and the card's name or "this <type>" for the "~" placeholder. */
+/* Bold the part of `raw` that matched (see Engine.matchSpan). */
 function highlight(raw, toks, name) {
-  if (!toks || !toks.length) return manaHTML(raw);
-  var names = [name, name.split(",")[0]].concat(name.indexOf(" // ") > -1 ? name.split(" // ") : []);
-  var self = "(?:" + names.map(reEsc).join("|") +
-    "|this (?:creature|artifact|enchantment|land|permanent|card|spell|planeswalker|vehicle|equipment|aura|saga|battle|token|class|case|siege))";
-  var parts = toks.map(function (t) { return t === "~" ? self : reEsc(t); });
-  var re;
-  try { re = new RegExp((/^[a-z]/.test(toks[0]) ? "\\b" : "") + parts.join("[^A-Za-z0-9{}~]*"), "i"); } catch (e) { return manaHTML(raw); }
-  var m = re.exec(raw);
-  if (!m) return manaHTML(raw);
-  return manaHTML(raw.slice(0, m.index)) + "<mark>" + manaHTML(m[0]) + "</mark>" + manaHTML(raw.slice(m.index + m[0].length));
+  var span = Engine.matchSpan(raw, toks, name);
+  if (!span) return manaHTML(raw);
+  return manaHTML(raw.slice(0, span[0])) + "<mark>" + manaHTML(raw.slice(span[0], span[1])) + "</mark>" + manaHTML(raw.slice(span[1]));
 }
 
 /* ---------------------------------------------------------------------- UI */
@@ -237,6 +227,7 @@ function renderSearch(db, qi, params, main) {
     return "«" + p.core.map(function (t) { return t[0] === "{" ? t.toUpperCase() : t; }).join(" ") + "»";
   }).join(" + ");
   $(".results-sub", main).innerHTML = (res.length ? "Cerco l'effetto " : "Nessun gemello per l'effetto ") + manaHTML(used) +
+    (found.fallback ? " (nessuna carta ha tutte le righe di questa: ho scelto quella più specifica che ha gemelli)" : "") +
     (found.trimmed ? ", accorciato perché nessuna carta lo contiene intero" : "") +
     (res.length ? ". Prima lo stesso effetto, poi le varianti. In ogni gruppo vince il costo più vicino al tuo." :
       ". Prova a togliere un filtro o a scegliere un'altra riga.");
