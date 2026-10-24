@@ -206,7 +206,7 @@ function renderSearch(db, qi, params, main, go) {
   figures.push('<span title="da quanti anni esiste (prima stampa)">' + anchor.age.toFixed(1) + " anni</span>");
 
   main.innerHTML =
-    '<section class="searched"><div class="frame"><img alt="' + esc(name) + '" width="488" height="680"></div>' +
+    '<section class="searched"><div class="frame"><img data-zoom data-zoom-w="480" alt="' + esc(name) + '" width="488" height="680"></div>' +
     '<div class="info"><h1>' + esc(name) + ' <span>' + manaHTML(c[ROW.cost], "lg") + '</span></h1>' +
     '<p class="type-line">' + esc(cardType(c)) + '</p><p class="figures">' + figures.join("") + "</p>" +
     '<div class="oracle"></div><div class="chips"></div><p class="hint">La riga in ambra è l\'effetto che cerco. Clicca una riga per sceglierla tu.</p></div></section>' +
@@ -294,7 +294,7 @@ function resultCard(db, r, qname, anchor) {
     encodeURIComponent("Carta cercata: " + qname + "\nRisultato: " + name + "\nGruppo: " + r.tier + "\n\nPerché non è un gemello:\n");
   meta.push('<a href="' + issue + '" target="_blank" rel="noopener" title="Apre una segnalazione su GitHub">Segnala</a>');
   div.innerHTML =
-    '<div class="frame"><a href="' + href + '" title="Cerca i gemelli di ' + esc(name) + '"><img class="card" alt="' + esc(name) + '" width="488" height="680" loading="lazy"></a>' +
+    '<div class="frame"><img class="card" data-zoom alt="' + esc(name) + '" width="488" height="680" loading="lazy">' +
     (back ? '<button type="button" class="flip">⇄ gira</button>' : "") + "</div>" +
     '<div class="result-name"><a href="' + href + '">' + esc(name) + '</a><span class="pct" title="' + (r.tier === 2 ? "stesso effetto, ma con un numero diverso dal tuo" : r.tier ? "la tua frase è il " + r.pct + "% del testo di questa carta" : "nessun testo aggiuntivo") + '">' + r.pct + "%</span></div>" +
     '<div class="cost-row">' + manaHTML(c[ROW.cost]) + '<span class="cost-diff ' + dist[1] + '">' + dist[0] + "</span>" +
@@ -319,9 +319,9 @@ function miniTwin(db, r) {
   var c = db.cards[r.idx], name = c[ROW.name];
   var tag = r.tier === 1 ? "+" + r.extra + (r.extra > 1 ? " parole" : " parola") : TIER_SHORT[r.tier];
   var dist = r.dist === 0 ? "stesso costo" : r.dist <= 1 ? "costo quasi uguale" : "";
-  return '<div class="mini t' + r.tier + '"><a href="search.html?q=' + encodeURIComponent(name) + '" title="Cerca i gemelli di ' + esc(name) + '">' +
-    '<img src="' + SMALL + c[ROW.img] + '" alt="' + esc(name) + '" width="146" height="204" loading="lazy"></a>' +
-    '<div class="mini-name">' + esc(name) + '</div><div class="mini-cost">' + manaHTML(c[ROW.cost]) + "</div>" +
+  return '<div class="mini t' + r.tier + '">' +
+    '<img data-zoom src="' + SMALL + c[ROW.img] + '" alt="' + esc(name) + '" width="146" height="204" loading="lazy">' +
+    '<div class="mini-name"><a href="search.html?q=' + encodeURIComponent(name) + '" title="Cerca i gemelli di ' + esc(name) + '">' + esc(name) + '</a></div><div class="mini-cost">' + manaHTML(c[ROW.cost]) + "</div>" +
     '<div class="mini-meta">' + [tag, dist].filter(Boolean).map(esc).join(" · ") + (r.cond ? ' <span class="cond">⚠ ' + esc(r.cond) + "</span>" : "") + "</div></div>";
 }
 
@@ -349,7 +349,7 @@ function deckRowEl(db, row) {
   var note = row.twins.length ? "" : '<p class="deck-note">' + (db.seqs[row.idx].length ? "Nessun gemello trovato." : "Nessun testo da confrontare.") + "</p>";
   var more = row.total > row.twins.length ? '<a class="deck-more" href="search.html?q=' + encodeURIComponent(name) + '">Tutti i ' + row.total + " gemelli →</a>" : "";
   el.innerHTML =
-    '<div class="deck-card"><a href="search.html?q=' + encodeURIComponent(name) + '"><img src="' + SMALL + c[ROW.img] + '" alt="' + esc(name) + '" width="146" height="204" loading="lazy"></a>' +
+    '<div class="deck-card"><img data-zoom src="' + SMALL + c[ROW.img] + '" alt="' + esc(name) + '" width="146" height="204" loading="lazy">' +
     '<div class="deck-card-info"><b>' + esc(e.qty + "× " + name) + "</b>" + section + '<div>' + manaHTML(c[ROW.cost]) + "</div>" + more + "</div></div>" +
     '<div class="deck-twins">' + (row.twins.length ? row.twins.map(function (r) { return miniTwin(db, r); }).join("") : note) + "</div>";
   return el;
@@ -392,8 +392,61 @@ function pageDeck() {
   $("#deck-clear").onclick = function () { runId++; box.value = ""; store("deck_text", ""); out.innerHTML = ""; status.textContent = ""; box.focus(); };
 }
 
+/* ------------------------------------------------------------------- zoom */
+/* Any <img data-zoom> shows a large copy of the card next to the pointer (tap to open/close on touch). */
+function setupZoom() {
+  var box = document.createElement("div"), big = document.createElement("img");
+  box.id = "zoom"; box.setAttribute("aria-hidden", "true"); box.appendChild(big); document.body.appendChild(box);
+  var RATIO = 1.393, canHover = window.matchMedia("(hover: hover)").matches, current = null;
+
+  function open(img) {
+    current = img;
+    var want = +img.dataset.zoomW || 360;
+    var w = Math.max(160, Math.min(want, (window.innerHeight - 24) / RATIO, window.innerWidth - 24));
+    box.style.width = w + "px";
+    big.src = img.currentSrc || img.src;                       // the small copy shows at once...
+    var large = (img.currentSrc || img.src).replace(/\/(small|normal)\//, "/large/");
+    var pre = new Image();                                      // ...and is swapped when the sharp one is in
+    pre.onload = function () { if (current === img) big.src = large; };
+    pre.src = large;
+    box.classList.add("on");
+  }
+  function close() { current = null; box.classList.remove("on", "modal"); }
+  function place(e) {
+    var w = box.offsetWidth, h = w * RATIO, gap = 18;
+    var x = e.clientX + gap;
+    if (x + w > window.innerWidth - 8) x = e.clientX - gap - w;
+    box.style.left = Math.max(8, x) + "px";
+    box.style.top = Math.max(8, Math.min(e.clientY - h / 2, window.innerHeight - h - 8)) + "px";
+  }
+
+  document.addEventListener("mouseover", function (e) {
+    var img = canHover && e.target.closest && e.target.closest("img[data-zoom]");
+    if (img && img !== current) { open(img); place(e); }
+  });
+  document.addEventListener("mousemove", function (e) { if (current && canHover) place(e); });
+  document.addEventListener("mouseout", function (e) {
+    if (current && canHover && e.target === current && !(e.relatedTarget && current.contains(e.relatedTarget))) close();
+  });
+  document.addEventListener("scroll", close, { passive: true });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") close(); });
+  // touch: no hover, so a tap opens the card centred and any tap closes it
+  document.addEventListener("click", function (e) {
+    if (canHover) return;
+    if (box.classList.contains("on")) return close();
+    var img = e.target.closest && e.target.closest("img[data-zoom]");
+    if (!img) return;
+    open(img);
+    box.style.width = Math.min(window.innerWidth - 24, (window.innerHeight - 24) / RATIO, 440) + "px";
+    box.style.left = (window.innerWidth - box.offsetWidth) / 2 + "px";
+    box.style.top = Math.max(8, (window.innerHeight - box.offsetWidth * RATIO) / 2) + "px";
+    box.classList.add("modal");
+  });
+}
+
 /* ------------------------------------------------------------------- boot */
 document.addEventListener("DOMContentLoaded", function () {
+  setupZoom();
   var page = document.body.dataset.page;
   if (page === "home") pageHome();
   else if (page === "search") pageSearch();
