@@ -113,6 +113,37 @@ mark{background:#ffe9a8;color:inherit;border-radius:3px;padding:0 2px}
 .cond{color:var(--warn);background:var(--warn-bg);border-radius:999px;padding:0 8px;font-size:12px}
 .meta a{color:var(--muted)}
 
+/* deck */
+.deck-intro{padding:26px 0 6px;max-width:760px}
+.deck-intro h1{margin:0 0 6px;font-size:32px;letter-spacing:-.02em}
+.deck-intro p{color:var(--muted);margin:0 0 12px}
+#deck-text{width:100%;font:14px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;padding:12px 14px;border:1px solid var(--line-strong);border-radius:12px;background:var(--panel);color:var(--text);resize:vertical}
+.deck-actions{display:flex;align-items:center;gap:14px}
+.deck-actions .load-more{margin:14px 0}
+.link-button{background:none;border:0;padding:0;font:inherit;color:var(--accent);cursor:pointer;text-decoration:underline}
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.deck-row{display:grid;grid-template-columns:230px minmax(0,1fr);gap:18px;padding:16px 0;border-top:1px solid var(--line);align-items:start}
+.deck-card{display:flex;gap:12px;align-items:flex-start}
+.deck-card>a img{width:110px;height:auto;border-radius:6px;display:block;box-shadow:0 8px 20px -12px rgba(23,20,48,.6)}
+.deck-card-info{font-size:14px;min-width:0}
+.deck-card-info b{display:block;overflow-wrap:anywhere}
+.deck-section{display:inline-block;margin-top:3px;font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);border:1px solid var(--line-strong);border-radius:999px;padding:0 7px}
+.deck-more{display:inline-block;margin-top:6px;font-size:13px}
+.deck-note{margin:6px 0 0;color:var(--muted);font-size:13px}
+.deck-twins{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.deck-twins>.deck-note{grid-column:1/-1;align-self:center}
+.mini{min-width:0;font-size:12.5px}
+.mini>a img{width:100%;height:auto;display:block;border-radius:4.75% / 3.5%}
+.mini-name{font-weight:700;margin-top:5px;overflow-wrap:anywhere}
+.mini-cost{margin-top:2px}
+.mini-meta{color:var(--muted);font-size:12px}
+.mini.t0 .mini-meta{color:var(--ok)}
+.deck-row.unknown{opacity:.85}
+@media (max-width:820px){
+  .deck-row{grid-template-columns:1fr}
+  .deck-twins{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:132px;overflow-x:auto;padding-bottom:6px}
+}
+
 /* guide */
 .guide{max-width:720px;margin:0 auto;padding:32px 0;line-height:1.65}
 .guide h1{font-size:36px;letter-spacing:-.02em;margin:0 0 8px}

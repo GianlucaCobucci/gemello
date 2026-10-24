@@ -12,6 +12,9 @@ Sito statico: tutta la ricerca gira nel browser, non serve un server.
 - La parte di testo che combacia è evidenziata nei risultati. Il link **Segnala** apre una issue GitHub già compilata.
 - La riga evidenziata in ambra è quella cercata. Cliccando un'altra riga si sceglie a mano; cliccando un tag si tengono solo i gemelli con quel tag.
 
+## Mazzo
+`docs/deck.html`: si incolla una lista in testo (Moxfield: `1 Sol Ring`, `1x Sol Ring`, `1 Sol Ring (CMM) 301`, `*F*`, carte doppie `A // B`, intestazioni `SIDEBOARD:` / `Commander`). Ogni riga mostra la carta e i primi 5 risultati della ricerca singola. Il testo resta nel `localStorage` del browser. Parser e righe sono in `docs/engine.js` (`parseDeckList`, `findCard`, `deckRow`) e coperti dai test.
+
 ## Test
 `docs/engine.js` è il motore di ricerca (nessuna dipendenza dal browser). I casi corretti a mano (Nimble Obstructionist, Counterspell, Sol Ring, Lightning Bolt, Mana Leak) sono in `tests/regression.test.js`:
 

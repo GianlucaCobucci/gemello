@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Mazzo - Gemello</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Incolla la lista di un mazzo e vedi, accanto a ogni carta, i suoi 5 migliori gemelli.">
+<link rel="icon" type="image/svg+xml" href="logo.svg">
+<link rel="preconnect" href="https://cards.scryfall.io">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="deck">
+<a class="skip-link" href="#main">Vai al contenuto</a>
+<header class="site-header" id="site-header"></header>
+<main id="main" tabindex="-1">
+  <section class="deck-intro">
+    <h1>Mazzo</h1>
+    <p>Incolla la lista di un mazzo (da Moxfield: <i>Export</i> → testo). Accanto a ogni carta vedi i <b>5 gemelli</b> che otterresti cercandola da sola, con lo stesso ordine.</p>
+    <label for="deck-text" class="visually-hidden">Lista del mazzo</label>
+    <textarea id="deck-text" rows="10" spellcheck="false" placeholder="1 Sol Ring&#10;1 Counterspell&#10;1 Arcane Signet (CMM) 301&#10;1 Swords to Plowshares&#10;SIDEBOARD:&#10;1 Stifle"></textarea>
+    <div class="deck-actions"><button id="deck-go" class="load-more" type="button">Trova i gemelli</button><button id="deck-clear" class="link-button" type="button">Svuota</button></div>
+  </section>
+  <p id="deck-status" class="status" role="status" aria-live="polite"></p>
+  <div id="deck-out"></div>
+</main>
+<p class="foot">Carte, immagini e prezzi da <a href="https://scryfall.com">Scryfall</a>. Progetto non ufficiale, non prodotto né approvato da Wizards of the Coast.</p>
+<script src="engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

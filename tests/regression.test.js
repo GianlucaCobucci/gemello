@@ -158,5 +158,45 @@ test("a two-word remainder after a trigger is too generic: keep the trigger (Cov
   assert.ok(s.rows.length < 300, s.rows.length + " results is far too broad");
 });
 
+// ---- deck list (Moxfield plain text)
+test("deck list: quantity, set code, collector number, foil flag, curly quotes and sections are read", () => {
+  const text = [
+    "1 Sol Ring", "1x Counterspell", "4 Lightning Bolt (2XM) 129 *F*",
+    "1 Delver of Secrets // Insectile Aberration (ISD) 51", "1 Nature\u2019s Lore", "",
+    "SIDEBOARD:", "1 Stifle", "Commander", "1 Nimble Obstructionist",
+  ].join("\r\n");
+  const got = Engine.parseDeckList(text).map((e) => [e.qty, e.name, e.section]);
+  assert.deepStrictEqual(got, [
+    [1, "Sol Ring", ""], [1, "Counterspell", ""], [4, "Lightning Bolt", ""],
+    [1, "Delver of Secrets // Insectile Aberration", ""], [1, "Nature's Lore", ""],
+    [1, "Stifle", "sideboard"], [1, "Nimble Obstructionist", "commander"],
+  ]);
+});
+
+test("deck list: a name resolves whatever the case, and either half of a double-faced card", () => {
+  assert.strictEqual(Engine.findCard(db, "sol RING"), db.byName.get("sol ring"));
+  assert.notStrictEqual(Engine.findCard(db, "Delver of Secrets"), undefined);
+  assert.strictEqual(Engine.findCard(db, "Delver of Secrets"), Engine.findCard(db, "Delver of Secrets // Insectile Aberration"));
+  assert.strictEqual(Engine.findCard(db, "Not A Real Card"), undefined);
+});
+
+test("deck list: next to each card are exactly the first 5 results of the single search", () => {
+  const entries = Engine.parseDeckList("1 Counterspell\n1 Sol Ring\n1 Nimble Obstructionist\n1 Lightning Bolt");
+  entries.forEach((e) => {
+    const row = Engine.deckRow(db, e, 5);
+    const single = search(e.name).found.list.slice(0, 5).map((r) => r.idx);
+    assert.strictEqual(row.twins.length, 5, e.name + ": " + row.twins.length + " twins");
+    assert.deepStrictEqual(row.twins.map((r) => r.idx), single, e.name);
+    assert.strictEqual(row.total, search(e.name).found.list.length);
+  });
+});
+
+test("deck list: unknown names and cards without text still get a row, with no twins", () => {
+  const [forest, ghost] = Engine.parseDeckList("1 Forest\n1 Not A Real Card").map((e) => Engine.deckRow(db, e, 5));
+  assert.ok(forest.idx >= 0 && forest.twins.length === 0 && forest.total === 0);
+  assert.strictEqual(ghost.idx, -1);
+  assert.strictEqual(ghost.twins.length, 0);
+});
+
 console.log(failed ? "\n" + failed + " test(s) failed" : "\nall tests passed");
 process.exit(failed ? 1 : 0);

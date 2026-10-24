@@ -301,7 +301,49 @@
     return res;
   }
 
-  var api = { ROW: ROW, build: build, similar: similar, matchSpan: matchSpan, normLines: normLines, keywordOnly: keywordOnly, costDistance: costDistance, isNum: isNum };
+  /* ------------------------------------------------------------- deck lists */
+  var HEADER = /^(commander|companion|mainboard|main deck|main|deck|sideboard|side|maybeboard|maybe|considering|tokens?)\s*(\(\d+\))?\s*:?$/i;
+  var MAIN = { mainboard: 1, "main deck": 1, main: 1, deck: 1 };
+
+  function straight(t) { return t.replace(/[‘’ʼ]/g, "'").replace(/[“”]/g, '"'); }
+
+  /* Moxfield plain text: "1 Sol Ring", "1x Sol Ring", "4 Bolt (2XM) 129 *F*", headers like "SIDEBOARD:". */
+  function parseDeckList(text) {
+    var out = [], section = "";
+    String(text || "").split(/\r?\n/).forEach(function (raw) {
+      var line = straight(raw).trim();
+      if (!line) return;
+      var h = HEADER.exec(line);
+      if (h) { var k = h[1].toLowerCase(); section = MAIN[k] ? "" : k; return; }
+      var m = /^(\d+)\s*x?\s+(.+)$/i.exec(line);
+      var qty = m ? parseInt(m[1], 10) : 1, name = m ? m[2] : line;
+      for (var i = 0; i < 3; i++) {
+        name = name.replace(/\s*\^[^^]*\^\s*$/, "").replace(/\s+\*[A-Za-z]+\*\s*$/, "").replace(/\s+#\S+\s*$/, "")
+          .replace(/\s+\([A-Za-z0-9]{2,6}\)(?:\s+[A-Za-z0-9★\-]+)?\s*$/, "");
+      }
+      name = name.trim();
+      if (name) out.push({ qty: qty, name: name, section: section });
+    });
+    return out;
+  }
+
+  /* index of a card by name: any case, curly quotes, or just one half of a double-faced card */
+  function findCard(db, name) {
+    var key = straight(String(name)).toLowerCase().replace(/\s+/g, " ").trim();
+    var i = db.byName.get(key);
+    if (i === undefined && key.indexOf(" // ") > -1) i = db.byName.get(key.split(" // ")[0]);
+    return i;
+  }
+
+  /* what sits next to one deck card: the first n results of searching that card on its own */
+  function deckRow(db, entry, n) {
+    var idx = findCard(db, entry.name);
+    if (idx === undefined) return { entry: entry, idx: -1, twins: [], total: 0, found: null };
+    var found = similar(db, idx, [], []);
+    return { entry: entry, idx: idx, twins: found.list.slice(0, n), total: found.list.length, found: found };
+  }
+
+  var api = { ROW: ROW, build: build, similar: similar, matchSpan: matchSpan, parseDeckList: parseDeckList, findCard: findCard, deckRow: deckRow, normLines: normLines, keywordOnly: keywordOnly, costDistance: costDistance, isNum: isNum };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.Engine = api;
 })(typeof window !== "undefined" ? window : this);

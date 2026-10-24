@@ -128,7 +128,7 @@ function headerHTML(q) {
     '<img src="logo.svg" alt="" width="34" height="34"><span>Gemello</span></a>' +
     '<form class="search" autocomplete="off"><input type="text" placeholder="Cerca una carta per nome…" aria-label="Nome della carta" value="' + esc(q || "") + '">' +
     '<button type="submit">Cerca</button><div class="suggestions"></div></form>' +
-    '<nav class="nav"><a href="search.html?random=1">Carta a caso</a><a href="guide.html">Come funziona</a></nav></div>';
+    '<nav class="nav"><a href="deck.html">Mazzo</a><a href="search.html?random=1">Carta a caso</a><a href="guide.html">Come funziona</a></nav></div>';
 }
 
 /* ------------------------------------------------------------------- pages */
@@ -310,11 +310,94 @@ function resultCard(db, r, qname, anchor) {
   return div;
 }
 
+/* ------------------------------------------------------------------- deck */
+var SMALL = "https://cards.scryfall.io/small/front/";
+var DECK_MAX = 400;
+var TIER_SHORT = ["identica", "", "numero diverso"];
+
+function miniTwin(db, r) {
+  var c = db.cards[r.idx], name = c[ROW.name];
+  var tag = r.tier === 1 ? "+" + r.extra + (r.extra > 1 ? " parole" : " parola") : TIER_SHORT[r.tier];
+  var dist = r.dist === 0 ? "stesso costo" : r.dist <= 1 ? "costo quasi uguale" : "";
+  return '<div class="mini t' + r.tier + '"><a href="search.html?q=' + encodeURIComponent(name) + '" title="Cerca i gemelli di ' + esc(name) + '">' +
+    '<img src="' + SMALL + c[ROW.img] + '" alt="' + esc(name) + '" width="146" height="204" loading="lazy"></a>' +
+    '<div class="mini-name">' + esc(name) + '</div><div class="mini-cost">' + manaHTML(c[ROW.cost]) + "</div>" +
+    '<div class="mini-meta">' + [tag, dist].filter(Boolean).map(esc).join(" · ") + (r.cond ? ' <span class="cond">⚠ ' + esc(r.cond) + "</span>" : "") + "</div></div>";
+}
+
+function didYouMean(db, name) {
+  var q = name.toLowerCase(), starts = [], inside = [];
+  for (var i = 0; i < db.cards.length && starts.length < 3; i++) {
+    var l = db.cards[i][0].toLowerCase();
+    if (l.indexOf(q) === 0) starts.push(db.cards[i][0]); else if (inside.length < 3 && l.indexOf(q) > -1) inside.push(db.cards[i][0]);
+  }
+  var hits = starts.concat(inside).slice(0, 3);
+  return hits.length ? " Intendevi " + hits.map(function (n) { return "<i>" + esc(n) + "</i>"; }).join(", ") + "?" : " Controlla il nome.";
+}
+
+function deckRowEl(db, row) {
+  var e = row.entry, el = document.createElement("article");
+  el.className = "deck-row";
+  var section = e.section ? ' <span class="deck-section">' + esc(e.section) + "</span>" : "";
+  if (row.idx < 0) {
+    el.className += " unknown";
+    el.innerHTML = '<div class="deck-card"><div class="deck-card-info"><b>' + esc(e.qty + "× " + e.name) + "</b>" + section +
+      '<p class="deck-note">Carta non riconosciuta.' + didYouMean(db, e.name) + "</p></div></div>";
+    return el;
+  }
+  var c = db.cards[row.idx], name = c[ROW.name];
+  var note = row.twins.length ? "" : '<p class="deck-note">' + (db.seqs[row.idx].length ? "Nessun gemello trovato." : "Nessun testo da confrontare.") + "</p>";
+  var more = row.total > row.twins.length ? '<a class="deck-more" href="search.html?q=' + encodeURIComponent(name) + '">Tutti i ' + row.total + " gemelli →</a>" : "";
+  el.innerHTML =
+    '<div class="deck-card"><a href="search.html?q=' + encodeURIComponent(name) + '"><img src="' + SMALL + c[ROW.img] + '" alt="' + esc(name) + '" width="146" height="204" loading="lazy"></a>' +
+    '<div class="deck-card-info"><b>' + esc(e.qty + "× " + name) + "</b>" + section + '<div>' + manaHTML(c[ROW.cost]) + "</div>" + more + "</div></div>" +
+    '<div class="deck-twins">' + (row.twins.length ? row.twins.map(function (r) { return miniTwin(db, r); }).join("") : note) + "</div>";
+  return el;
+}
+
+function pageDeck() {
+  var head = $("#site-header"); head.innerHTML = headerHTML("");
+  wireForm($(".search", head));
+  var box = $("#deck-text"), out = $("#deck-out"), status = $("#deck-status"), runId = 0;
+  box.value = recall("deck_text", "");
+
+  function go() {
+    var id = ++runId, text = box.value, entries = Engine.parseDeckList(text);
+    store("deck_text", text);
+    out.innerHTML = "";
+    if (!entries.length) { status.textContent = "Incolla prima una lista di carte."; return; }
+    var cut = entries.length > DECK_MAX;
+    if (cut) entries = entries.slice(0, DECK_MAX);
+    status.textContent = "Carico le carte…";
+    load().then(function (db) {
+      var i = 0, withTwins = 0, without = 0, unknown = 0;
+      (function next() {
+        if (id !== runId) return; // a newer run replaced this one
+        var end = Math.min(i + 4, entries.length);
+        for (; i < end; i++) {
+          var row = Engine.deckRow(db, entries[i], 5);
+          if (row.idx < 0) unknown++; else if (row.twins.length) withTwins++; else without++;
+          out.appendChild(deckRowEl(db, row));
+        }
+        if (i < entries.length) { status.textContent = "Cerco i gemelli… " + i + " di " + entries.length; setTimeout(next, 0); return; }
+        status.textContent = entries.length + " righe: " + withTwins + " con gemelli, " + without + " senza" +
+          (unknown ? ", " + unknown + " non riconosciute" : "") + (cut ? ". Mostro solo le prime " + DECK_MAX + "." : ".");
+      })();
+    }, function () {
+      status.innerHTML = 'Non riesco a caricare le carte. <button class="link-button" type="button">Riprova</button>';
+      $("button", status).onclick = go;
+    });
+  }
+  $("#deck-go").onclick = go;
+  $("#deck-clear").onclick = function () { runId++; box.value = ""; store("deck_text", ""); out.innerHTML = ""; status.textContent = ""; box.focus(); };
+}
+
 /* ------------------------------------------------------------------- boot */
 document.addEventListener("DOMContentLoaded", function () {
   var page = document.body.dataset.page;
   if (page === "home") pageHome();
   else if (page === "search") pageSearch();
+  else if (page === "deck") pageDeck();
   else if (page === "guide") {
     var head = $("#site-header"); head.innerHTML = headerHTML("");
     wireForm($(".search", head));
