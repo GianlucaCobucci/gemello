@@ -30,12 +30,19 @@ function recall(key, dflt) { try { return JSON.parse(localStorage.getItem(key)) 
 function $(sel, root) { return (root || document).querySelector(sel); }
 
 /* ------------------------------------------------------- data (engine.js does the matching) */
+var loading = null;
 function load() {
   if (DB) return Promise.resolve(DB);
-  return fetch("data/cards.json").then(function (r) { return r.json(); }).then(function (d) {
-    DB = Engine.build(d);
-    return DB;
-  });
+  if (!loading) {
+    loading = fetch("data/cards.json").then(function (r) {
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      return r.json();
+    }).then(function (d) {
+      DB = Engine.build(d);
+      return DB;
+    }).catch(function (e) { loading = null; throw e; });
+  }
+  return loading;
 }
 function similar(qi, picked, tagReq) { return Engine.similar(DB, qi, picked, tagReq); }
 
@@ -88,7 +95,7 @@ function wireSuggest(input, box, pick) {
           box.appendChild(d);
         });
         box.style.display = "block"; input.setAttribute("aria-expanded", "true");
-      });
+      }).catch(hide);
     }, 120);
   });
   input.addEventListener("keydown", function (e) {
@@ -134,28 +141,44 @@ function pageHome() {
     var a = document.createElement("a");
     a.className = "chip-link"; a.href = "search.html?q=" + encodeURIComponent(n); a.textContent = n; box.appendChild(a);
   });
-  load(); // warm the index while the visitor reads
 }
 
 function pageSearch() {
-  var params = qs(), main = $("#main");
-  var q = (params.get("q") || "").trim();
-  var head = $("#site-header");
-  head.innerHTML = headerHTML(q);
+  var head = $("#site-header"), main = $("#main");
+  head.innerHTML = headerHTML((qs().get("q") || "").trim());
   wireForm($(".search", head));
-  main.innerHTML = '<p class="status" role="status">Carico le carte…</p>';
-  load().then(function (db) {
-    if (params.get("random")) {
-      var pool = [];
-      db.cards.forEach(function (c, i) { if (c[ROW.legal] && c[ROW.tags].length && db.seqs[i].length) pool.push(i); });
-      var name = db.cards[pool[Math.floor(Math.random() * pool.length)]][0];
-      history.replaceState(null, "", "search.html?q=" + encodeURIComponent(name));
-      return location.reload();
-    }
-    var qi = db.byName.get(q.toLowerCase());
-    if (qi === undefined) return notFound(db, q, main);
-    renderSearch(db, qi, params, main);
-  });
+
+  // Draw the page for the current URL. `y` keeps the scroll position when only a filter changed.
+  function show(y) {
+    var params = qs(), q = (params.get("q") || "").trim();
+    if (!DB) main.innerHTML = '<p class="status" role="status">Carico le carte…</p>';
+    load().then(function (db) {
+      if (params.get("random")) {
+        var pool = [];
+        db.cards.forEach(function (c, i) { if (c[ROW.legal] && c[ROW.tags].length && db.seqs[i].length) pool.push(i); });
+        var name = db.cards[pool[Math.floor(Math.random() * pool.length)]][0];
+        history.replaceState(null, "", "search.html?q=" + encodeURIComponent(name));
+        return show();
+      }
+      var qi = db.byName.get(q.toLowerCase());
+      if (qi === undefined) notFound(db, q, main);
+      else renderSearch(db, qi, params, main, go);
+      if (typeof y === "number") window.scrollTo(0, y);
+    }, function () {
+      main.innerHTML = '<div class="notfound"><h1>Non riesco a caricare le carte</h1>' +
+        "<p>Controlla la connessione e riprova.</p>" +
+        '<button class="load-more" type="button">Riprova</button></div>';
+      $(".load-more", main).onclick = function () { show(); };
+    });
+  }
+  // a click on a line or tag only changes the URL's filters: no page reload, the back button still works
+  function go(params) {
+    var y = window.scrollY;
+    history.pushState(null, "", "search.html?" + params.toString());
+    show(y);
+  }
+  window.addEventListener("popstate", function () { show(); });
+  show();
 }
 
 function notFound(db, q, main) {
@@ -166,7 +189,7 @@ function notFound(db, q, main) {
   document.title = "Non trovata - Gemello";
 }
 
-function renderSearch(db, qi, params, main) {
+function renderSearch(db, qi, params, main, go) {
   var c = db.cards[qi], name = c[ROW.name];
   document.title = "Gemelli di " + name + " - Gemello";
   var picked = (params.get("lines") || "").split(",").filter(function (x) { return /^\d+$/.test(x); }).map(Number);
@@ -203,7 +226,7 @@ function renderSearch(db, qi, params, main) {
       var p = qs(), list = p.get("lines") ? p.get("lines").split(",") : [], k = list.indexOf(String(i));
       if (k < 0) list.push(i); else list.splice(k, 1);
       if (list.length) p.set("lines", list.join(",")); else p.delete("lines");
-      location.search = p.toString();
+      go(p);
     }
     d.onclick = toggle;
     d.onkeydown = function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggle(); } };
@@ -219,7 +242,7 @@ function renderSearch(db, qi, params, main) {
       var p = qs(), list = p.get("tags") ? p.get("tags").split(",") : [], k = list.indexOf(String(t));
       if (k < 0) list.push(t); else list.splice(k, 1);
       if (list.length) p.set("tags", list.join(",")); else p.delete("tags");
-      location.search = p.toString();
+      go(p);
     };
     chips.appendChild(b);
   });
