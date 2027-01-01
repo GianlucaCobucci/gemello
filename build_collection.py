@@ -4,6 +4,7 @@
 
 Riconosce da solo ManaBox e Dragon Shield. Ogni carta compare una volta sola, qualunque sia il numero
 di copie o di edizioni: conta solo se c'è o no. Le carte già presenti non vengono toccate.
+Le carte segnate come proxy in ManaBox non si aggiungono: non sono possedute.
 """
 import csv, sys
 from pathlib import Path
@@ -24,7 +25,7 @@ def read(path):
     col = next((c for c in ("Card Name", "Name") if c in rows[0]), None)
     if not col:
         sys.exit(f"{path}: non è un CSV di ManaBox o Dragon Shield")
-    return [r[col].strip() for r in rows]
+    return [r[col].strip() for r in rows if r.get("Proxy") != "true"]
 
 
 def main(paths):

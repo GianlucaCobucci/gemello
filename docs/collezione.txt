@@ -7,6 +7,7 @@ Abolish
 Abomination
 Aboshan's Desire
 About Face
+Abrupt Decay
 Absolute Grace
 Absolute Law
 Absolute Virtue
@@ -51,6 +52,7 @@ Ahriman
 Air Bladder
 Air Elemental
 Airship Crash
+Akroma's Will
 Al Bhed Salvagers
 Alabaster Potion
 Alabaster Wall
@@ -162,6 +164,7 @@ Ash Barrens
 Asha's Favor
 Ashe, Princess of Dalmasca
 Ashnod's Altar
+Assassin's Trophy
 Assemble the Entmoot
 Astrologian's Planisphere
 Atalya, Samite Master
@@ -252,6 +255,7 @@ Battle-Scarred Goblin
 Battlefield Forge
 Battlefield Percher
 Battlemage's Bracers
+Baxter, Fly in the Ointment
 Beacon Behemoth
 Beast Attack
 Beast of Burden
@@ -284,6 +288,7 @@ Bilbo, Retired Burglar
 Bill Ferny, Bree Swindler
 Bill the Pony
 Binding Agony
+Biophagus
 Bird Maiden
 Birds of Paradise
 Biting-Palm Ninja
@@ -371,6 +376,7 @@ Brainstorm
 Brainsurge
 Brainwash
 Bramblewood Paragon
+Branching Evolution
 Branchloft Pathway // Boulderloft Pathway
 Brand
 Branded Brawlers
@@ -516,6 +522,7 @@ Champions of Minas Tirith
 Chance-Met Elves
 Chandra's Ignition
 Change of Heart
+Changeling Outcast
 Channel
 Chaos Shrine's Black Crystal
 Charcoal Diamond
@@ -677,6 +684,7 @@ Counterspell
 Countersquall
 Court Homunculus
 Court of Ire
+Cover of Darkness
 Covert Technician
 Coveted Jewel
 Cowl Prowler
@@ -731,6 +739,7 @@ Customs Depot
 Cut a Deal
 Cut Your Losses
 Cyan, Vengeful Samurai
+Cyclonic Rift
 Cyclopean Mummy
 Cylian Sunsinger
 Círdan the Shipwright
@@ -750,6 +759,7 @@ Dark Banishing
 Dark Confidant
 Dark Hatchling
 Dark Knight's Greatsword
+Dark Leo & Shredder
 Dark Maze
 Dark Ritual
 Dark Sphere
@@ -779,6 +789,7 @@ Deadapult
 Deadeye Navigator
 Deadly Embrace
 Deadly Insect
+Deadly Rollick
 Deafening Silence
 Dearly Departed
 Death Bomb
@@ -1477,6 +1488,7 @@ Goblin Spelunkers
 Goblin Spy
 Goblin Trenches
 Goblin War Buggy
+Godless Shrine
 Gogo, Master of Mimicry
 Gogo, Mysterious Mime
 Goham Djinn
@@ -1563,6 +1575,7 @@ Hammerhead Shark
 Hammerheim
 Haradrim Spearmaster
 Harbinger of the Seas
+Hardened Scales
 Harmattan Efreet
 Harmless Offering
 Harmonic Convergence
@@ -1608,6 +1621,7 @@ Hellspark Elemental
 Helm of Awakening
 Henge Guardian
 Henge of Ramos
+Herald of Secret Streams
 Herald's Horn
 Herd Heirloom
 Hermes, Overseer of Elpis
@@ -1615,6 +1629,7 @@ Hermetic Study
 Hero's Blade
 Hero's Heirloom
 Hero's Resolve
+Heroes in a Half Shell
 Heroic Defiance
 Heroic Intervention
 Hibernation
@@ -1700,6 +1715,7 @@ Ichneumon Druid
 Idyllic Beachfront
 Ignis Scientia
 Ignite Disorder
+Ignoble Hierarch
 Ignoble Soldier
 Il Mheg Pixie
 Ill-Gotten Gains
@@ -1732,10 +1748,12 @@ Inferno Titan
 Infiltrate
 Inflame
 Infuse
+Ingenious Infiltrator
 Ingenious Prodigy
 Inherited Envelope
 Ink-Eyes, Servant of Oni
 Inkwell Leviathan
+Innkeeper's Talent
 Innocent Blood
 Inquisition
 Inscription of Abundance
@@ -1763,6 +1781,7 @@ Ioreth of the Healing House
 Irenicus's Vile Duplication
 Iridescent Drake
 Irini Sengir
+Irma, Part-Time Mutant
 Iroh, Tea Master
 Iron Giant
 Iron Star
@@ -1786,6 +1805,7 @@ Jaded Response
 Jagged Lightning
 Jalum Tome
 Jasmine Boreal of the Seven
+Jenova, Ancient Calamity
 Jetmir's Garden
 Jeweled Torque
 Jhessian Balmgiver
@@ -1815,12 +1835,16 @@ Jungle Shrine
 Juniper Order Advocate
 Juniper Order Druid
 Kain, Traitorous Dragoon
+Kaito, Bane of Nightmares
+Kaito, Cunning Infiltrator
 Kaleidostone
 Kalonian Tusker
 Kamahl's Desire
 Kamahl's Sledge
 Kamahl, Pit Fighter
 Kami of Whispered Hopes
+Kamiz, Obscura Oculus
+Kappa Tech-Wrecker
 Karakas
 Karn's Temporal Sundering
 Karoo
@@ -1851,6 +1875,7 @@ Keldon Vandals
 Kelsinko Ranger
 Kenrith's Transformation
 Kenrith, the Returned King
+Ketria Triome
 Key to the City
 Kindercatch
 King Crab
@@ -2022,6 +2047,7 @@ Lothlórien Lookout
 Lotho, Corrupt Shirriff
 Lotus Blossom
 Lotus Cobra
+Lotus Petal
 Lull
 Lumbering Satyr
 Luminous Guardian
@@ -2143,6 +2169,7 @@ Meteor Crater
 Meteor Golem
 Meteor Shower
 Metrognome
+Michelangelo, Weirdness to 11
 Midgar, City of Mako // Reactor Raid
 Midnight Ritual
 Midsummer Revel
@@ -2150,6 +2177,8 @@ Might of Alara
 Might of Oaks
 Might Weaver
 Mightform Harmonizer
+Mikey & Don, Party Planners
+Mikey & Leo, Chaos & Order
 Militant Monk
 Millikin
 Millstone
@@ -2238,6 +2267,8 @@ Morgue Toad
 Morgul-Knife Wound
 Moria Marauder
 Moria Scavenger
+Morningtide's Light
+Morphic Pool
 Mortify
 Mortiphobia
 Mortivore
@@ -2361,6 +2392,7 @@ Obsessive Search
 Obsianus Golem
 Obsidian Acolyte
 Obstinate Familiar
+Odric, Lunarch Marshal
 Of Herbs and Stewed Rabbit
 Off Balance
 Ogre Taskmaster
@@ -2408,10 +2440,12 @@ Orvar, the All-Form
 Osai Vultures
 Ostracize
 Otarian Juggernaut
+Otawara, Soaring City
 Outmaneuver
 Overeager Apprentice
 Overgrown Estate
 Overgrown Farmland
+Overgrown Tomb
 Overgrowth
 Overkill
 Overlaid Terrain
@@ -2591,6 +2625,7 @@ Prompto Argentum
 Prophetic Bolt
 Prosperity
 Prosperous Innkeeper
+Prosperous Thief
 Protective Sphere
 Protector of Gondor
 Provoke
@@ -2655,6 +2690,7 @@ Radiant Grove
 Radiant Summit
 Radiant's Dragoons
 Radjan Spirit
+Raffine's Tower
 Rag Man
 Rage Weaver
 Raging Bull
@@ -2688,6 +2724,9 @@ Ranger Class
 Ranger's Firebrand
 Rank and File
 Rapacious Guest
+Raph & Leo, Sibling Rivals
+Raphael, the Muscle
+Raphael, the Nightwatcher
 Rappelling Scouts
 Rashka the Slayer
 Rath's Edge
@@ -2698,6 +2737,7 @@ Raugrin Triome
 Ravaged Highlands
 Ravenous Rats
 Ravenous Skirge
+Ray Fillet, Wave Warrior
 Ray of Command
 Ray of Distortion
 Ray of Erasure
@@ -2824,6 +2864,7 @@ Ring of the Lucii
 Ringsight
 Ringwraiths
 Rinoa Heartilly
+Ripples of Potential
 Riptide Gearhulk
 Rise of the Dark Realms
 Rise of the Witch-king
@@ -2964,6 +3005,7 @@ Sauron, the Necromancer
 Savage Firecat
 Savage Gorilla
 Savage Offensive
+Savai Triome
 Savannah Lions
 Savvy Hunter
 Saw in Half
@@ -3137,6 +3179,7 @@ Shivan Hellkite
 Shivan Oasis
 Shivan Reef
 Shivan Zombie
+Shizo, Death's Storehouse
 Shock
 Shock Troops
 Shoreline Raider
@@ -3168,6 +3211,7 @@ Silent-Blade Oni
 Silkenfist Fighter
 Silt Crawler
 Silver Drake
+Silver-Fur Master
 Silverglade Elemental
 Simian Grunts
 Simoon
@@ -3303,6 +3347,7 @@ Spell Blast
 Spell Pierce
 Spellbane Centaur
 Spellbook
+Sphere Grid
 Sphere of Duty
 Sphere of Grace
 Sphere of Law
@@ -3334,6 +3379,8 @@ Spitting Drake
 Spitting Earth
 Spitting Spider
 Splinter's Technique
+Splinter, Hamato Yoshi
+Splinter, Radical Rat
 Splinter, the Mentor
 Splintering Wind
 Spontaneous Generation
@@ -3417,6 +3464,7 @@ Strongarm Thug
 Stronghold Discipline
 Stronghold Machinist
 Stronghold Zeppelin
+Stubborn Denial
 Stuck in Summoner's Sanctum
 Stump Stomp // Burnwillow Clearing
 Stun
@@ -3557,6 +3605,7 @@ Terra, Herald of Hope
 Terrain Elemental
 Terrain Generator
 Terramorphic Expanse
+Terrasymbiosis
 Terror
 Testament of Faith
 Tethered Griffin
@@ -3618,6 +3667,7 @@ Thought Eater
 Thought Nibbler
 Thought Vessel
 Thoughtleech
+Thousand-Faced Shadow
 Thousand-Year Elixir
 Thran Turbine
 Thran War Machine
@@ -3689,6 +3739,7 @@ Touch of Death
 Touch of Invisibility
 Touch of Vitae
 Tower Drake
+Tower Winder
 Town Greeter
 Toxic Deluge
 Toxic Iguanar
@@ -3749,6 +3800,7 @@ Tukatongue Thallid
 Tundra Kavu
 Tundra Wolves
 Tunnel
+Turbulent Crater
 Turbulent Shore
 Turbulent Springs
 Turf Wound
@@ -3777,6 +3829,7 @@ Uncle Istvan
 Uncover the Moon-Letters
 Undercity Dire Rat
 Underground River
+Undergrowth Stadium
 Undertaker
 Undertow
 Undying Malice
@@ -3974,6 +4027,7 @@ Watchdog
 Waterfront Bouncer
 Waterspout Djinn
 Waterspout Elemental
+Watery Grave
 Wave Elemental
 Wave Goodbye
 Wave of Reckoning
@@ -4047,6 +4101,7 @@ Withering Boon
 Wizard Mentor
 Wizard's Rockets
 Wolfcaller's Howl
+Wolverine, Claws Out
 Wood Elves
 Wooded Foothills
 Wooded Ridgeline
@@ -4073,6 +4128,7 @@ Wrath of God
 Wrecking Ball Arm
 Wretched Banquet
 Xande, Dark Mage
+Xander's Lounge
 Xantid Swarm
 Y'shtola, Night's Blessed
 Yavimaya Barbarian
@@ -4093,6 +4149,7 @@ Youthful Knight
 Yuffie, Materia Hunter
 Yuna, Hope of Spira
 Zack Fair
+Zagoth Triome
 Zanam Djinn
 Zanarkand, Ancient Metropolis // Lasting Fayth
 Zap
