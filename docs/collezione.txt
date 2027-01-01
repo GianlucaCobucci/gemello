@@ -114,6 +114,7 @@ Annie Joins Up
 Antagonism
 Anthem of Champions
 Anti-Magic Aura
+Anzrag's Rampage
 Apocalypse Hydra
 Approach of the Second Sun
 Aquamoeba
@@ -218,6 +219,7 @@ Balshan Collaborator
 Balshan Griffin
 Bamboozle
 Bandage
+Bane of Progress
 Banefire
 Banish from Edoras
 Banishing Light
@@ -402,6 +404,7 @@ Brine Shaman
 Bristly Bill, Spine Sower
 Bronze Guardian
 Brood of Cockroaches
+Brotherhood's End
 Brothers of Fire
 Brown Ouphe
 Browse
@@ -514,6 +517,7 @@ Chain Lightning
 Chainer's Edict
 Chainflinger
 Chamber of Manipulation
+Chameleon Colossus
 Chameleon, Master of Disguise
 Champion of Lambholt
 Champion's Helm
@@ -690,6 +694,7 @@ Coveted Jewel
 Cowl Prowler
 Crackling Club
 Crackling Doom
+Cragcrown Pathway // Timbercrown Pathway
 Crash
 Crash of Rhinos
 Crashing Centaur
@@ -1008,6 +1013,7 @@ Elena, Turk Recruit
 Elephant Ambush
 Elephant Grass
 Elephant Guide
+Elephant-Mandrill
 Elfhame Palace
 Elfhame Sanctuary
 Elite Archers
@@ -1091,6 +1097,7 @@ Essence Vortex
 Essence Warden
 Estinien Varlineau
 Eternal Scourge
+Eternal Witness
 Ether
 Ethersworn Adjudicator
 Evaporate
@@ -1379,13 +1386,16 @@ Gangrenous Zombies
 Garland, Knight of Cornelia // Chaos, the Endless
 Garnet, Princess of Alexandria
 Garruk's Gorehorn
+Garruk's Uprising
 Garruk, Curse Breaker
 Garruk, Primal Hunter
 Gaseous Form
 Gau, Feral Youth
+Gearbane Orangutan
 General Leo Cristophe
 Generous Ent
 Generous Gift
+Generous Plunderer
 Genesis Wave
 Genji Glove
 Geothermal Bog
@@ -1459,6 +1469,7 @@ Glyph of Life
 Glyph of Reincarnation
 Glóin, Dwarf Emissary
 Go for the Throat
+Goblin Anarchomancer
 Goblin Assailant
 Goblin Berserker
 Goblin Chariot
@@ -1553,6 +1564,8 @@ Gríma, Saruman's Footman
 Guadosalam, Farplane Gateway
 Guard Dogs
 Guardian Angel
+Guardian Project
+Guerrilla Gorilla
 Guided Passage
 Gulf Squid
 Guma
@@ -1642,6 +1655,7 @@ Hidden Retreat
 Hidden Stag
 Hidetsugu and Kairi
 High Market
+High Score
 High Seas
 High Tide
 Highway Robber
@@ -1651,6 +1665,7 @@ Hill Giant
 Hill Gigas
 Hinterland Harbor
 Hired Giant
+Hit-Monkey
 Hithlain Knots
 Hithlain Rope
 Hobbit's Sting
@@ -1816,6 +1831,7 @@ Jidoor, Aristocratic Capital // Overture
 Jill, Shiva's Dominant // Shiva, Warden of Ice
 Jilt
 Jinxed Ring
+Jolene, the Plunder Queen
 Jolrael's Centaur
 Jolrael's Favor
 Jolt
@@ -1877,10 +1893,13 @@ Kenrith's Transformation
 Kenrith, the Returned King
 Ketria Triome
 Key to the City
+Kibo, Uktabi Prince
+Killmonger, Ruthless Usurper
 Kindercatch
 King Crab
 King of the Oathbreakers
 Kingfisher
+Kird Ape
 Kirol, Attentive First-Year
 Kirtar's Desire
 Kismet
@@ -1900,6 +1919,9 @@ Knollspine Dragon
 Knotvine Mystic
 Kobold Taskmaster
 Kodama of the East Tree
+Kodama's Reach
+Kogla and Yidaro
+Kogla, the Titan Ape
 Kor Chant
 Kor Haven
 Kranioceros
@@ -1971,6 +1993,7 @@ Legion's Initiative
 Legions of Lim-Dûl
 Legions to Ashes
 Legolas Greenleaf
+Legolas's Quick Reflexes
 Legolas, Counter of Kills
 Legolas, Master Archer
 Lembas
@@ -2012,6 +2035,7 @@ Lingering Souls
 Lion Heart
 Liquid Fire
 Liquify
+Liquimetal Coating
 Lithatog
 Living Airship
 Living Death
@@ -2120,6 +2144,7 @@ Marshal's Anthem
 Martial Coup
 Martyr's Cause
 Martyrs' Tomb
+Marvin, Murderous Mimic
 Marwyn, the Nurturer
 Mask of Intolerance
 Mask of Law and Grace
@@ -2160,6 +2185,7 @@ Mesa Falcon
 Mesa Pegasus
 Mesmeric Fiend
 Mesmeric Trance
+Metallic Mimic
 Metallic Sliver
 Metamorphic Wurm
 Metathran Elite
@@ -2239,6 +2265,7 @@ Mogg Jailer
 Mogg Salvage
 Mogg Sentry
 Mogg Toady
+Molder Slug
 Molten Frame
 Molting Harpy
 Moment of Silence
@@ -2396,6 +2423,7 @@ Odric, Lunarch Marshal
 Of Herbs and Stewed Rabbit
 Off Balance
 Ogre Taskmaster
+Ohran Frostfang
 Ojer Kaslem, Deepest Growth // Temple of Cultivation
 Okiba-Gang Shinobi
 Okk
@@ -2456,6 +2484,7 @@ Overwhelming Stampede
 Ovinomancer
 Pacifism
 Pack Hunt
+Pain Distributor
 Painbringer
 Painful Memories
 Palace Jailer
@@ -2479,6 +2508,7 @@ Pardic Arsonist
 Pardic Firecat
 Pardic Miner
 Pardic Swordsmith
+Party Dude
 Patagia Golem
 Patchwork Banner
 Patchwork Gnomes
@@ -2692,6 +2722,7 @@ Radiant's Dragoons
 Radjan Spirit
 Raffine's Tower
 Rag Man
+Ragavan, Nimble Pilferer
 Rage Weaver
 Raging Bull
 Raging Goblin
@@ -2766,6 +2797,7 @@ Recoil
 Reconnaissance
 Recoup
 Recover
+Red Elemental Blast
 Red Mage's Rapier
 Red Ward
 Red XIII, Proud Warrior
@@ -2888,6 +2920,7 @@ Roaming Throne
 Roar of the Wurm
 Robber Fly
 Rock Badger
+Rockfall Vale
 Rod of Ruin
 Rofellos's Gift
 Rogue Kavu
@@ -3212,6 +3245,7 @@ Silkenfist Fighter
 Silt Crawler
 Silver Drake
 Silver-Fur Master
+Silverback Elder
 Silverglade Elemental
 Simian Grunts
 Simoon
@@ -3464,6 +3498,7 @@ Strongarm Thug
 Stronghold Discipline
 Stronghold Machinist
 Stronghold Zeppelin
+Structural Assault
 Stubborn Denial
 Stuck in Summoner's Sanctum
 Stump Stomp // Burnwillow Clearing
@@ -3773,6 +3808,7 @@ Treason of Isengard
 Treasure Cruise
 Treasure Nabber
 Treasure Trove
+Tree Monkey
 Treebeard, Gracious Host
 Treefolk Healer
 Treefolk Mystic
@@ -3786,6 +3822,7 @@ Treno, Dark City
 Treva's Charm
 Treva's Ruins
 Tribal Flames
+Tribute to the Wild
 Trickster Mage
 Trinket Mage
 Triple Triad
@@ -3813,6 +3850,7 @@ Twisted Experiment
 Twitch
 U.S.S. Reliant, From Hell's Heart
 Uglúk of the White Hand
+Uktabi Orangutan
 Ultima
 Ultima Weapon
 Ultima, Origin of Oblivion
@@ -3900,6 +3938,7 @@ Venat, Heart of Hydaelyn // Hydaelyn, the Mothercrystal
 Vendetta
 Venerable Monk
 Vengeance
+Vengeful Tracker
 Venom
 Venomous Dragonfly
 Venomous Fangs
@@ -3940,9 +3979,11 @@ Vineglimmer Snarl
 Vines of Vastwood
 Vintara Elephant
 Vintara Snapper
+Viridian Revel
 Visage Bandit
 Viseling
 Visions of Glory
+Visions of Ruin
 Vitalize
 Vitalizing Cascade
 Vitalizing Wind
@@ -4136,6 +4177,7 @@ Yavimaya Coast
 Yavimaya Elder
 Yavimaya Enchantress
 Yavimaya Granger
+Yavimaya Steelcrusher
 Yavimaya Wurm
 Yavimaya's Embrace
 Yavimaya, Cradle of Growth
