@@ -23,6 +23,7 @@ Access Tunnel
 Accumulated Knowledge
 Acidic Soil
 Acorn Harvest
+Acquired Mutation
 Adarkar Unicorn
 Adarkar Wastes
 Addle
@@ -46,6 +47,7 @@ Agent of Shauku
 Agent of Stromgald
 Aggravated Assault
 Aggressive Urge
+Agility Bobblehead
 Agonizing Demise
 Agonizing Memories
 Ahriman
@@ -62,10 +64,12 @@ Alexi's Cloak
 Alhammarret's Archive
 Ali Baba
 Alisaie Leveilleur
+All That Glitters
 All Will Be One
 Alley Grifters
 Allied Strategies
 Allosaurus Shepherd
+Almost Perfect
 Alora, Merry Thief
 Alpha Kavu
 Alphinaud Leveilleur
@@ -107,6 +111,7 @@ Angelic Wall
 Anger
 Anguished Unmaking
 Animal Boneyard
+Animal Friend
 Animate Artifact
 Animate Land
 Ankh of Mishra
@@ -153,6 +158,7 @@ Armor of Faith
 Armored Pegasus
 Armored Warhorse
 Armory Automaton
+Armory Paladin
 Army Ants
 Arnjlot's Ascent
 Arrest
@@ -245,6 +251,7 @@ Barrow-Blade
 Bartz and Boko
 Basalt Monolith
 Bash to Bits
+Basilisk Collar
 Basking Rootwalla
 Bastion of Remembrance
 Bastion Protector
@@ -284,6 +291,7 @@ Beregond of the Guard
 Bewitching Leechcraft
 Bident of Thassa
 Big Score
+Bighorner Rancher
 Bilbo's Ring
 Bilbo, Birthday Celebrant
 Bilbo, Retired Burglar
@@ -330,6 +338,7 @@ Bloodfire Colossus
 Bloodfire Dwarf
 Bloodfire Infusion
 Bloodfire Kavu
+Bloodforged Battle-Axe
 Bloodhall Ooze
 Bloodletter of Aclazotz
 Bloodstained Mire
@@ -387,6 +396,7 @@ Branded Brawlers
 Brandywine Farmer
 Brash Taunter
 Brass Herald
+Brass Knuckles
 Brass Secretary
 Brass-Talon Chimera
 Bravado
@@ -394,6 +404,7 @@ Brawl
 Brazen Bluff
 Bre of Clan Stoutarm
 Breach
+Break Down
 Breaking of the Fellowship
 Breakthrough
 Breath of Darigaaz
@@ -406,6 +417,7 @@ Brine Shaman
 Bristly Bill, Spine Sower
 Bronze Guardian
 Brood of Cockroaches
+Brotherhood Outcast
 Brotherhood's End
 Brothers of Fire
 Brown Ouphe
@@ -418,6 +430,7 @@ Bull Hippo
 Bulwark
 Buoyancy
 Buried Alive
+Buried Ruin
 Burning Sands
 Burning Shield Askari
 Burnt Offering
@@ -435,6 +448,7 @@ Cackling Fiend
 Cackling Witch
 Cactuar
 Cait Sith, Fortune Teller
+Cait, Cage Brawler
 Caldera Kavu
 Call for Aid
 Call for Unity
@@ -467,6 +481,7 @@ Carrion Wall
 Carrion Wurm
 Cartographer
 Casey Jones, Back Alley Brute
+Cass, Hand of Vengeance
 Cast into the Fire
 Casting of Bones
 Castle
@@ -531,6 +546,7 @@ Change of Heart
 Changeling Outcast
 Channel
 Chaos Shrine's Black Crystal
+Chaos Warp
 Charcoal Diamond
 Charging Paladin
 Charging Troll
@@ -623,6 +639,7 @@ Coastal Hornclaw
 Coastal Piracy
 Coastal Tower
 Cocoon
+Codsworth, Handy Helper
 Coercion
 Coeurl
 Coffin Purge
@@ -646,6 +663,7 @@ Combustible Gearhulk
 Command Beacon
 Command Tower
 Commandeer
+Commander Sofia Daguerre
 Commander's Sphere
 Common Cause
 Commune with Beavers
@@ -712,6 +730,7 @@ Credit Voucher
 Creeping Mold
 Crenellated Wall
 Crimson Acolyte
+Crimson Caravaneer
 Crimson Hellkite
 Crimson Kobolds
 Crippling Fatigue
@@ -916,6 +935,7 @@ Diving Griffin
 Dizzying Gaze
 Dodecapod
 Dogged Hunter
+Dogmeat, Ever Loyal
 Dominaria's Judgment
 Dominate
 Donatello, Gadget Master
@@ -972,6 +992,7 @@ Druid's Call
 Drumbellower
 Dry Spell
 Dryad Arbor
+Duchess, Wayward Tavernkeep
 Dungeon Shade
 Dunland Crebain
 Duress
@@ -1250,6 +1271,7 @@ Firebreathing
 Fires of Mount Doom
 Fires of Yavimaya
 Firescreamer
+Fireshrieker
 Firion, Wild Rose Warrior
 Fit of Rage
 Flailing Ogre
@@ -1569,6 +1591,7 @@ Greener Pastures
 Grenzo, Havoc Raiser
 Grey Havens Navigator
 Grey Host Reinforcements
+Grim Reaper's Sprint
 Grishnákh, Brash Instigator
 Grixis Illusionist
 Grixis Slavedriver
@@ -1590,6 +1613,7 @@ Guerrilla Gorilla
 Guided Passage
 Gulf Squid
 Guma
+Gunner Conscript
 Gurzigost
 Gush
 Guttersnipe
@@ -1745,11 +1769,13 @@ Hyperion Blacksmith
 Hypnotic Cloud
 Hypnotic Sprite // Mesmeric Glare
 Hypochondria
+Ian the Reckless
 Ice Cave
 Ice Flan
 Ice Magic
 Iceberg
 Ichneumon Druid
+Idolized
 Idyllic Beachfront
 Ignis Scientia
 Ignite Disorder
@@ -1813,6 +1839,7 @@ Into the Story
 Into the Wilds
 Intrepid Hero
 Invasion of Karsus // Refraction Elemental
+Inventory Management
 Invigorate
 Invigorating Falls
 Inviolability
@@ -1874,6 +1901,8 @@ Jungle Basin
 Jungle Shrine
 Juniper Order Advocate
 Juniper Order Druid
+Junk Jet
+Junktown
 Kain, Traitorous Dragoon
 Kaito, Bane of Nightmares
 Kaito, Cunning Infiltrator
@@ -2154,6 +2183,7 @@ Manipulate Fate
 Manor Gate
 Manta Riders
 Mantis Engine
+Mantle of the Ancients
 Many Partings
 Marble Diamond
 March from the Black Gate
@@ -2182,12 +2212,14 @@ Mass Hysteria
 Massacre
 Master Healer
 Master Transmuter
+Masterwork of Ingenuity
 Matca Rioters
 Matopi Golem
 Matoya, Archon Elder
 Mauhúr, Uruk-hai Captain
 Medicine Bag
 Meekstone
+Megaton's Fate
 Meglonoth
 Meltdown
 Memories Returning
@@ -2281,6 +2313,7 @@ Misshapen Fiend
 Misstep
 Mist-Syndicate Naga
 Mistblade Shinobi
+Mister Gutsy
 Mistfolk
 Misty Rainforest
 Mithril Coat
@@ -2295,6 +2328,7 @@ Mogg Jailer
 Mogg Salvage
 Mogg Sentry
 Mogg Toady
+Moira Brown, Guide Author
 Molder Slug
 Molten Frame
 Molting Harpy
@@ -2574,6 +2608,7 @@ Pendrell Flux
 Penumbra Bobcat
 Penumbra Kavu
 Penumbra Wurm
+Perception Bobblehead
 Peregrin Took
 Peregrine Drake
 Pernicious Deed
@@ -2616,6 +2651,7 @@ Pilgrim of Virtue
 Pillage
 Pincer Spider
 Pious Warrior
+Pip-Boy 3000
 Piper's Melody
 Pippin's Bravery
 Pippin, Guard of the Citadel
@@ -2657,10 +2693,12 @@ Power Sink
 Power Taint
 Powerstone Minefield
 Prairie Stream
+Pre-War Formalwear
 Predict
 Preordain
 Presence of the Master
 Press the Enemy
+Preston Garvey, Minuteman
 Pretender's Claim
 Prey Upon
 Price of Glory
@@ -2953,6 +2991,7 @@ Ritual of Subdual
 Rivalry
 Rivendell
 River Boa
+Roadside Reliquary
 Roaming Throne
 Roar of the Wurm
 Robber Fly
@@ -3224,6 +3263,7 @@ Shelob's Ambush
 Shelob, Child of Ungoliant
 Shelob, Dread Weaver
 Shelter
+Sheltered Thicket
 Sheoldred's Edict
 Sheoldred, the Apocalypse
 Shield Bearer
@@ -3286,6 +3326,7 @@ Silent-Blade Oni
 Silkenfist Fighter
 Silt Crawler
 Silver Drake
+Silver Shroud Costume
 Silver-Fur Master
 Silverback Elder
 Silverglade Elemental
@@ -3294,6 +3335,7 @@ Simoon
 Simplify
 Sin, Spira's Punishment
 Singe
+Single Combat
 Sinister Strength
 Sink into Stupor // Soporific Springs
 Siren Stormtamer
@@ -3504,6 +3546,7 @@ Sterling Grove
 Stern Proctor
 Stern Scolding
 Stew the Coneys
+Sticky Fingers
 Still Life
 Stiltzkin, Moogle Merchant
 Sting, the Glinting Dagger
@@ -3539,6 +3582,7 @@ Strength of Unity
 Strider, Ranger of the North
 Strionic Resonator
 Stroke of Midnight
+Strong Back
 Strongarm Thug
 Stronghold Discipline
 Stronghold Machinist
@@ -3599,6 +3643,7 @@ Sunscape Battlemage
 Sunscape Familiar
 Sunscorched Divide
 Sunset Revelry
+Super Mutant Scavenger
 Superior Numbers
 Suplex
 Suppress
@@ -3671,7 +3716,10 @@ Telim'Tor
 Tellah, Great Sage
 Tempest Drake
 Temple Garden
+Temple of Abandon
+Temple of Plenty
 Temple of the False God
+Temple of Triumph
 Temporal Adept
 Temporal Aperture
 Temporal Manipulation
@@ -3756,6 +3804,7 @@ Thousand-Faced Shadow
 Thousand-Year Elixir
 Thran Turbine
 Thran War Machine
+Three Dog, Galaxy News DJ
 Three Steps Ahead
 Three Visits
 Thresher Beast
@@ -3963,6 +4012,7 @@ Vagrant Plowbeasts
 Valakut Exploration
 Valeron Outlander
 Valiant Guard
+Valorous Stance
 Vampire Bats
 Vampiric Dragon
 Vampiric Embrace
@@ -3973,6 +4023,8 @@ Vanille, Cheerful l'Cie
 Vanquish the Horde
 Vanquisher's Banner
 Varragoth, Bloodsky Sire
+Vault 101: Birthday Party
+Vault 21: House Gambit
 Vayne's Treachery
 Vebulid
 Vec Townships
@@ -4001,6 +4053,7 @@ Verduran Emissary
 Verge Rangers
 Vernal Bloom
 Vernal Fen
+Veronica, Dissident Scribe
 Vertigo
 Veteran Brawlers
 Vexing Bauble
@@ -4137,6 +4190,7 @@ Weathered Wayfarer
 Weatherseed Faeries
 Well of Life
 Well of Lost Dreams
+Well Rested
 Well-Laid Plans
 Wellspring
 Werebear
