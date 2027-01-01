@@ -67,8 +67,8 @@
   }
   function ownHTML(c) {
     if (!c.own || c.own === "base") return "";
-    if (c.own === "no") return '<span class="mz-own no">' + (c.have ? "Ne hai " + c.have + " su " + c.qty : "Ti manca") + "</span>";
-    return c.own === "si" ? '<span class="mz-own si">Ce l\'hai</span>' : '<span class="mz-own altro">Condivisa con ' + esc(c.others.join(", ")) + "</span>";
+    if (c.own === "no") return '<span class="mz-own no">' + (c.have ? c.have + " su " + c.qty + " in album" : "Non in album") + "</span>";
+    return c.own === "si" ? '<span class="mz-own si">In album</span>' : '<span class="mz-own altro">Condivisa con ' + esc(c.others.join(", ")) + "</span>";
   }
 
   /* Dati delle carte da Scryfall, tenuti un giorno nel browser. Se Scryfall non risponde, resta la lista dei nomi. */
@@ -117,14 +117,14 @@
 
   /* ---------------------------------------------------------------- elenco */
   function pageIndex(main, decks, own) {
-    main.innerHTML = '<section class="mz-head"><h1>I miei mazzi</h1><div class="mz-find"><label for="mz-q">' + (own ? "Cerca una carta nei mazzi e nella collezione" : "In quali mazzi ho questa carta?") + '</label>' +
+    main.innerHTML = '<section class="mz-head"><h1>I miei mazzi</h1><div class="mz-find"><label for="mz-q">' + (own ? "Cerca una carta nei mazzi e negli album" : "In quali mazzi ho questa carta?") + '</label>' +
       '<input id="mz-q" type="search" autocomplete="off" placeholder="Per esempio Sol Ring"></div><div id="mz-hits" aria-live="polite"></div></section><div class="mz-grid"></div>';
     var grid = $(".mz-grid", main);
     decks.forEach(function (d) {
       var a = document.createElement("a");
       a.className = "mz-tile"; a.href = "mazzi.html?m=" + encodeURIComponent(d.id);
       a.innerHTML = '<img class="mz-art" alt="" width="626" height="457"><div class="mz-tile-text"><h2>' + esc(d.nome) + '</h2><p class="mz-meta">' +
-        (d.bracket ? "<b>Bracket " + esc(d.bracket) + "</b>" : "") + "<span>" + d.total + " carte</span><span>" + (d.aggiornato ? "Aggiornato: " + esc(d.aggiornato) : "") + "</span>" + (own ? '<span>Hai <b>' + check(d, decks, own).have + "</b> carte su " + d.total + "</span>" : "") + "</p></div>";
+        (d.bracket ? "<b>Bracket " + esc(d.bracket) + "</b>" : "") + "<span>" + d.total + " carte</span><span>" + (d.aggiornato ? "Aggiornato: " + esc(d.aggiornato) : "") + "</span>" + (own ? '<span>Negli album: <b>' + check(d, decks, own).have + "</b> su " + d.total + "</span>" : "") + "</p></div>";
       d.tile = a; grid.appendChild(a);
     });
     loadCards(decks.map(function (d) { return d.cards[0].name; })).then(function (r) {
@@ -147,8 +147,8 @@
       var names = Object.keys(found).sort();
       box.innerHTML = names.length ? '<ul class="mz-hits">' + names.slice(0, 15).map(function (n) {
         var have = own ? (own[key(n)] ? own[key(n)].n : 0) : 0;
-        return "<li><b>" + esc(n) + "</b>" + (own ? '<span class="mz-own ' + (have ? "si" : "no") + '">' + (have ? "Ne hai " + have : "Non ce l'hai") + "</span> " : "") + found[n].map(function (d) { return '<a href="mazzi.html?m=' + encodeURIComponent(d.id) + '">' + esc(d.nome) + "</a>"; }).join(" · ") + "</li>";
-      }).join("") + "</ul>" : '<p class="hint" style="margin-top:12px">' + (own ? "Non è né nei mazzi né nella collezione." : "Nessun mazzo contiene questa carta.") + "</p>";
+        return "<li><b>" + esc(n) + "</b>" + (own ? '<span class="mz-own ' + (have ? "si" : "no") + '">' + (have ? have + " in album" : "Non in album") + "</span> " : "") + found[n].map(function (d) { return '<a href="mazzi.html?m=' + encodeURIComponent(d.id) + '">' + esc(d.nome) + "</a>"; }).join(" · ") + "</li>";
+      }).join("") + "</ul>" : '<p class="hint" style="margin-top:12px">' + (own ? "Non è né nei mazzi né negli album." : "Nessun mazzo contiene questa carta.") + "</p>";
     });
   }
 
@@ -160,7 +160,7 @@
     main.innerHTML = '<a class="mz-back" href="mazzi.html">← Tutti i mazzi</a><section class="mz-deck"><img data-zoom data-zoom-w="480" alt="' + esc(deck.cards[0].name) + '" width="146" height="204">' +
       '<div class="mz-info"><h1>' + esc(deck.nome) + '</h1><p class="mz-meta">' + (deck.bracket ? "<b>Bracket " + esc(deck.bracket) + "</b>" : "") +
       (deck.aggiornato ? "<span>Aggiornato: " + esc(deck.aggiornato) + "</span>" : "") + "</p>" + (deck.piano ? "<p>" + esc(deck.piano) + "</p>" : "") +
-      (deck.nota ? '<p class="mz-note">' + esc(deck.nota) + "</p>" : "") + '<p class="mz-meta" id="mz-stats"><span>' + deck.total + " carte</span></p>" + (sum ? '<p class="mz-have">Hai <b>' + sum.have + "</b> carte su " + deck.total + (sum.missing.length ? '. <button class="link-button" type="button" id="mz-miss">Copia quelle che mancano</button>' : ".") + "</p>" : "") +
+      (deck.nota ? '<p class="mz-note">' + esc(deck.nota) + "</p>" : "") + '<p class="mz-meta" id="mz-stats"><span>' + deck.total + " carte</span></p>" + (sum ? '<p class="mz-have">Negli album: <b>' + sum.have + "</b> carte su " + deck.total + (sum.missing.length ? '. <button class="link-button" type="button" id="mz-miss">Copia le altre</button>' : ".") + "</p>" : "") +
       '<div class="mz-actions"><button class="mz-btn" type="button" id="mz-copy">Copia la lista</button><button class="link-button" type="button" id="mz-twins">Trova i gemelli</button>' +
       '<a href="' + REPO + "/commits/" + file + '" target="_blank" rel="noopener">Versioni precedenti</a><a href="' + REPO + "/edit/" + file + '" target="_blank" rel="noopener">Modifica a mano</a></div></div></section>' +
       '<div class="mz-view"><h2>Lista</h2><button class="link-button" type="button" id="mz-toggle"></button></div><div id="mz-list"><p class="status" role="status">Carico le carte…</p></div>';

@@ -3,6 +3,7 @@
 !/tests
 !/build_data.py
 !/build_prints.py
+!/build_collection.py
 !/README.md
 !/.gitignore
 .DS_Store
