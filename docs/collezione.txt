@@ -324,6 +324,7 @@ Blood of the Martyr
 Blood Pet
 Blood Tyrant
 Blood Vassal
+Bloodchief Ascension
 Bloodcurdler
 Bloodfire Colossus
 Bloodfire Dwarf
@@ -349,6 +350,7 @@ Bog Smugglers
 Bog Witch
 Bog Wraith
 Bog Wreckage
+Boggart Trawler // Boggart Bog
 Boil
 Bojuka Bog
 Bola Warrior
@@ -557,6 +559,7 @@ Choked Estuary
 Chomping Changeling
 Chord of Calling
 Chromatic Lantern
+Chrome Mox
 Chronicle of Victory
 Chub Toad
 Chulane, Teller of Tales
@@ -642,6 +645,7 @@ Combat Tutorial
 Combustible Gearhulk
 Command Beacon
 Command Tower
+Commandeer
 Commander's Sphere
 Common Cause
 Commune with Beavers
@@ -662,6 +666,7 @@ Conqueror's Flail
 Consider
 Constricting Tendrils
 Consume Strength
+Contagion
 Contaminated Aquifer
 Continue?
 Controlled Instincts
@@ -710,6 +715,7 @@ Crimson Acolyte
 Crimson Hellkite
 Crimson Kobolds
 Crippling Fatigue
+Crippling Fear
 Cromat
 Crooked Scales
 Crop Rotation
@@ -894,6 +900,7 @@ Diseased Vermin
 Disempower
 Disenchant
 Dismantling Blow
+Dismember
 Dismiss
 Disorder
 Dispatch
@@ -919,6 +926,7 @@ Doors of Durin
 Dormant Volcano
 Douse
 Downhill Charge
+Draco
 Drag Down
 Dragon Arch
 Dragon Blood
@@ -933,6 +941,7 @@ Dralnu's Crusade
 Dralnu's Pet
 Dramatic Reversal
 Dreadwing
+Dream Beavers
 Dream Cache
 Dream Harvest
 Dream Prowler
@@ -1071,6 +1080,7 @@ Ensnare
 Ent's Fury
 Ent-Draught Basin
 Entangler
+Enter the Infinite
 Entish Restoration
 Ephemerate
 Equinox
@@ -1146,6 +1156,7 @@ Faceless Butcher
 Fact or Fiction
 Fade Away
 Faerie Mechanist
+Faerie Seer
 Faerie Squadron
 Faith Healer
 Faithless Looting
@@ -1179,6 +1190,7 @@ Fate of the Sun-Cryst
 Fated Infatuation
 Fatigue
 Fault Riders
+Fblthp, Impossibly Lost
 Fealty to the Realm
 Fear
 Fear, Fire, Foes!
@@ -1189,6 +1201,7 @@ Feat of Resistance
 Fecundity
 Feed the Swarm
 Fell the Mighty
+Fell the Profane // Fell Mire
 Fellwar Stone
 Femeref Archers
 Femeref Healer
@@ -1252,7 +1265,9 @@ Flametongue Kavu
 Flaming Gambit
 Flaming Sword
 Flare
+Flare of Denial
 Flare of Fortitude
+Flare of Malice
 Flash Counter
 Flash of Defiance
 Flashfires
@@ -1287,6 +1302,7 @@ Flowstone Surge
 Flowstone Thopter
 Flowstone Wall
 Fluctuator
+Flusterstorm
 Flying Carpet
 Fodder Cannon
 Fog
@@ -1301,7 +1317,10 @@ Folk of the Pines
 Font of Mythos
 Foray of Orcs
 Forbidden Alchemy
+Force of Despair
+Force of Negation
 Force of Vigor
+Force of Will
 Force Spike
 Foreboding Ruins
 Foreshadow
@@ -1318,6 +1337,7 @@ Foul Presence
 Fountain of Cho
 Fountain of Youth
 Fountain Watch
+Fourth Bridge Prowler
 Foxfire
 Frantic Purification
 Frenetic Ogre
@@ -1458,6 +1478,7 @@ Glimmering Angel
 Glittering Lion
 Glittering Lynx
 Global Ruin
+Gloomlake Verge
 Glorfindel, Dauntless Rescuer
 Glorious Anthem
 Glorious Gale
@@ -1595,6 +1616,7 @@ Harmonic Convergence
 Harmonic Prodigy
 Harmonize
 Harmonized Crescendo
+Harrier Strix
 Harrow
 Harsh Mentor
 Harvest Mage
@@ -1715,6 +1737,7 @@ Hurloon Minotaur
 Hurricane
 Hush
 Hushwood Verge
+Hydroelectric Specimen // Hydroelectric Laboratory
 Hydromorph Guardian
 Hydromorph Gull
 Hymn of Rebirth
@@ -1772,6 +1795,7 @@ Innkeeper's Talent
 Innocent Blood
 Inquisition
 Inscription of Abundance
+Insidious Dreams
 Insight
 Insolence
 Insomnia, Crown City
@@ -2007,6 +2031,7 @@ Levitation
 Ley Line
 Leyline Immersion
 Leyline of Anticipation
+Leyline of Transformation
 Liberate
 Lidless Gaze
 Life Burst
@@ -2222,6 +2247,8 @@ Mind Sludge
 Mind Stone
 Mind Swords
 Mind Warp
+Mindbreak Trap
+Mindcrank
 Mindless Automaton
 Mindslicer
 Mine Bearer
@@ -2249,9 +2276,11 @@ Mirrorpool
 Mirrorwood Treefolk
 Mischievous Mystic
 Mischievous Poltergeist
+Misdirection
 Misshapen Fiend
 Misstep
 Mist-Syndicate Naga
+Mistblade Shinobi
 Mistfolk
 Misty Rainforest
 Mithril Coat
@@ -2259,6 +2288,7 @@ Mnemonic Deluge
 Mob Justice
 Mob Mentality
 Mobile Fort
+Mockingbird
 Model of Unity
 Mog, Moogle Warrior
 Mogg Jailer
@@ -2279,6 +2309,7 @@ Monster Manual // Zoological Study
 Monstrosity of the Lake
 Monstrous Growth
 Monstrous Vortex
+Moon-Circuit Hacker
 Moonblade Shinobi
 Moonlit Wake
 Moonshaker Cavalry
@@ -2304,6 +2335,7 @@ Moss Monster
 Mossdog
 Mossfire Valley
 Mosswort Bridge
+Mothdust Changeling
 Motivated Pony
 Mount Doom
 Mountain
@@ -2373,6 +2405,8 @@ Nefarious Lich
 Negate
 Nesting Wurm
 Netter en-Dal
+Network Disruptor
+Nexus of Fate
 Nibelheim Aflame
 Nicol Bolas, Planeswalker
 Night's Whisper
@@ -2442,12 +2476,14 @@ Opal Gargoyle
 Opal Titan
 Opera Love Song
 Opportunity
+Opposition Agent
 Opt
 Oran-Rief, the Vastwood
 Oraxid
 Orazca Frillback
 Orchard Strider
 Orcish Artillery
+Orcish Bowmasters
 Orcish Conscripts
 Orcish Farmer
 Orcish Healer
@@ -2462,6 +2498,7 @@ Organ Grinder
 Orim's Cure
 Orim's Thunder
 Orim's Touch
+Ornithopter
 Orochi Soul-Reaver
 Oroku Saki, Shredder Rising
 Orvar, the All-Form
@@ -2988,6 +3025,7 @@ Sage's Nouliths
 Sahagin
 Saheeli's Artistry
 Sail into the West
+Sakashima's Student
 Sakura-Tribe Elder
 Salt Marsh
 Salvage Slasher
@@ -3088,6 +3126,7 @@ Scrivener
 Scroll of Isildur
 Scroll Rack
 Scythecat Cub
+Sea Gate Restoration // Sea Gate, Reborn
 Sea Monster
 Sea of Clouds
 Sea Scryer
@@ -3128,6 +3167,7 @@ Selfless Safewright
 Selfless Squire
 Selvala, Heart of the Wilds
 Sengir Autocrat
+Sensei's Divining Top
 Sephiroth's Intervention
 Sephiroth, Fallen Hero
 Sephiroth, Planet's Heir
@@ -3153,6 +3193,7 @@ Sewer Rats
 Seymour Flux
 Shackles
 Shade's Form
+Shadow of Mortality
 Shadow of the Enemy
 Shadow Summoning
 Shadow, Mysterious Assassin
@@ -3184,6 +3225,7 @@ Shelob, Child of Ungoliant
 Shelob, Dread Weaver
 Shelter
 Sheoldred's Edict
+Sheoldred, the Apocalypse
 Shield Bearer
 Shield Dancer
 Shield Mate
@@ -3253,6 +3295,7 @@ Simplify
 Sin, Spira's Punishment
 Singe
 Sinister Strength
+Sink into Stupor // Soporific Springs
 Siren Stormtamer
 Sisay's Ingenuity
 Sisay's Ring
@@ -3361,6 +3404,7 @@ Soul Net
 Soul Rend
 Soul Scourge
 Soul Sculptor
+Soul Shatter
 Soul Strings
 Soul Warden
 Soul's Attendant
@@ -3488,6 +3532,7 @@ Strands of Night
 Stratadon
 Straw Golem
 Stream of Life
+Street Wraith
 Strength of Lunacy
 Strength of Night
 Strength of Unity
@@ -3507,6 +3552,7 @@ Stupor
 Subjugate the Hobbits
 Sublime Epiphany
 Submerge
+Subtlety
 Sudden Impact
 Suffocation
 Suicidal Charge
@@ -3629,7 +3675,9 @@ Temple of the False God
 Temporal Adept
 Temporal Aperture
 Temporal Manipulation
+Temporal Mastery
 Temporal Spring
+Temporal Trespass
 Tempt with Reflections
 Terastodon
 Teremko Griffin
@@ -3645,8 +3693,10 @@ Terror
 Testament of Faith
 Tethered Griffin
 Tethered Skirge
+Tetsuko Umezawa, Fugitive
 Thalakos Scout
 Thancred Waters
+Thassa's Oracle
 Thaumatog
 The Balrog of Moria
 The Balrog, Durin's Bane
@@ -3840,6 +3890,7 @@ Tunnel
 Turbulent Crater
 Turbulent Shore
 Turbulent Springs
+Turbulent Wetlands
 Turf Wound
 Turnabout
 Turncoat Kunoichi
@@ -3914,6 +3965,7 @@ Valiant Guard
 Vampire Bats
 Vampiric Dragon
 Vampiric Embrace
+Vampiric Tutor
 Vampirism
 Vandalblast
 Vanille, Cheerful l'Cie
@@ -4015,6 +4067,7 @@ Volcanic Wind
 Volcano Imp
 Volrath's Curse
 Volrath's Laboratory
+Volrath's Stronghold
 Voracious Cobra
 Voracious Dragon
 Voracious Fell Beast
@@ -4129,6 +4182,7 @@ Windswift Slice
 Windurst, Federation Center
 Wing Snare
 Wing Storm
+Wingcrafter
 Wings of Hope
 Winter Moon
 Winter Orb
@@ -4143,6 +4197,7 @@ Wizard Mentor
 Wizard's Rockets
 Wolfcaller's Howl
 Wolverine, Claws Out
+Wonder
 Wood Elves
 Wooded Foothills
 Wooded Ridgeline
@@ -4190,6 +4245,7 @@ You're Not Alone
 Youthful Knight
 Yuffie, Materia Hunter
 Yuna, Hope of Spira
+Yuriko, the Tiger's Shadow
 Zack Fair
 Zagoth Triome
 Zanam Djinn
