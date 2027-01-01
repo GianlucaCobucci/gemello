@@ -47,10 +47,12 @@
       return any ? own : null;
     }).catch(function () { return null; });
   }
+  /* Le terre base innevate valgono come quelle normali. */
+  function has(own, name) { var k = key(name); return k in own || k.replace(/^snow-covered /, "") in own; }
   function check(deck, own) {
     var sum = { have: 0, missing: [] };
     deck.cards.forEach(function (c) {
-      c.own = key(c.name) in own;
+      c.own = has(own, c.name);
       if (c.own) sum.have += c.qty; else sum.missing.push(c.qty + " " + c.name);
     });
     return sum;
@@ -132,7 +134,7 @@
       });
       var names = Object.keys(found).sort();
       box.innerHTML = names.length ? '<ul class="mz-hits">' + names.slice(0, 15).map(function (n) {
-        return "<li><b>" + esc(n) + "</b>" + (own ? ownHTML(key(n) in own) + " " : "") + found[n].map(function (d) { return '<a href="mazzi.html?m=' + encodeURIComponent(d.id) + '">' + esc(d.nome) + "</a>"; }).join(" · ") + "</li>";
+        return "<li><b>" + esc(n) + "</b>" + (own ? ownHTML(has(own, n)) + " " : "") + found[n].map(function (d) { return '<a href="mazzi.html?m=' + encodeURIComponent(d.id) + '">' + esc(d.nome) + "</a>"; }).join(" · ") + "</li>";
       }).join("") + "</ul>" : '<p class="hint" style="margin-top:12px">' + (own ? "Non ce l\'hai e non è in nessun mazzo." : "Nessun mazzo contiene questa carta.") + "</p>";
     });
   }
