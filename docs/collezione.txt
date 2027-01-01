@@ -1,3497 +1,3616 @@
-# Le carte che possiedo: quantità e nome inglese, una per riga. Generato da build_collection.py.
-
-## Altre carte
-1 Abundant Growth
-1 Adventure Awaits
-1 Alhammarret's Archive
-1 Alpine Grizzly
-1 An Offer You Can't Refuse
-1 Approach of the Second Sun
-1 Archdruid's Charm
-1 Arid Mesa
-1 Armored Warhorse
-1 Avacyn's Pilgrim
-1 Blacksmith's Skill
-1 Blade of the Sixth Pride
-1 Bloodstained Mire
-1 Blossoming Sands
-1 Botanical Plaza
-1 Bugenhagen, Wise Elder
-1 Call of the Conclave
-1 Cheeky House-Mouse // Squeak By
-1 Citadel Gate
-1 Cliffhaven Sell-Sword
-1 Colossal Majesty
-1 Colossapede
-1 Commune with Nature
-1 Cowl Prowler
-2 Crystal Vein
-1 Delney, Streetwise Lookout
-1 Devilthorn Fox
-1 Dromoka Warrior
-1 Elephant Guide
-1 Elite Vanguard
-1 Ephemerate
-1 Explore
-1 Fabled Passage
-1 Fanatic of Rhonas
-1 Feat of Resistance
-1 Ferocious Zheng
-1 Fierce Guardianship
-1 Flawless Maneuver
-1 Flooded Strand
-1 Force of Vigor
-1 Garruk's Gorehorn
-1 Generous Gift
-1 Gigantosaurus
-1 Giggling Skitterspike
-1 Gleaming Splendor
-1 Grizzled Outrider
-1 Hallowed Fountain
-1 Harmless Offering
-1 Heliod's Pilgrim
-1 Herd Heirloom
-1 Iroh, Tea Master
-1 Jasmine Boreal of the Seven
-1 Jibbirik Omnivore
-1 Kalonian Tusker
-1 Kenrith's Transformation
-1 Kindercatch
-1 Knight of New Benalia
-1 Laboratory Maniac
-1 Lead the Stampede
-1 Leatherback Baloth
-1 Level Up
-1 Manor Gate
-1 Marsh Flats
-1 Miming Slime
-1 Mosswort Bridge
-1 Nature's Lore
-1 Nyxborn Colossus
-1 Oblivion Ring
-1 Orazca Frillback
-1 Oreskos Swiftclaw
-1 Paradox Haze
-1 Pendant of Prosperity
-1 Plummet
-1 Polluted Delta
-1 Prey Upon
-1 Primordial Wurm
-1 Prowling Caracal
-1 Psychic Corrosion
-1 Psychosis Crawler
-1 Rabid Bite
-2 Ram Through
-1 Rancor
-1 Raugrin Triome
-1 Reflecting Pool
-1 Reprobation
-1 Rishkar's Expertise
-1 Roaming Throne
-1 Rumbling Baloth
-1 Runeclaw Bear
-1 Sacred Foundry
-1 Savannah Lions
-1 Scalding Tarn
-1 Sea of Clouds
-1 Secluded Steppe
-1 Selesnya Cluestone
-1 Selvala, Heart of the Wilds
-1 Shield of the Oversoul
-1 Slime Molding
-1 Snakeskin Veil
-1 Snow-Covered Plains
-2 Song of the Dryads
-1 Spectator Seating
-1 Steam Vents
-1 Stiltzkin, Moogle Merchant
-1 Strionic Resonator
-1 Sunbillow Verge
-1 Sundering Growth
-1 Swordwise Centaur
-1 Sylvan Library
-1 Talisman of Creativity
-1 Tamiyo's Safekeeping
-1 Terrain Elemental
-1 The Fair Basilica
-1 Thornglint Bridge
-1 Three Visits
-1 Thriving Heath
-1 Training Center
-1 Tranquil Expanse
-1 Turbulent Shore
-1 Turbulent Springs
-1 Utopia Sprawl
-1 Vines of Vastwood
-1 Volatile Stormdrake
-1 War Room
-1 Windswept Heath
-1 Wooded Foothills
-1 Yavimaya, Cradle of Growth
-1 You Meet in a Tavern
-
-## Dragon Shield
-1 Abandoned Outpost
-1 Abbey Matron
-1 Abolish
-1 Aboshan's Desire
-1 About Face
-1 Absolute Grace
-1 Absolute Law
-1 Absorb Vis
-1 Abundance
-2 Abyssal Horror
-1 Abyssal Specter
-1 Academy Researchers
-1 Accelerate
-1 Acceptable Losses
-1 Access Tunnel
-1 Accumulated Knowledge
-1 Acidic Soil
-1 Acorn Harvest
-1 Adarkar Unicorn
-1 Addle
-1 Aerie Mystics
-1 Aether Barrier
-1 Aether Burst
-1 Aether Flash
-1 Aether Mutation
-1 Aether Sting
-1 Aether Tide
-1 Afflict
-1 Afterlife
-1 Agent of Shauku
-1 Agent of Stromgald
-1 Aggressive Urge
-1 Agonizing Demise
-1 Agonizing Memories
-1 Air Bladder
-2 Air Elemental
-1 Alabaster Potion
-1 Alabaster Wall
-1 Aladdin's Ring
-1 Alarum
-1 Alexi's Cloak
-1 Ali Baba
-1 Alley Grifters
-1 Allied Strategies
-1 Alpha Kavu
-1 Ambassador Laquatus
-2 Ambush Party
-1 Amphibious Kavu
-1 Amrou Kithkin
-1 Ana Disciple
-1 Ana Sanctuary
-1 Anaba Bodyguard
-1 Anaba Shaman
-2 Anaconda
-2 Anarchist
-1 Ancestral Mask
-1 Ancestral Memories
-1 Ancestral Tribute
-1 Ancient Hydra
-1 Ancient Kavu
-1 Ancient Silverback
-1 Ancient Spring
-1 Ancient Ziggurat
-1 Andúril, Flame of the West
-1 Angel of Mercy
-1 Angelfire Crusader
-1 Angelic Blessing
-1 Angelic Chorus
-1 Angelic Curator
-2 Angelic Page
-1 Angelic Wall
-1 Anger
-1 Anguished Unmaking
-1 Animal Boneyard
-1 Animate Artifact
-1 Animate Land
-1 Ankh of Mishra
-1 Antagonism
-1 Anti-Magic Aura
-1 Apocalypse Hydra
-1 Aquamoeba
-1 Aragorn and Arwen, Wed
-2 Aragorn, Company Leader
-1 Aragorn, King of Gondor
-1 Arbor Elf
-1 Arc Mage
-1 Arcane Denial
-2 Arcane Laboratory
-1 Arcane Signet
-1 Archaeological Dig
-1 Archery Training
-1 Archivist of Gondor
-1 Arctic Foxes
-1 Arctic Merfolk
-1 Ardent Militia
-1 Ardent Soldier
-1 Arenson's Aura
-1 Argothian Elder
-1 Argothian Swine
-1 Armadillo Cloak
-1 Armillary Sphere
-1 Armor of Faith
-1 Armored Pegasus
-1 Army Ants
-1 Arnjlot's Ascent
-1 Arrest
-1 Artifact Mutation
-1 Arwen Undómiel
-1 Arwen, Mortal Queen
-1 Arwen, Weaver of Hope
-1 Asceticism
-1 Ash Barrens
-1 Asha's Favor
-1 Ashnod's Altar
-2 Assemble the Entmoot
-1 Atalya, Samite Master
-1 Aura Blast
-1 Aura Flux
-1 Aura Fracture
-1 Aura Graft
-1 Aura Mutation
-1 Aura Shards
-1 Auramancer
-1 Aurochs
-1 Aurora Griffin
-1 Avatar of Might
-1 Aven Archer
-1 Aven Cloudchaser
-1 Aven Fisher
-1 Aven Flock
-1 Aven Shrine
-1 Aven Smokeweaver
-1 Aven Squire
-1 Aven Trailblazer
-1 Aven Trooper
-1 Aven Windreader
-1 Avenger en-Dal
-2 Aysen Bureaucrats
-1 Backlash
-1 Bag End Porter
-3 Balduvian Barbarians
-1 Balduvian Bears
-1 Balduvian Shaman
-1 Balduvian War-Makers
-1 Baleful Stare
-1 Ballista Squad
-1 Balloon Peddler
-1 Balshan Collaborator
-1 Balshan Griffin
-1 Bamboozle
-1 Bandage
-1 Banefire
-1 Banish from Edoras
-1 Banishing Light
-1 Banquet Guests
-1 Barad-dûr
-1 Barbarian Guides
-1 Barbarian Lunatic
-1 Barbarian Outcast
-1 Barbarian Ring
-1 Barbed Field
-1 Barbed Sextant
-1 Barbed Wire
-1 Barishi
-1 Barrin's Codex
-1 Barrin's Unmaking
-1 Barrow-Blade
-1 Basalt Monolith
-1 Bash to Bits
-1 Basking Rootwalla
-1 Bastion Protector
-1 Battle Cry
-1 Battle of Wits
-1 Battle Rampart
-1 Battle Strain
-1 Battle-Scarred Goblin
-2 Battlefield Forge
-1 Battlefield Percher
-1 Beacon Behemoth
-1 Beast Attack
-1 Beast of Burden
-1 Beast Walkers
-1 Beast Within
-2 Befoul
-1 Belbe's Armor
-1 Belbe's Percher
-1 Belbe's Portal
-1 Beloved Chaplain
-1 Benalish Emissary
-1 Benalish Heralds
-1 Benalish Knight
-1 Benalish Lancer
-1 Benalish Trapper
-2 Bereavement
-1 Beregond of the Guard
-1 Bewitching Leechcraft
-1 Bilbo's Ring
-1 Bilbo, Birthday Celebrant
-2 Bilbo, Retired Burglar
-1 Bill Ferny, Bree Swindler
-1 Bill the Pony
-1 Binding Agony
-1 Bird Maiden
-1 Birds of Paradise
-1 Bitter Downfall
-1 Blanchwood Armor
-1 Blanchwood Treefolk
-1 Blasphemous Act
-1 Blasted Landscape
-1 Blaster Mage
-1 Blastoderm
-2 Blaze
-1 Blazing Salvo
-1 Blessed Orator
-1 Blessed Reversal
-1 Blessed Wind
-1 Blessed Wine
-2 Blinding Light
-1 Blockade Runner
-1 Blood Moon
-1 Blood Oath
-1 Blood of the Martyr
-2 Blood Pet
-1 Blood Tyrant
-1 Blood Vassal
-1 Bloodcurdler
-1 Bloodfire Colossus
-1 Bloodfire Dwarf
-1 Bloodfire Infusion
-1 Bloodfire Kavu
-1 Bloodhall Ooze
-1 Blurred Mongoose
-1 Boa Constrictor
-1 Body Snatcher
-1 Bog Down
-1 Bog Glider
-1 Bog Gnarr
-2 Bog Imp
-1 Bog Initiate
-1 Bog Raiders
-1 Bog Rats
-1 Bog Smugglers
-1 Bog Witch
-2 Bog Wraith
-1 Bog Wreckage
-2 Boil
-1 Bola Warrior
-1 Bombadil's Song
-1 Bone Saw
-1 Bone Shaman
-1 Boneshard Slasher
-1 Book of Mazarbul
-1 Book of Rass
-2 Boomerang
-1 Boon of the Wish-Giver
-2 Borne Upon a Wind
-1 Boromir, Gondor's Hope
-2 Boromir, Warden of the Tower
-1 Bouncing Beebles
-1 Brackwater Elemental
-1 Braidwood Cup
-1 Braidwood Sextant
-2 Brainstorm
-1 Brainwash
-1 Brand
-1 Branded Brawlers
-1 Brandywine Farmer
-1 Brass Herald
-1 Brass Secretary
-2 Brass-Talon Chimera
-1 Bravado
-1 Brawl
-1 Breach
-1 Breaking of the Fellowship
-1 Breakthrough
-1 Breath of Darigaaz
-1 Breath of Life
-1 Breathstealer
-1 Briar Patch
-1 Bribery
-1 Brilliant Halo
-1 Brine Shaman
-1 Brood of Cockroaches
-1 Brothers of Fire
-1 Brown Ouphe
-1 Browse
-1 Brushland
-1 Bubbling Beebles
-1 Bubbling Muck
-1 Bull Hippo
-1 Bulwark
-1 Buoyancy
-1 Buried Alive
-1 Burning Sands
-1 Burning Shield Askari
-1 Burnt Offering
-1 Burrowing
-1 Burst of Energy
-1 Butterbur, Bree Innkeeper
-1 Cabal Inquisitor
-1 Cabal Pit
-1 Cabal Ritual
-1 Cabal Shrine
-1 Cabal Surgeon
-1 Cabal Torturer
-1 Cackling Fiend
-1 Cackling Witch
-1 Caldera Kavu
-1 Call for Aid
-1 Call for Unity
-1 Call of the Herd
-1 Call of the Ring
-1 Call of the Wild
-1 Call to Arms
-1 Calming Verse
-2 Caltrops
-1 Cannibalize
-1 Canopy Spider
-1 Canopy Vista
-1 Canyon Minotaur
-1 Capashen Knight
-1 Capashen Standard
-1 Capashen Templar
-1 Capashen Unicorn
-1 Captain of Umbar
-1 Captain's Maneuver
-2 Carapace
-1 Careful Study
-1 Carnophage
-1 Carpet of Flowers
-1 Carrion Beetles
-1 Carrion Wall
-1 Carrion Wurm
-1 Cartographer
-1 Cast into the Fire
-1 Casting of Bones
-2 Castle
-1 Castle Ardenvale
-1 Cat Burglar
-1 Cat Warriors
-1 Catalog
-1 Catalyst Stone
-1 Catastrophe
-1 Cateran Brute
-1 Cateran Kidnappers
-1 Cateran Overlord
-1 Cateran Persuader
-1 Cateran Slaver
-1 Cateran Summons
-1 Cathodion
-1 Cauldron Dance
-1 Caustic Tar
-1 Caustic Wasps
-1 Cave People
-1 Cave Sense
-1 Cave Tiger
-1 Cavern Crawler
-1 Cavern Harpy
-1 Cavern-Hoard Dragon
-1 Caves of Koilos
-1 Cease-Fire
-1 Celeborn the Wise
-1 Celestial Dawn
-1 Celestial Purge
-1 Cemetery Gate
-1 Centaur Garden
-1 Centaur Veteran
-1 Cephalid Aristocrat
-1 Cephalid Broker
-1 Cephalid Coliseum
-1 Cephalid Looter
-1 Cephalid Retainer
-1 Cephalid Scout
-1 Cephalid Shrine
-1 Cephalid Snitch
-1 Ceremonial Guard
-1 Ceta Disciple
-1 Ceta Sanctuary
-1 Chain Lightning
-1 Chainer's Edict
-1 Chainflinger
-1 Chamber of Manipulation
-1 Champions of Minas Tirith
-1 Chance-Met Elves
-1 Change of Heart
-1 Channel
-1 Charcoal Diamond
-1 Charging Paladin
-1 Charging Troll
-1 Charm Peddler
-1 Charmed Griffin
-1 Charnelhoard Wurm
-1 Chatter of the Squirrel
-1 Chieftain en-Dal
-1 Child of Alara
-1 Childhood Horror
-1 Chill
-1 Chilling Apparition
-1 Chime of Night
-1 Chimeric Idol
-1 Chlorophant
-1 Cho-Arrim Bruiser
-1 Cho-Arrim Legate
-1 Cho-Manno's Blessing
-1 Cho-Manno, Revolutionary
-1 Choked Estuary
-1 Chromatic Lantern
-1 Chub Toad
-1 Churning Eddy
-1 Cinder Crawler
-1 Cinder Elemental
-1 Cinder Shade
-4 Circle of Protection: Black
-4 Circle of Protection: Blue
-5 Circle of Protection: Green
-4 Circle of Protection: Red
-4 Circle of Protection: White
-1 Cirith Ungol Patrol
-1 Citadel of Pain
-1 Citanul Flute
-1 Citanul Hierophants
-1 Clairvoyance
-1 Claws of Gix
-1 Clear
-1 Clergy of the Holy Nimbus
-1 Cliffrunner Behemoth
-1 Clifftop Retreat
-1 Cloak of Confusion
-1 Cloak of Invisibility
-1 Cloak of Mists
-1 Clockwork Steed
-1 Close Quarters
-1 Cloud Cover
-1 Cloud of Faeries
-1 Cloud Sprite
-1 Cloudchaser Eagle
-1 Cloudskate
-1 Cloudstone Curio
-1 Coalition Flag
-1 Coalition Honor Guard
-1 Coalition Victory
-1 Coastal Drake
-1 Coastal Hornclaw
-1 Coastal Piracy
-1 Coastal Tower
-1 Cocoon
-1 Coercion
-1 Coffin Purge
-1 Cognivore
-1 Coiled Tinviper
-1 Coiling Woodworm
-1 Cold Snap
-1 Collective Unconscious
-1 Colos Yearling
-1 Colossal Whale
-1 Combat Celebrant
-1 Command Tower
-1 Commander's Sphere
-1 Common Cause
-1 Complex Automaton
-2 Compost
-1 Compulsion
-1 Concentrate
-1 Confessor
-2 Confiscate
-1 Conflux
-1 Confound
-1 Conquer
-1 Consider
-1 Constricting Tendrils
-1 Consume Strength
-1 Controlled Instincts
-1 Convalescence
-1 Conviction
-1 Cooperation
-1 Copper Gnomes
-1 Copper-Leaf Angel
-1 Coral Atoll
-1 Coral Helm
-2 Coral Merfolk
-1 Coral Net
-1 Cornered Market
-2 Corrupt
-1 Corrupted Roots
-1 Corsairs of Umbar
-1 Council's Deliberation
-4 Counterspell
-1 Countersquall
-1 Court Homunculus
-1 Court of Ire
-1 Crackling Club
-1 Crash
-1 Crash of Rhinos
-1 Crashing Centaur
-1 Craven Giant
-1 Crazed Firecat
-1 Crazed Skirge
-2 Creature Bond
-1 Credit Voucher
-2 Creeping Mold
-1 Crenellated Wall
-1 Crimson Acolyte
-1 Crimson Hellkite
-1 Crimson Kobolds
-1 Crippling Fatigue
-1 Cromat
-1 Crooked Scales
-1 Crop Rotation
-1 Crosis's Attendant
-1 Crosis's Catacombs
-1 Crosis's Charm
-2 Crossbow Infantry
-1 Crosswinds
-1 Crown of Flames
-1 Crown of Gondor
-1 Crumbling Necropolis
-1 Crumbling Sanctuary
-1 Crypt Creeper
-1 Crypt Incursion
-1 Crypt Rats
-1 Crystal Chimes
-2 Crystal Rod
-1 Cultivate
-1 Cumber Stone
-1 Cuombajj Witches
-1 Curfew
-1 Curiosity
-1 Cursed Flesh
-1 Cursed Totem
-1 Customs Depot
-1 Cyclopean Mummy
-1 Cylian Sunsinger
-1 Círdan the Shipwright
-4 D'Avenant Archer
-1 Dakmor Lancer
-4 Daraja Griffin
-1 Darba
-1 Darigaaz's Attendant
-1 Darigaaz's Caldera
-1 Darigaaz's Charm
-1 Daring Apprentice
-1 Daring Leap
-3 Dark Banishing
-1 Dark Hatchling
-1 Dark Maze
-3 Dark Ritual
-1 Dark Sphere
-1 Dark Suspicions
-1 Dark Temper
-1 Dark Triumph
-1 Darkest Hour
-1 Darkling Stalker
-1 Darklit Gargoyle
-1 Darkwater Catacombs
-1 Darkwater Egg
-1 Darting Merfolk
-1 Dauthi Jackal
-1 Dauthi Trapper
-1 Dawn of a New Age
-1 Dawn of Hope
-1 Dawnstrider
-1 Daze
-1 Dead Ringers
-1 Deadapult
-2 Deadly Insect
-1 Dearly Departed
-1 Death Bomb
-1 Death Charmer
-1 Death Grasp
-1 Death Mutation
-1 Death or Glory
-1 Death Spark
-1 Death Stroke
-2 Death Ward
-1 Death's Duet
-1 Deceive the Messenger
-1 Decompose
-1 Decree of Pain
-1 Dedicated Martyr
-2 Deep Analysis
-1 Deep Reconnaissance
-1 Deep Water
-1 Deepwood Drummer
-1 Deepwood Elder
-1 Deepwood Ghoul
-1 Deepwood Legate
-1 Deepwood Tantiv
-1 Deepwood Wolverine
-1 Defender en-Vec
-1 Defender of Chaos
-1 Defender of Law
-1 Defensive Formation
-1 Defiant Falcon
-1 Defiant Vanguard
-1 Defiling Tears
-1 Dega Disciple
-1 Dega Sanctuary
-1 Dehydration
-2 Delighted Halfling
-1 Delirium
-1 Deluge
-1 Delusions of Mediocrity
-1 Dematerialize
-1 Demolish
-1 Demonic Consultation
-1 Demoralize
-1 Denethor, Ruling Steward
-1 Denethor, Stone Seer
-1 Dense Foliage
-1 Derelor
-1 Desert Twister
-1 Desolate Lighthouse
-1 Desolation Angel
-1 Despoil
-1 Despondency
-1 Destructive Flow
-1 Destructive Urge
-1 Devastate
-1 Devastation Tide
-1 Devoted Caretaker
-1 Devouring Deep
-1 Devout Witness
-1 Diabolic Servitude
-1 Diabolic Tutor
-1 Didgeridoo
-1 Diligent Farmhand
-1 Diminishing Returns
-1 Diplomatic Escort
-1 Diplomatic Immunity
-1 Dire Wolves
-1 Dirtwater Wraith
-1 Dirty Wererat
-1 Disappear
-1 Disciple of Grace
-1 Disciple of Kangee
-1 Disciple of Law
-1 Discordant Dirge
-1 Discordant Spirit
-1 Disease Carriers
-1 Diseased Vermin
-1 Disempower
-6 Disenchant
-1 Dismantling Blow
-1 Dismiss
-2 Disorder
-1 Display of Power
-1 Disruptive Student
-1 Diversionary Tactics
-1 Divine Light
-1 Divine Offering
-1 Divine Retribution
-1 Divine Sacrament
-1 Diving Griffin
-1 Dizzying Gaze
-1 Dodecapod
-1 Dogged Hunter
-1 Dominaria's Judgment
-1 Dominate
-1 Doomsday
-1 Door of Destinies
-2 Doors of Durin
-1 Dormant Volcano
-1 Douse
-1 Downhill Charge
-1 Drag Down
-1 Dragon Arch
-1 Dragon Blood
-1 Dragon Mask
-1 Dragonskull Summit
-1 Dragonsoul Knight
-1 Drake Hatchling
-1 Drake-Skull Cameo
-1 Dralnu's Crusade
-1 Dralnu's Pet
-1 Dreadwing
-1 Dream Cache
-1 Dream Prowler
-1 Dream Thrush
-1 Dream Tides
-1 Dreams of the Dead
-1 Dreamwinder
-1 Dredge
-1 Dregs of Sorrow
-1 Drift of the Dead
-1 Drifting Meadow
-1 Dromar's Attendant
-1 Dromar, the Banisher
-1 Dromosaur
-2 Drowned
-1 Drowned Catacomb
-2 Drudge Skeletons
-1 Drudge Spell
-1 Druid Lyrist
-1 Druid's Call
-1 Dry Spell
-1 Dungeon Shade
-2 Dunland Crebain
-2 Duress
-1 Durkwood Boars
-1 Dusk // Dawn
-1 Dusk Imp
-1 Duskwalker
-1 Dwarven Grunt
-1 Dwarven Landslide
-1 Dwarven Nomad
-1 Dwarven Patrol
-1 Dwarven Pony
-1 Dwarven Recruiter
-1 Dwarven Ruins
-1 Dwarven Sea Clan
-1 Dwarven Shrine
-1 Dwarven Strike Force
-1 Dwarven Trader
-1 Dwarven Weaponsmith
-1 Dwell on the Past
-1 Dying Wail
-1 Dúnedain Blade
-1 Dúnedain Rangers
-1 Eager Cadet
-1 Eagles of the North
-1 Earth Rift
-1 Earthlore
-1 Earthquake
-1 East-Mark Cavalier
-1 Easterling Vanguard
-1 Eastern Paladin
-1 Eastfarthing Farmer
-1 Ebony Treefolk
-1 Ekundu Griffin
-1 Elder Mastery
-1 Electryte
-1 Elephant Ambush
-1 Elephant Grass
-1 Elfhame Palace
-1 Elfhame Sanctuary
-2 Elite Archers
-1 Elkin Bottle
-1 Elrond of the White Council
-2 Elrond, Lord of Rivendell
-2 Elrond, Master of Healing
-1 Elven Cache
-1 Elven Farsight
-1 Elven Riders
-1 Elves of Deep Shadow
-1 Elvish Archdruid
-2 Elvish Archers
-2 Elvish Champion
-1 Elvish Healer
-1 Elvish Herder
-1 Elvish Lookout
-1 Elvish Lyrist
-1 Elvish Mariner
-1 Elvish Mystic
-2 Elvish Piper
-1 Elvish Ranger
-1 Elvish Visionary
-1 Elvish Warmaster
-1 Embargo
-1 Ember Beast
-1 Ember Weaver
-1 Emblazoned Golem
-1 Embolden
-1 Emerald Dragonfly
-1 Enchanted Being
-1 Enchantment Alteration
-1 Encroach
-1 Endangered Armodon
-1 Endbringer's Revel
-1 Endoskeleton
-1 Energy Flux
-1 Enervate
-2 Enfeeblement
-1 Engineered Plague
-1 Engulfing Flames
-1 Enlistment Officer
-1 Enraged Huorn
-1 Enslaved Dwarf
-1 Ensnare
-1 Ent's Fury
-1 Ent-Draught Basin
-1 Entangler
-1 Entish Restoration
-1 Equinox
-1 Erebor Flamesmith
-1 Erestor of the Council
-1 Erkenbrand, Lord of Westfold
-1 Erosion
-1 Errant Minion
-1 Errantry
-1 Erratic Portal
-1 Ertai's Trickery
-1 Escape Artist
-1 Escape from Orthanc
-1 Escape Routes
-1 Esper Cormorants
-1 Esperzoa
-1 Esquire of the King
-1 Essence Filter
-1 Essence Flare
-1 Essence Vortex
-1 Essence Warden
-1 Ethersworn Adjudicator
-1 Evaporate
-1 Evasive Action
-1 Everflowing Chalice
-1 Everglades
-1 Evil Eye of Orms-by-Gore
-1 Evolving Wilds
-1 Excavation
-1 Excise
-1 Exclude
-1 Execute
-1 Exhaustion
-1 Exhume
-1 Exile
-1 Exotic Curse
-1 Exotic Disease
-2 Exotic Orchard
-1 Expendable Troops
-1 Exploding Borders
-1 Explosive Growth
-1 Expunge
-1 Extortion
-1 Extract
-1 Extract from Darkness
-1 Extractor Demon
-1 Extruder
-1 Eye of Yawgmoth
-1 Face of Fear
-1 Faceless Butcher
-1 Fact or Fiction
-1 Fade Away
-1 Faerie Mechanist
-1 Faerie Squadron
-1 Faith Healer
-1 Faithless Looting
-2 Fall of Cair Andros
-1 Fall of Gil-galad
-3 Fallen Angel
-1 Falling Timber
-1 Fallow Earth
-1 False Dawn
-1 False Demise
-1 Falter
-2 Familiar Ground
-1 Famished Ghoul
-1 Fanatical Devotion
-2 Fangorn, Tree Shepherd
-1 Fanning the Flames
-1 Far Wanderings
-2 Faramir, Field Commander
-2 Faramir, Prince of Ithilien
-1 Faramir, Steward of Gondor
-1 Farhaven Elf
-2 Farmer Cotton
-1 Farseek
-1 Fatal Blow
-1 Fatigue
-1 Fault Riders
-1 Fealty to the Realm
-3 Fear
-1 Fear, Fire, Foes!
-1 Feast of the Unicorn
-1 Feast or Famine
-1 Feasting Hobbit
-1 Fecundity
-1 Feed the Swarm
-1 Fell the Mighty
-2 Femeref Archers
-1 Femeref Healer
-1 Femeref Scouts
-1 Fen Stalker
-1 Fend Off
-1 Feral Shadow
-1 Ferocity
-1 Feroz's Ban
-2 Fertile Ground
-1 Fervent Charge
-1 Fervent Denial
-1 Festering Wound
-1 Festival
-1 Fetid Horror
-1 Fevered Strength
-1 Field of Ruin
-1 Field Surgeon
-1 Field-Tested Frying Pan
-1 Fiend Hunter
-1 Fiery Fall
-1 Fiery Inscription
-1 Fiery Mantle
-1 Fiery Temper
-1 Fighting Drake
-1 Filigree Fracture
-1 Filthy Cur
-1 Final Fortune
-1 Fire Ants
-2 Fire Diamond
-1 Fire Elemental
-1 Fire of Orthanc
-1 Firebolt
-1 Firebrand Ranger
-1 Firebreathing
-1 Fires of Mount Doom
-1 Fires of Yavimaya
-1 Firescreamer
-1 Fit of Rage
-1 Flailing Ogre
-1 Flailing Soldier
-1 Flame Burst
-2 Flame of Anor
-1 Flame Rift
-1 Flame Spirit
-1 Flame Wave
-1 Flamerush Rider
-1 Flameshot
-1 Flametongue Kavu
-1 Flaming Gambit
-1 Flaming Sword
-2 Flare
-1 Flash Counter
-1 Flash of Defiance
-1 Flashfires
-1 Flay
-1 Fledgling Djinn
-1 Fledgling Imp
-1 Fledgling Osprey
-1 Fleetfoot Panther
-1 Flesh Reaver
-1 Fleshformer
-3 Flight
-1 Fling
-1 Flint Golem
-1 Floating Shield
-1 Flooded Grove
-1 Floodgate
-1 Flowering Field
-1 Flowering of the White Tree
-1 Flowstone Armor
-1 Flowstone Blade
-1 Flowstone Charger
-1 Flowstone Hellion
-1 Flowstone Overseer
-1 Flowstone Shambler
-1 Flowstone Slide
-1 Flowstone Strike
-1 Flowstone Surge
-1 Flowstone Thopter
-1 Flowstone Wall
-1 Fluctuator
-1 Flying Carpet
-1 Fodder Cannon
-4 Fog
-1 Fog Bank
-1 Fog Elemental
-1 Fog of Gnats
-1 Fog on the Barrow-Downs
-1 Fog Patch
-1 Foil
-1 Folk of An-Havva
-1 Folk of the Pines
-1 Font of Mythos
-2 Foray of Orcs
-1 Forbidden Alchemy
-2 Force Spike
-1 Foreboding Ruins
-1 Foreshadow
-9 Forest
-2 Forge Anew
-1 Forsaken City
-1 Forth Eorlingas!
-1 Fortified Village
-1 Fortitude
-1 Foul Familiar
-2 Foul Imp
-1 Foul Presence
-1 Fountain of Cho
-1 Fountain of Youth
-1 Fountain Watch
-1 Foxfire
-1 Frantic Purification
-1 Frenetic Ogre
-1 Frenzied Tilling
-1 Fresh Volunteers
-1 Friendly Rivalry
-1 Frightcrawler
-2 Frodo Baggins
-2 Frodo, Adventurous Hobbit
-1 Frodo, Determined Hero
-2 Frodo, Sauron's Bane
-1 Frontier Warmonger
-1 Frontline Medic
-1 Frontline Sage
-1 Frostboil Snarl
-1 Fugue
-1 Fumigate
-1 Fungal Shambler
-1 Furious Assault
-1 Furnace Brood
-1 Furnace Spirit
-1 Furycalm Snarl
-1 Fusion Elemental
-1 Fylgja
-2 Fyndhorn Brownie
-1 Fyndhorn Elder
-1 Fyndhorn Elves
-1 Gaea's Balance
-1 Gaea's Bounty
-1 Gaea's Embrace
-1 Gaea's Herald
-1 Gaea's Might
-1 Gaea's Skyfolk
-1 Gainsay
-1 Galadhrim Ambush
-1 Galadhrim Bow
-1 Galadhrim Guide
-3 Galadriel of Lothlórien
-2 Galadriel, Elven-Queen
-1 Galadriel, Gift-Giver
-1 Galina's Knight
-1 Gallantry
-1 Gamekeeper
-1 Gandalf the White
-1 Gandalf's Sanction
-2 Gandalf, Friend of the Shire
-1 Gandalf, Westward Voyager
-1 Gandalf, White Rider
-2 Gang of Elk
-1 Gangrenous Zombies
-1 Gaseous Form
-1 Generous Ent
-1 Genesis Wave
-1 Geothermal Crevice
-1 Gerrard Capashen
-1 Gerrard's Command
-1 Gerrard's Irregulars
-1 Gerrard's Verdict
-1 Gerrard's Wisdom
-1 Ghastly Demise
-1 Ghitu Fire
-1 Ghitu Fire-Eater
-1 Ghitu Slinger
-1 Ghitu War Cry
-1 Ghost Quarter
-1 Ghost Ship
-1 Ghostly Flame
-1 Ghostly Wings
-2 Giant Albatross
-1 Giant Caterpillar
-2 Giant Cockroach
-3 Giant Growth
-1 Giant Mantis
-1 Giant Octopus
-1 Giant Shark
-1 Giant Slug
-2 Giant Spider
-1 Giant Strength
-1 Giant Tortoise
-1 Giant Turtle
-1 Gift of Strands
-1 Gilded Goose
-1 Gilraen, Dúnedain Protector
-1 Giltspire Avenger
-1 Gimli of the Glittering Caves
-1 Gimli's Axe
-1 Gimli's Fury
-2 Gimli, Counter of Kills
-2 Gimli, Mournful Avenger
-1 Glacial Fortress
-2 Glacial Wall
-1 Glade Gnarr
-1 Glamdring
-1 Gleam of Resistance
-1 Glimmering Angel
-1 Glittering Lion
-1 Glittering Lynx
-1 Global Ruin
-1 Glorfindel, Dauntless Rescuer
-1 Glorious Anthem
-1 Glorious Gale
-1 Gluttonous Slime
-1 Glyph of Delusion
-1 Glyph of Destruction
-1 Glyph of Doom
-1 Glyph of Life
-1 Glyph of Reincarnation
-1 Glóin, Dwarf Emissary
-1 Go for the Throat
-1 Goblin Assailant
-1 Goblin Berserker
-1 Goblin Chariot
-1 Goblin Cratermaker
-1 Goblin Dark-Dwellers
-2 Goblin Digging Team
-2 Goblin Elite Infantry
-1 Goblin Festival
-1 Goblin Fireleaper
-2 Goblin Gardener
-1 Goblin Glider
-2 Goblin Hero
-1 Goblin King
-1 Goblin Legionnaire
-1 Goblin Masons
-2 Goblin Matron
-1 Goblin Offensive
-1 Goblin Outlander
-2 Goblin Raider
-1 Goblin Razerunners
-1 Goblin Ringleader
-1 Goblin Sappers
-1 Goblin Ski Patrol
-2 Goblin Spelunkers
-1 Goblin Spy
-1 Goblin Trenches
-1 Goblin War Buggy
-1 Goham Djinn
-1 Goldberry, River-Daughter
-1 Goliath Beetle
-1 Gollum's Bite
-1 Gollum, Obsessed Stalker
-3 Gollum, Patient Plotter
-1 Gollum, Scheming Guide
-1 Gorbag of Minas Morgul
-2 Gorilla Chieftain
-1 Gorilla Pack
-1 Gorilla Shaman
-1 Gorilla Titan
-1 Gorilla Warrior
-2 Gothmog, Morgul Lieutenant
-1 Granite Grip
-1 Grapeshot Catapult
-1 Grave Defiler
-1 Grave Servitude
-1 Gravebane Zombie
-1 Gravebind
-4 Gravedigger
-1 Gravegouger
-1 Graypelt Refuge
-1 Great Defender
-1 Great Hall of the Citadel
-1 Great Oak Guardian
-1 Great Wall
-1 Greater Good
-1 Greater Realm of Preservation
-1 Greed
-1 Greel's Caress
-1 Greel, Mind Raker
-1 Greener Pastures
-1 Grey Havens Navigator
-1 Grey Host Reinforcements
-1 Grishnákh, Brash Instigator
-1 Grixis Illusionist
-1 Grixis Slavedriver
-1 Grizzled Wolverine
-2 Grizzly Bears
-1 Grond, the Gatebreaker
-1 Groundskeeper
-1 Growth Spiral
-1 Gríma Wormtongue
-1 Gríma, Saruman's Footman
-1 Guard Dogs
-1 Guardian Angel
-1 Guided Passage
-1 Gulf Squid
-1 Guma
-1 Gurzigost
-1 Gush
-1 Guttersnipe
-1 Gwafa Hazid, Profiteer
-1 Gwaihir the Windlord
-1 Gwaihir, Greatest of the Eagles
-1 Hail Storm
-1 Halam Djinn
-1 Halberdier
-2 Haldir, Lórien Lieutenant
-1 Hallowed Healer
-1 Hammerhead Shark
-1 Hammerheim
-1 Haradrim Spearmaster
-1 Harmattan Efreet
-1 Harmonic Convergence
-1 Harmonize
-1 Harrow
-1 Harsh Mentor
-1 Harvest Mage
-1 Harvest Wurm
-1 Hasran Ogress
-1 Haunt of the Dead Marshes
-1 Haunted Angel
-1 Haunting Apparition
-1 Havenwood Battleground
-1 Hawkeater Moth
-1 Hazy Homunculus
-1 Headless Horseman
-1 Headlong Rush
-1 Headstone
-5 Healing Salve
-1 Heart Warden
-1 Heat of Battle
-1 Heat Ray
-1 Heat Wave
-1 Heaven's Gate
-1 Heavy Ballista
-1 Hecatomb
-1 Heightened Awareness
-1 Heirloom Blade
-1 Helionaut
-1 Hell-Bent Raider
-1 Hellkite Hatchling
-1 Hellspark Elemental
-1 Helm of Awakening
-1 Henge Guardian
-1 Henge of Ramos
-1 Herald's Horn
-1 Hermetic Study
-1 Hero's Resolve
-1 Heroic Defiance
-1 Heroic Intervention
-2 Hibernation
-1 Hickory Woodlot
-1 Hidden Guerrillas
-1 Hidden Herd
-1 Hidden Horror
-1 Hidden Predators
-1 Hidden Retreat
-1 Hidden Stag
-1 High Market
-1 High Seas
-1 Highway Robber
-1 Hill Giant
-1 Hinterland Harbor
-1 Hired Giant
-1 Hithlain Knots
-1 Hithlain Rope
-1 Hobbit's Sting
-1 Hobble
-1 Holistic Wisdom
-2 Hollow Dogs
-1 Holy Armor
-2 Holy Day
-1 Holy Light
-2 Holy Strength
-1 Honor Guard
-1 Honorable Scout
-1 Hooded Kavu
-1 Hoodwink
-1 Hopping Automaton
-1 Horn of Gondor
-1 Horn of Ramos
-2 Horn of the Mark
-1 Horned Cheetah
-1 Horned Kavu
-1 Horned Troll
-2 Horned Turtle
-1 Hornet Cobra
-1 Hornet Queen
-1 Horror of Horrors
-1 Horses of the Bruinen
-1 Horseshoe Crab
-1 Hostage Taker
-3 Howl from Beyond
-1 Howling Gale
-1 Howling Mine
-1 Howling Wolf
-1 Hulking Cyclops
-1 Hulking Ogre
-1 Hull Breach
-1 Humble
-1 Humble Defector
-1 Hunding Gjornersen
-1 Hungry Mist
-1 Hunted Wumpus
-1 Hunting Drake
-1 Hunting Kavu
-1 Hurloon Minotaur
-1 Hurricane
-1 Hush
-1 Hydromorph Guardian
-1 Hydromorph Gull
-1 Hymn of Rebirth
-1 Hyperion Blacksmith
-1 Hypnotic Cloud
-1 Hypochondria
-1 Ice Cave
-1 Iceberg
-1 Ichneumon Druid
-1 Ignite Disorder
-1 Ignoble Soldier
-1 Ill-Gotten Gains
-1 Illuminate
-1 Illuminated Wings
-1 Illusionary Forces
-1 Imaginary Pet
-1 Immobilizing Ink
-1 Implode
-1 Imposing Visage
-1 Improvised Club
-1 Impulsive Maneuvers
-1 In the Darkness Bind Them
-1 Incendiary
-1 Incinerate
-1 Increasing Devotion
-1 Indentured Djinn
-1 Indestructible Aura
-1 Index
-1 Infantry Veteran
-1 Infected Vermin
-1 Infectious Horror
-1 Infernal Genesis
-1 Infernal Medusa
-1 Inferno Titan
-1 Infiltrate
-1 Inflame
-1 Infuse
-1 Inherited Envelope
-1 Inkwell Leviathan
-1 Innocent Blood
-1 Inquisition
-1 Inscription of Abundance
-1 Insight
-1 Insolence
-2 Inspiration
-1 Instigator
-1 Insubordination
-1 Intimidation
-2 Intrepid Hero
-1 Invigorate
-1 Invigorating Falls
-1 Inviolability
-1 Ioreth of the Healing House
-1 Iridescent Drake
-1 Irini Sengir
-2 Iron Star
-1 Iron Tusk Elephant
-1 Iron-Heart Chimera
-1 Ironclaw Curse
-1 Irrigation Ditch
-8 Island
-1 Isolated Chapel
-1 Isolation at Orthanc
-1 Ithilien Kingfisher
-1 Ivory Charm
-2 Ivory Cup
-1 Ivory Guardians
-1 Ivory Mask
-1 Ivy Seer
-1 Jabari's Banner
-1 Jaded Response
-1 Jagged Lightning
-1 Jalum Tome
-1 Jeweled Torque
-1 Jhessian Balmgiver
-1 Jhoira's Toolbox
-1 Jhovall Rider
-1 Jilt
-1 Jinxed Ring
-1 Jolrael's Centaur
-1 Jolrael's Favor
-1 Jolt
-1 Jolting Merfolk
-1 Joven's Tools
-1 Juju Bubble
-1 Jump
-1 Jungle Barrier
-1 Jungle Basin
-1 Juniper Order Advocate
-1 Juniper Order Druid
-1 Kaleidostone
-1 Kamahl's Desire
-1 Kamahl's Sledge
-1 Kamahl, Pit Fighter
-1 Karakas
-1 Karoo
-1 Karoo Meerkat
-1 Karplusan Forest
-1 Karplusan Giant
-1 Kasimir the Lone Wolf
-1 Kavu Aggressor
-1 Kavu Chameleon
-1 Kavu Climber
-1 Kavu Glider
-1 Kavu Howler
-1 Kavu Recluse
-1 Kavu Runner
-1 Kavu Scout
-1 Kederekt Parasite
-1 Keeper of the Flame
-1 Keeper of the Mind
-2 Keepers of the Faith
-1 Keldon Arsonist
-1 Keldon Battlewagon
-1 Keldon Berserker
-1 Keldon Mantle
-1 Keldon Twilight
-1 Keldon Vandals
-1 Kelsinko Ranger
-1 King Crab
-2 King of the Oathbreakers
-1 Kingfisher
-1 Kirtar's Desire
-1 Kismet
-2 Kjeldoran Dead
-1 Kjeldoran Guard
-1 Kjeldoran Phalanx
-1 Kjeldoran Skyknight
-1 Kjeldoran Warrior
-1 Knight Errant
-1 Knight of the Keep
-1 Knight of the Reliquary
-1 Knighthood
-1 Knights of Dol Amroth
-1 Knollspine Dragon
-1 Knotvine Mystic
-1 Kobold Taskmaster
-1 Kor Chant
-1 Kor Haven
-1 Kranioceros
-1 Kris Mage
-1 Krosan Archer
-1 Krosan Avenger
-1 Krosan Constrictor
-1 Krovikan Plague
-1 Krovikan Sorcerer
-1 Kukemssa Serpent
-1 Kyren Archive
-1 Kyren Glider
-1 Kyren Legate
-1 Kyren Negotiations
-1 Kyren Sniper
-1 Kyren Toy
-1 Kyscu Drake
-1 Laccolith Grunt
-1 Laccolith Rig
-1 Laccolith Whelp
-1 Lancers en-Kor
-1 Land Grant
-1 Landroval, Horizon Witness
-1 Landslide
-1 Languish
-1 Lapse of Certainty
-1 Laquatus's Creativity
-1 Larceny
-2 Lash of the Balrog
-1 Lashknife
-1 Lashknife Barrier
-1 Last Caress
-1 Last March of the Ents
-1 Last Rites
-1 Last Stand
-1 Last-Ditch Effort
-1 Lat-Nam's Legacy
-1 Latulla's Orders
-1 Latulla, Keldon Overseer
-1 Launch
-1 Lava Axe
-1 Lava Blister
-1 Lava Burst
-1 Lava Zombie
-1 Lawbringer
-1 Lay of the Land
-1 Lay Waste
-2 Lead Golem
-1 Leaf Dancer
-1 Leap
-1 Learn from the Past
-1 Legacy Weapon
-1 Legions of Lim-Dûl
-1 Legolas Greenleaf
-2 Legolas, Counter of Kills
-3 Legolas, Master Archer
-1 Lembas
-2 Leshrac's Rite
-1 Lesser Gargadon
-1 Levitation
-1 Ley Line
-1 Liberate
-1 Lidless Gaze
-1 Life Burst
-1 Life Chisel
-1 Lifetap
-1 Light of Day
-1 Lightbringer
-1 Lightning Angel
-2 Lightning Blast
-1 Lightning Dart
-1 Lightning Elemental
-1 Lightning Greaves
-1 Lightning Hounds
-1 Lightning Reflexes
-1 Lignify
-1 Lilting Refrain
-1 Lim-Dûl's Cohort
-1 Lim-Dûl's Vault
-1 Limestone Golem
-1 Lingering Mirage
-1 Liquid Fire
-1 Liquify
-1 Lithatog
-1 Living Airship
-1 Living Death
-1 Living Terrain
-1 Llanowar Cavalry
-1 Llanowar Dead
-1 Llanowar Elite
-2 Llanowar Elves
-1 Llanowar Knight
-1 Llanowar Vanguard
-1 Loafing Giant
-2 Lobelia Sackville-Baggins
-1 Lobelia, Defender of Bag End
-1 Lobotomy
-1 Lone Wolf
-1 Lonely Sandbar
-1 Long List of the Ents
-1 Longbow Archer
-1 Longhorn Firebeast
-2 Looming Shade
-1 Lord of Atlantis
-1 Lord of the Nazgûl
-2 Lossarnach Captain
-1 Lost Isle Calling
-1 Lost Soul
-1 Lost to Legend
-1 Lothlórien Blade
-1 Lothlórien Lookout
-1 Lotho, Corrupt Shirriff
-1 Lotus Blossom
-1 Lull
-1 Lumbering Satyr
-1 Luminous Guardian
-1 Lunge
-4 Lure
-1 Lurking Evil
-1 Lurking Jackals
-1 Lórien Revealed
-1 Mad Dog
-1 Maelstrom Archangel
-1 Mage il-Vec
-1 Mageta the Lion
-1 Mageta's Boon
-1 Maggot Carrier
-1 Maggot Therapy
-1 Magister Sphinx
-1 Magistrate's Veto
-1 Magma Burst
-1 Magma Vein
-1 Magnetic Web
-1 Magnify
-1 Magnigoth Treefolk
-1 Malachite Talisman
-1 Malevolent Awakening
-1 Malfegor
-1 Malicious Advice
-1 Mana Breach
-1 Mana Clash
-2 Mana Cylix
-1 Mana Leech
-1 Mana Prism
-1 Manacles of Decay
-1 Manaforce Mace
-3 Maniacal Rage
-1 Manipulate Fate
-1 Manta Riders
-1 Mantis Engine
-1 Many Partings
-1 Marble Diamond
-1 March from the Black Gate
-1 Mark of Asylum
-1 Mark of Fury
-1 Marker Beetles
-1 Maro
-1 Marsh Boa
-1 Marsh Crocodile
-1 Marsh Gas
-1 Marshal's Anthem
-1 Martial Coup
-1 Martyr's Cause
-1 Martyrs' Tomb
-1 Mask of Intolerance
-1 Mask of Law and Grace
-1 Mask of the Mimic
-1 Massacre
-1 Master Healer
-1 Master Transmuter
-1 Matca Rioters
-1 Matopi Golem
-1 Mauhúr, Uruk-hai Captain
-1 Medicine Bag
-1 Meekstone
-1 Meglonoth
-1 Meltdown
-2 Memory Lapse
-1 Meneldor, Swift Savior
-1 Mental Discipline
-1 Mentor of the Meek
-1 Mercadia's Downfall
-1 Mercadian Bazaar
-1 Merciless Executioner
-1 Merfolk Looter
-3 Merfolk of the Pearl Trident
-1 Merfolk Raiders
-1 Merfolk Seer
-2 Meriadoc Brandybuck
-1 Merry, Esquire of Rohan
-2 Merry, Warden of Isengard
-1 Mesa Falcon
-1 Mesa Pegasus
-1 Mesmeric Fiend
-1 Mesmeric Trance
-1 Metallic Sliver
-1 Metamorphic Wurm
-1 Metathran Elite
-1 Metathran Soldier
-1 Metathran Zombie
-1 Meteor Crater
-1 Meteor Shower
-1 Metrognome
-1 Midnight Ritual
-1 Midsummer Revel
-1 Might of Alara
-1 Might of Oaks
-1 Might Weaver
-1 Militant Monk
-1 Millikin
-1 Millstone
-1 Minas Tirith
-1 Mind Burst
-1 Mind Extraction
-1 Mind Games
-1 Mind Over Matter
-1 Mind Peel
-1 Mind Ravel
-1 Mind Rot
-1 Mind Slash
-1 Mind Sludge
-1 Mind Stone
-1 Mind Swords
-1 Mind Warp
-1 Mindless Automaton
-1 Mindslicer
-1 Mine Bearer
-1 Mine Layer
-2 Mines of Moria
-1 Minotaur Explorer
-1 Minotaur Illusionist
-1 Minotaur Tactician
-1 Miraculous Recovery
-1 Mire Kavu
-2 Mirkwood Bats
-1 Mirkwood Elk
-1 Mirkwood Spider
-1 Mirkwood Trapper
-1 Mirror of Galadriel
-1 Mirror Strike
-1 Mirror-Sigil Sergeant
-1 Mirrormere Guardian
-1 Mirrorwood Treefolk
-1 Mischievous Poltergeist
-1 Misshapen Fiend
-1 Misstep
-1 Mistfolk
-1 Mithril Coat
-1 Mob Justice
-1 Mob Mentality
-1 Mobile Fort
-2 Model of Unity
-1 Mogg Jailer
-1 Mogg Salvage
-1 Mogg Sentry
-1 Mogg Toady
-1 Molten Frame
-1 Molting Harpy
-1 Moment of Silence
-1 Moment's Peace
-1 Momentum
-1 Monk Idealist
-1 Monk Realist
-1 Monstrosity of the Lake
-1 Monstrous Growth
-1 Moonlit Wake
-1 Moor Fiend
-1 Morale
-1 Morbid Hunger
-1 Mordor Muster
-1 Mordor Trebuchet
-1 Morgue Theft
-1 Morgue Thrull
-1 Morgue Toad
-1 Morgul-Knife Wound
-1 Moria Marauder
-1 Moria Scavenger
-1 Mortify
-1 Mortiphobia
-1 Mortivore
-2 Moss Diamond
-1 Moss Monster
-1 Mossdog
-1 Mossfire Valley
-1 Motivated Pony
-1 Mount Doom
-8 Mountain
-2 Mountain Goat
-1 Mountain Stronghold
-1 Mournful Zombie
-2 Mourning
-1 Mulch
-1 Multani's Acolyte
-1 Multani's Decree
-1 Multani's Harmony
-1 Mungha Wurm
-1 Murderous Betrayal
-1 Murmuring Bosk
-1 Muscle Burst
-1 Mushroom Watchdogs
-1 Muzzle
-1 Mystic Compass
-1 Mystic Confluence
-1 Mystic Crusader
-1 Mystic Enforcer
-1 Mystic Familiar
-1 Mystic Penitent
-1 Mystic Remora
-1 Mystic Snake
-1 Mystic Visionary
-1 Mystic Zealot
-1 Mystical Tutor
-1 Nacatl Hunt-Pride
-1 Nacatl Outlander
-1 Nacatl Savage
-1 Nakaya Shade
-1 Nameless Race
-1 Nantuko Calmer
-1 Nantuko Disciple
-1 Nantuko Elder
-1 Nantuko Mentor
-1 Nantuko Shrine
-1 Narcissism
-2 Nasty End
-2 Nausea
-4 Nazgûl
-1 Necra Disciple
-1 Necra Sanctuary
-1 Necravolver
-1 Necroblossom Snarl
-1 Necrologia
-1 Necropolis
-1 Nefarious Lich
-1 Nesting Wurm
-1 Netter en-Dal
-1 Nicol Bolas, Planeswalker
-1 Night's Whisper
-1 Nightscape Apprentice
-1 Nightscape Battlemage
-1 Nightscape Familiar
-1 Nightwind Glider
-1 Nimble Hobbit
-1 Nimble Mongoose
-1 Nimrodel Watcher
-1 No Rest for the Wicked
-1 Noble Benefactor
-1 Noble Elephant
-1 Noble Hierarch
-1 Noble Panther
-1 Noble Purpose
-1 Noble Stand
-1 Noble Steeds
-1 Nocturnal Raid
-1 Noetic Scales
-1 Nomad Decoy
-1 Nomad Stadium
-1 Nomadic Elf
-1 Norritt
-1 Notion Thief
-1 Now for Wrath, Now for Ruin!
-1 Noxious Field
-1 Noxious Vapors
-1 Nyxathid
-1 Oath of Eorl
-1 Oath of the Grey Host
-1 Obelisk of Alara
-1 Obliterate
-1 Oboro, Palace in the Clouds
-1 Obsessive Search
-1 Obsianus Golem
-1 Obsidian Acolyte
-1 Obstinate Familiar
-1 Of Herbs and Stewed Rabbit
-1 Off Balance
-2 Ogre Taskmaster
-2 Okk
-1 Old Man Willow
-2 Oliphaunt
-1 Olog-hai Crusher
-1 One Ring to Rule Them All
-1 Onslaught
-1 Opal Acrolith
-1 Opal Archangel
-1 Opal Caryatid
-1 Opal Champion
-1 Opal Gargoyle
-1 Opal Titan
-2 Opportunity
-2 Opt
-1 Oraxid
-1 Orchard Strider
-2 Orcish Artillery
-1 Orcish Conscripts
-1 Orcish Farmer
-1 Orcish Healer
-1 Orcish Lumberjack
-1 Orcish Medicine
-2 Orcish Oriflamme
-2 Orcish Siegemaster
-1 Order of Yawgmoth
-1 Ordered Migration
-1 Organ Grinder
-1 Orim's Cure
-1 Orim's Thunder
-1 Orim's Touch
-1 Osai Vultures
-1 Ostracize
-1 Otarian Juggernaut
-1 Outmaneuver
-1 Overeager Apprentice
-1 Overgrown Estate
-1 Overgrowth
-1 Overlaid Terrain
-1 Overload
-1 Overmaster
-1 Overrun
-1 Overwhelming Stampede
-1 Ovinomancer
-3 Pacifism
-1 Pack Hunt
-1 Painbringer
-1 Painful Memories
-1 Palace Jailer
-1 Palantír of Orthanc
-1 Paleoloth
-1 Pangosaur
-1 Panic
-1 Panic Attack
-1 Panther Warriors
-1 Paradise Druid
-1 Paragon of the Amesha
-1 Parallax Dementia
-1 Parallel Evolution
-1 Parasitic Bond
-1 Parasitic Strix
-1 Parch
-1 Pardic Arsonist
-1 Pardic Firecat
-1 Pardic Miner
-1 Pardic Swordsmith
-2 Patagia Golem
-1 Patchwork Gnomes
-1 Path of Ancestry
-1 Path of Peace
-2 Path to Exile
-1 Patriarch's Desire
-1 Patrol Hound
-1 Pattern of Rebirth
-1 Pay No Heed
-1 Peace and Quiet
-1 Peace of Mind
-1 Peace Talks
-1 Pearled Unicorn
-1 Peat Bog
-1 Pedantic Learning
-1 Peek
-1 Pegasus Charger
-1 Pegasus Stampede
-1 Pelargir Survivor
-1 Pendrell Drake
-1 Pendrell Flux
-1 Penumbra Bobcat
-1 Penumbra Kavu
-1 Penumbra Wurm
-2 Peregrin Took
-1 Peregrine Drake
-1 Pernicious Deed
-1 Persuasion
-1 Pestilence
-1 Pestilence Rats
-1 Pestilent Kathari
-1 Petravark
-1 Petrified Field
-1 Phantasmal Mount
-3 Phantasmal Terrain
-1 Phantatog
-1 Phantom Warrior
-1 Phantom Whelp
-1 Phyrexian Battleflies
-1 Phyrexian Bloodstock
-1 Phyrexian Broodlings
-1 Phyrexian Debaser
-1 Phyrexian Defiler
-1 Phyrexian Denouncer
-1 Phyrexian Driver
-1 Phyrexian Gargantua
-1 Phyrexian Ghoul
-1 Phyrexian Hulk
-1 Phyrexian Infiltrator
-1 Phyrexian Monitor
-1 Phyrexian Prowler
-1 Phyrexian Rager
-1 Phyrexian Reaper
-1 Phyrexian Reclamation
-1 Phyrexian Slayer
-1 Phyrexian Vault
-1 Phyrexian War Beast
-1 Pianna, Nomad Captain
-1 Pilgrim of Justice
-1 Pilgrim of Virtue
-2 Pillage
-1 Pincer Spider
-1 Pious Warrior
-1 Piper's Melody
-2 Pippin's Bravery
-1 Pippin, Guard of the Citadel
-1 Pippin, Warden of Isengard
-1 Pit Raptor
-1 Pit Scorpion
-2 Pit Trap
-1 Plagiarize
-1 Plague Beetle
-1 Plague Dogs
-1 Plague Fiend
-1 Plague Rats
-1 Plague Spores
-1 Plague Witch
-13 Plains
-1 Planar Birth
-1 Planar Despair
-1 Planar Overlay
-1 Planar Void
-1 Planeswalker's Mirth
-1 Planeswalker's Scorn
-1 Plated Rootwalla
-1 Plated Spider
-1 Plea for Power
-1 Pollen Remedy
-1 Polluted Mire
-1 Port Inspector
-1 Port Town
-1 Portent
-1 Pouncing Kavu
-1 Power Armor
-3 Power Sink
-1 Power Taint
-1 Powerstone Minefield
-1 Prairie Stream
-1 Predict
-1 Preordain
-1 Presence of the Master
-2 Press the Enemy
-1 Pretender's Claim
-1 Price of Glory
-1 Pride of Lions
-1 Priest of Gix
-1 Primal Frenzy
-1 Primal Growth
-1 Primal Rage
-1 Primeval Shambler
-1 Primitive Justice
-2 Prince Imrahil the Fair
-1 Prismatic Boon
-1 Prismatic Ward
-1 Prison Barricade
-1 Pristine Talisman
-1 Prize Pig
-1 Probe
-2 Prodigal Sorcerer
-1 Progenitus
-1 Prohibit
-1 Prophetic Bolt
-1 Prosperity
-1 Prosperous Innkeeper
-1 Protective Sphere
-1 Protector of Gondor
-1 Provoke
-1 Psionic Gift
-1 Psychatog
-1 Psychic Venom
-1 Psychotic Haze
-1 Puffer Extract
-1 Pulsating Illusion
-1 Pulse of Llanowar
-1 Puppet's Verdict
-1 Puppeteer
-1 Purging Scythe
-1 Purify
-1 Putrefaction
-1 Putrid Imp
-1 Putrid Warrior
-1 Pygmy Kavu
-1 Pygmy Pyrosaur
-1 Pygmy Razorback
-1 Pyknite
-1 Pyric Salamander
-1 Pyroblast
-1 Pyroclasm
-1 Pyromania
-2 Pyrotechnics
-1 Python
-1 Quagmire
-1 Quagmire Druid
-1 Quagmire Lamprey
-1 Quarrel's End
-1 Quenchable Fire
-1 Questing Phelddagrif
-2 Quickbeam, Upstart Ent
-1 Quicksilver Dagger
-1 Quicksilver Wall
-1 Quirion Dryad
-1 Quirion Elves
-1 Quirion Sentinel
-1 Quirion Trailblazer
-1 Rabid Elephant
-1 Rabid Rats
-1 Rackling
-2 Radagast the Brown
-2 Radagast, Wizard of Wilds
-1 Radiant's Dragoons
-2 Radjan Spirit
-1 Rag Man
-1 Rage Weaver
-1 Raging Bull
-2 Raging Goblin
-1 Rain of Filth
-1 Rain of Tears
-2 Raise Dead
-1 Raise the Palisade
-1 Raka Disciple
-1 Raka Sanctuary
-1 Rakavolver
-1 Rakka Mar
-1 Rally
-1 Rally at the Hornburg
-1 Ramosian Captain
-1 Ramosian Commander
-1 Ramosian Lieutenant
-1 Ramosian Rally
-1 Ramosian Sergeant
-1 Ramosian Sky Marshal
-1 Rampaging War Mammoth
-1 Rampant Elephant
-3 Rampant Growth
-1 Rampart Crawler
-1 Rancid Earth
-1 Ranger's Firebrand
-1 Rank and File
-1 Rapacious Guest
-1 Rappelling Scouts
-1 Rashka the Slayer
-1 Rath's Edge
-1 Rathi Fiend
-1 Rathi Intimidator
-1 Ravaged Highlands
-2 Ravenous Rats
-1 Ravenous Skirge
-1 Ray of Command
-1 Ray of Distortion
-1 Ray of Erasure
-1 Rayne, Academy Chancellor
-1 Raze
-1 Razing Snidd
-1 Razorfin Hunter
-2 Razorfoot Griffin
-2 Razortooth Rats
-1 Realm Seekers
-1 Reanimate
-1 Reaping the Rewards
-1 Recantation
-1 Reckless Abandon
-1 Reckless Charge
-1 Reckless Embermage
-1 Reclaim
-1 Reclamation Sage
-1 Reclusive Wight
-1 Recoil
-1 Recoup
-1 Recover
-1 Red Ward
-1 Redeem
-2 Redwood Treefolk
-1 Reef Shaman
-2 Reflexes
-1 Refresh
-1 Refreshing Rain
-1 Regal Unicorn
-3 Regeneration
-1 Reign of Terror
-1 Rejuvenate
-1 Rejuvenating Springs
-1 Rejuvenation Chamber
-1 Relearn
-1 Relentless Rohirrim
-1 Relic Barrier
-1 Relic of Sauron
-1 Relic Ward
-1 Reliquary Monk
-1 Reliquary Tower
-1 Remedy
-1 Remembrance
-1 Remote Farm
-1 Remote Isle
-1 Remove Enchantments
-2 Remove Soul
-1 Repel
-1 Repopulate
-1 Reprieve
-1 Reprisal
-1 Reprocess
-1 Repulse
-1 Rescind
-1 Rescue
-1 Resilient Wanderer
-1 Resistance Fighter
-1 Restrain
-1 Resurrection
-1 Retaliation
-1 Rethink
-1 Retromancer
-1 Reveille Squad
-1 Revenant
-1 Revenge of Ravens
-1 Revered Elder
-1 Reverent Silence
-1 Reverse Damage
-1 Reverse Polarity
-1 Revive
-1 Revive the Shire
-1 Reviving Dose
-1 Rewards of Diversity
-1 Reya Dawnbringer
-2 Rhox
-1 Rhox Bodyguard
-1 Rhox Meditant
-1 Rhystic Cave
-1 Rhystic Circle
-1 Rhystic Deluge
-1 Rhystic Lightning
-1 Rhystic Shield
-1 Rhystic Study
-1 Rib Cage Spider
-1 Ribbon Snake
-1 Riders of Rohan
-1 Righteous Avengers
-1 Righteous Indignation
-1 Rime Dryad
-1 Ringsight
-1 Ringwraiths
-1 Rise of the Witch-king
-1 Rishadan Airship
-1 Rishadan Cutpurse
-1 Rishadan Footpad
-1 Rishadan Pawnshop
-2 Rising of the Day
-1 Rites of Initiation
-1 Rites of Refusal
-1 Rites of Spring
-1 Rith's Charm
-1 Ritual of Steel
-1 Ritual of Subdual
-1 Rivalry
-1 Rivendell
-1 River Boa
-1 Roar of the Wurm
-1 Robber Fly
-1 Rock Badger
-2 Rod of Ruin
-1 Rofellos's Gift
-1 Rogue Kavu
-1 Rogue's Passage
-1 Rohirrim Lancer
-1 Root Greevil
-1 Rooting Kavu
-1 Rootwater Commando
-1 Rootwater Mystic
-1 Rootwater Thief
-2 Rosie Cotton of South Lane
-1 Roterothopter
-1 Rotting Giant
-1 Rotting Rats
-1 Rouse
-1 Rout
-1 Royal Herbalist
-1 Ruby Leech
-1 Ruham Djinn
-1 Ruins of Trokair
-1 Rumbling Crescendo
-1 Rune of Protection: Artifacts
-1 Rune of Protection: Black
-1 Rune of Protection: Blue
-1 Rune of Protection: Green
-1 Rune of Protection: Lands
-1 Rune of Protection: Red
-1 Rune of Protection: White
-1 Rupture Spire
-1 Rush the Room
-1 Rushing River
-1 Rushwood Dryad
-1 Rushwood Elemental
-1 Rushwood Herbalist
-1 Rust
-1 Rusting Golem
-1 Saber Ants
-1 Sabertooth Cobra
-1 Sabertooth Nishoba
-3 Sabretooth Tiger
-1 Sacellum Archers
-1 Sacred Nectar
-1 Sacred Prey
-1 Sacred Rites
-1 Sadistic Glee
-1 Sadistic Hypnotist
-2 Sage Owl
-1 Sail into the West
-1 Salt Marsh
-1 Salvage Slasher
-1 Sam, Loyal Attendant
-2 Samite Alchemist
-1 Samite Archer
-1 Samite Elder
-2 Samite Healer
-1 Samite Ministration
-1 Samite Pilgrim
-1 Samite Sanctuary
-1 Samwise Gamgee
-2 Samwise the Stouthearted
-2 Sanctimony
-1 Sanctum Custodian
-1 Sanctum Guardian
-1 Sandbar Crocodile
-1 Sandbar Merfolk
-1 Sandbar Serpent
-1 Sandsteppe Citadel
-1 Sandstone Deadfall
-1 Sandstone Needle
-1 Sandstorm
-1 Sanguine Bond
-1 Sanguine Guard
-1 Saprazzan Breaker
-1 Saprazzan Cove
-1 Saprazzan Outrigger
-1 Saprazzan Raider
-1 Saprazzan Skerry
-1 Saproling Cluster
-1 Sarcatog
-1 Saruman of Many Colors
-1 Saruman the White
-1 Saruman's Trickery
-2 Saruman, the White Hand
-1 Sauron's Ransom
-2 Sauron, Lord of the Rings
-1 Sauron, the Lidless Eye
-2 Sauron, the Necromancer
-1 Savage Firecat
-1 Savage Gorilla
-1 Savage Offensive
-1 Savvy Hunter
-1 Sawtooth Loon
-1 Scald
-1 Scalebane's Elite
-2 Scaled Wurm
-1 Scandalmonger
-1 Scapegoat
-1 Scarab of the Unseen
-1 Scare Tactics
-1 Scarland Thrinax
-1 Scarred Puma
-1 Scars of the Veteran
-2 Scathe Zombies
-1 Scattered Groves
-1 Scattershot Archer
-1 Scavenged Weaponry
-2 Scavenger Folk
-1 Scent of Brine
-1 Scent of Ivy
-1 Scent of Jasmine
-1 Scent of Nightshade
-1 Scepter of Dominance
-1 Scepter of Fugue
-1 Scepter of Insight
-1 Scorching Lava
-1 Scorching Missile
-1 Scoria Cat
-1 Scoria Wurm
-1 Scornful Aether-Lich
-1 Scoured Barrens
-1 Scourge of the Throne
-1 Scouting Trek
-1 Scragnoth
-1 Scrap
-1 Screeching Harpy
-2 Scrivener
-1 Scroll of Isildur
-2 Sea Monster
-1 Sea Scryer
-1 Sea Snidd
-1 Sea Sprite
-1 Seafloor Debris
-1 Seal of Cleansing
-1 Seal of Doom
-1 Seal of Fire
-1 Seal of Removal
-1 Seal of Strength
-1 Searing Rays
-1 Seashell Cameo
-2 Seasoned Marshal
-1 Secluded Courtyard
-1 Second Breakfast
-1 Second Thoughts
-1 Security Detail
-1 Sedraxis Alchemist
-1 Seeds of Innocence
-1 Seeds of Renewal
-1 Seeker of Skybreak
-1 Seer's Vision
-1 Seizures
-1 Selfless Squire
-1 Sengir Autocrat
-2 Serpent Warrior
-1 Serpentine Kavu
-2 Serra Advocate
-1 Serra Bestiary
-1 Serra Inquisitors
-1 Serra Paladin
-1 Serra Zealot
-1 Serra's Blessing
-1 Serra's Embrace
-1 Serra's Hymn
-1 Serra's Liturgy
-1 Seton's Desire
-1 Seton's Scout
-1 Sever Soul
-1 Sewer Rats
-1 Shackles
-1 Shade's Form
-1 Shadow of the Enemy
-1 Shadow Summoning
-1 Shadowblood Egg
-1 Shadowfax, Lord of Horses
-1 Shadowmage Infiltrator
-1 Shadowspear
-1 Shagrat, Loot Bearer
-1 Shambling Remains
-1 Shambling Strider
-1 Shambling Swarm
-2 Shanodin Dryads
-1 Shaper Guildmage
-1 Shard Convergence
-1 Shared Animosity
-2 Sharkey, Tyrant of the Shire
-4 Shatter
-1 Shattering Pulse
-1 Shauku's Minion
-1 Shelob's Ambush
-1 Shelob, Child of Ungoliant
-1 Shelob, Dread Weaver
-1 Shelter
-1 Shield Bearer
-1 Shield Dancer
-1 Shield Mate
-1 Shield of Duty and Reason
-1 Shield of the Ages
-2 Shield Wall
-1 Shifting Sky
-1 Shifting Wall
-1 Shimian Night Stalker
-1 Shimmering Barrier
-1 Shimmering Efreet
-1 Shimmering Mirage
-1 Shimmering Wings
-1 Shineshadow Snarl
-1 Shinka, the Bloodsoaked Keep
-1 Shiny Impetus
-1 Shire Scarecrow
-2 Shire Shirriff
-1 Shire Terrace
-1 Shivan Gorge
-1 Shivan Harvest
-1 Shivan Hellkite
-1 Shivan Oasis
-1 Shivan Zombie
-2 Shock
-1 Shock Troops
-1 Shoreline Raider
-1 Shortcut to Mushrooms
-1 Shoving Match
-1 Shower of Arrows
-1 Shower of Coals
-1 Shower of Sparks
-1 Shriek of Dread
-1 Shrouded Serpent
-1 Sibilant Spirit
-1 Sick and Tired
-1 Sicken
-1 Sickening Dreams
-1 Siege-Gang Commander
-1 Sift
-1 Sigil of Sleep
-1 Sigil of the Empty Throne
-1 Silent Assassin
-1 Silent Attendant
-1 Silkenfist Fighter
-1 Silt Crawler
-1 Silver Drake
-1 Silverglade Elemental
-1 Simian Grunts
-1 Simoon
-1 Simplify
-1 Singe
-1 Sinister Strength
-1 Sisay's Ingenuity
-2 Sisay's Ring
-1 Sivvi's Ruse
-1 Sivvi's Valor
-1 Sizzle
-1 Skeletal Scrying
-1 Skittering Horror
-1 Skittering Skirge
-1 Skittish Kavu
-1 Skulking Fugitive
-1 Skulking Ghost
-1 Skull Catapult
-1 Skull Fracture
-1 Skull of Orm
-1 Skull of Ramos
-1 Skullscorch
-2 Sky Diamond
-1 Sky Weaver
-1 Skycloud Egg
-1 Skyshaper
-1 Skyshooter
-1 Skyshroud Behemoth
-1 Skyshroud Blessing
-1 Skyshroud Claim
-1 Skyshroud Cutter
-2 Skyshroud Falcon
-1 Skyshroud Ridgeback
-1 Skyshroud Sentinel
-1 Skyward Eye Prophets
-1 Skywing Aven
-1 Slay
-1 Sleeper Agent
-1 Sleeper's Guile
-1 Sleeper's Robe
-1 Sleight of Hand
-1 Sleight of Mind
-1 Slimy Kavu
-1 Slingshot Goblin
-1 Slinking Serpent
-1 Slinking Skirge
-1 Slippery Karst
-1 Slow Motion
-1 Sludge Strider
-1 Sluggishness
-1 Smash
-1 Smite
-1 Smite the Deathless
-1 Smoldering Crater
-1 Smoldering Marsh
-1 Smoldering Tar
-2 Sméagol, Helpful Guide
-1 Snag
-1 Snake Pit
-1 Snarling Warg
-1 Sneaky Homunculus
-1 Snorting Gahr
-1 Snow Devil
-1 Snow Hound
-1 Snowfall
-1 Snuff Out
-1 Soar
-1 Sol Ring
-1 Soldevi Heretic
-1 Soldevi Machinist
-2 Soldevi Sage
-1 Soldevi Simulacrum
-1 Soldier of the Grey Host
-1 Solidarity
-1 Soltari Visionary
-1 Song of Eärendil
-1 Songs of the Damned
-1 Songstitcher
-1 Soothing Balm
-1 Soothing of Sméagol
-1 Soraya the Falconer
-2 Soul Burn
-1 Soul Channeling
-1 Soul Charmer
-1 Soul Feast
-1 Soul Kiss
-1 Soul Link
-1 Soul Net
-1 Soul Rend
-1 Soul Scourge
-1 Soul Sculptor
-1 Soul Strings
-1 Soul Warden
-1 Soul's Majesty
-1 Soulcatcher
-1 Soulshriek
-1 Sowing Salt
-1 Spark Mage
-1 Sparkcaster
-1 Specter's Wail
-1 Spectral Bears
-1 Spectral Lynx
-1 Spell Blast
-1 Spellbane Centaur
-1 Spellbook
-1 Sphere of Duty
-1 Sphere of Grace
-1 Sphere of Law
-1 Sphere of Reason
-1 Sphere of Truth
-1 Sphinx Summoner
-1 Spidersilk Armor
-1 Spike Feeder
-1 Spike Soldier
-1 Spike Worker
-1 Spiketail Hatchling
-1 Spindrift Drake
-1 Spined Fluke
-2 Spined Wurm
-2 Spineless Thug
-1 Spire Owl
-1 Spirit en-Kor
-1 Spirit Flare
-1 Spirit Link
-1 Spirit of Resistance
-1 Spirit Weaver
-1 Spiritmonger
-1 Spiteful Banditry
-1 Spiteful Bully
-2 Spitting Drake
-2 Spitting Earth
-1 Spitting Spider
-1 Splintering Wind
-1 Spontaneous Generation
-1 Spore Burst
-1 Spore Frog
-1 Sporogenesis
-1 Spreading Algae
-1 Springing Tiger
-1 Spur Grappler
-2 Squall
-1 Squallmonger
-1 Squee's Embrace
-1 Squee's Revenge
-1 Squee's Toy
-1 Squirming Mass
-1 Squirrel Nest
-1 Stalking Bloodsucker
-1 Stalking Stones
-1 Stalking Tiger
-1 Stalwarts of Osgiliath
-1 Stampede Driver
-1 Stand or Fall
-1 Standard Bearer
-2 Standing Troops
-1 Standstill
-1 Star Compass
-1 Starlight
-1 Staunch Defenders
-1 Steadfast Guard
-1 Steal Artifact
-1 Steal Strength
-1 Steam Vines
-1 Steamclaw
-1 Steel Leaf Paladin
-1 Sterling Grove
-1 Stern Proctor
-1 Stern Scolding
-1 Stew the Coneys
-1 Still Life
-1 Sting, the Glinting Dagger
-1 Stinging Barrier
-1 Stone Kavu
-1 Stone of Erech
-5 Stone Rain
-1 Stone-Tongue Basilisk
-1 Stonehands
-1 Storm Cauldron
-2 Storm Crow
-1 Storm of Saruman
-1 Storm Shaman
-1 Stormscape Apprentice
-1 Stormscape Battlemage
-1 Stormwatch Eagle
-1 Story Circle
-1 Strafe
-2 Strands of Night
-1 Stratadon
-1 Straw Golem
-1 Stream of Life
-1 Strength of Lunacy
-1 Strength of Night
-1 Strength of Unity
-1 Strider, Ranger of the North
-1 Strongarm Thug
-1 Stronghold Discipline
-1 Stronghold Machinist
-1 Stronghold Zeppelin
-1 Stun
-1 Stupor
-2 Subjugate the Hobbits
-1 Submerge
-1 Sudden Impact
-1 Suffocation
-1 Suicidal Charge
-1 Sulam Djinn
-1 Suleiman's Legacy
-1 Sulfur Falls
-1 Sulfur Vent
-1 Sulfuric Vapors
-1 Sulfurous Springs
-1 Summer Bloom
-1 Summons of Saruman
-1 Sunder
-1 Sungrass Egg
-1 Sunken Hollow
-1 Sunken Hope
-1 Sunpetal Grove
-1 Sunscape Apprentice
-1 Sunscape Battlemage
-1 Sunscape Familiar
-1 Sunset Revelry
-1 Superior Numbers
-1 Suppress
-1 Supreme Verdict
-1 Suq'Ata Assassin
-1 Surprise Deployment
-1 Sustainer of the Realm
-1 Sustenance
-1 Svyelunite Temple
-6 Swamp
-1 Swan Song
-1 Swarming of Moria
-1 Swat
-1 Sword Dancer
-1 Swords to Plowshares
-1 Sylvan Bounty
-1 Sylvan Messenger
-1 Sylvan Might
-1 Sylvan Offering
-1 Symbiotic Deployment
-1 Syncopate
-1 Syphon Soul
-1 Tahngarth's Glare
-1 Tahngarth, Talruum Hero
-2 Tainted Aether
-1 Tainted Field
-1 Tainted Well
-1 Takklemaggot
-1 Tale of Tinúviel
-1 Talisman of Conviction
-1 Talisman of Progress
-1 Talruum Minotaur
-1 Talruum Piper
-1 Tarnished Citadel
-1 Tarpan
-1 Task Force
-1 Task Mage Assembly
-1 Tattoo Ward
-2 Taunt from the Rampart
-1 Taunting Elf
-1 Tectonic Instability
-1 Teferi's Care
-1 Teferi's Drake
-1 Teferi's Honor Guard
-1 Teferi's Puzzle Box
-1 Teferi's Response
-1 Telemin Performance
-2 Telepathic Spies
-1 Telepathy
-1 Telim'Tor
-1 Tempest Drake
-1 Temporal Adept
-1 Temporal Aperture
-1 Temporal Spring
-1 Teremko Griffin
-1 Terminal Moraine
-1 Terminate
-1 Teroh's Faithful
-1 Terrain Generator
-1 Terramorphic Expanse
-1 Terror
-1 Testament of Faith
-1 Tethered Griffin
-1 Tethered Skirge
-1 Thalakos Scout
-1 Thaumatog
-1 The Balrog of Moria
-1 The Balrog, Durin's Bane
-1 The Balrog, Flame of Udûn
-1 The Bath Song
-1 The Battle of Bywater
-1 The Black Breath
-2 The Black Gate
-1 The Gaffer
-2 The Grey Havens
-1 The Mouth of Sauron
-2 The One Ring
-1 The Shire
-1 The Torment of Gollum
-1 The Watcher in the Water
-1 Theft of Dreams
-1 There and Back Again
-1 Thermal Blast
-1 Thermal Glider
-1 Thicket Elemental
-1 Thieving Magpie
-1 Thorn Elemental
-1 Thornling
-1 Thornscape Apprentice
-1 Thornscape Battlemage
-1 Thornscape Familiar
-1 Thornscape Master
-1 Thornwind Faeries
-1 Thornwood Falls
-1 Thought Eater
-1 Thought Nibbler
-1 Thought Vessel
-1 Thoughtleech
-1 Thran Turbine
-1 Thran War Machine
-1 Thresher Beast
-1 Thrill of Possibility
-1 Thrive
-2 Throne of Bone
-1 Throne of the High City
-1 Thunder Wall
-1 Thunderbolt
-1 Thunderclap
-1 Thunderscape Apprentice
-1 Thunderscape Battlemage
-1 Thunderscape Familiar
-1 Thwart
-1 Théoden, King of Rohan
-1 Ticking Gnomes
-1 Tidal Bore
-1 Tidal Courier
-2 Tidal Surge
-1 Tidal Visionary
-1 Tidal Warrior
-1 Tidal Wave
-1 Tiger Claws
-1 Tigereye Cameo
-1 Timberland Ruins
-1 Time and Tide
-1 Time Stretch
-1 Timid Drake
-1 Tinder Farm
-1 Tinder Wall
-1 Tireless Provisioner
-1 Tireless Tribe
-1 Titania's Boon
-1 Tolarian Emissary
-2 Tolarian Winds
-1 Tom Bombadil
-1 Too Greedily, Too Deep
-1 Took Reaper
-1 Topple
-1 Tor Giant
-1 Torch Song
-1 Torment
-1 Tormented Angel
-1 Tormod's Crypt
-2 Torture
-1 Tortured Existence
-1 Touch of Death
-1 Touch of Invisibility
-1 Touch of Vitae
-2 Tower Drake
-1 Toxic Deluge
-1 Toxic Iguanar
-1 Toymaker
-1 Trading Post
-2 Trained Armodon
-1 Trained Orgg
-1 Tranquil Cove
-1 Tranquil Domain
-1 Tranquil Grove
-1 Tranquil Path
-1 Tranquil Thicket
-4 Tranquility
-1 Transcendence
-1 Transmutation
-1 Trap Runner
-1 Trap the Trespassers
-1 Traumatic Visions
-1 Traumatize
-1 Travel Through Caradhras
-2 Traveler's Cloak
-1 Treacherous Link
-1 Treason of Isengard
-1 Treasure Nabber
-1 Treasure Trove
-1 Treebeard, Gracious Host
-1 Treefolk Healer
-1 Treefolk Mystic
-1 Treefolk Seedlings
-1 Treetop Bracers
-1 Treetop Rangers
-1 Treetop Sentinel
-1 Tremble
-3 Tremor
-1 Treva's Charm
-1 Treva's Ruins
-1 Tribal Flames
-1 Trickster Mage
-1 Troll of Khazad-dûm
-1 Troll-Horn Cameo
-1 Troubled Healer
-1 Troublesome Spirit
-1 Trumpet Blast
-1 Tsabo's Assassin
-1 Tukatongue Thallid
-1 Tundra Kavu
-2 Tundra Wolves
-1 Tunnel
-1 Turf Wound
-1 Turnabout
-1 Twiddle
-1 Twigwalker
-1 Twisted Experiment
-1 Twitch
-1 Uglúk of the White Hand
-1 Umbilicus
-1 Unbreakable Formation
-1 Uncle Istvan
-1 Underground River
-1 Undertaker
-1 Undertow
-1 Unearth
-1 Unerring Sling
-1 Unhinge
-1 Unholy Citadel
-2 Unholy Strength
-1 Unmask
-1 Unnatural Hunger
-1 Unnatural Selection
-1 Unnerve
-1 Unstable Frontier
-4 Unsummon
-1 Untamed Wilds
-1 Unworthy Dead
-1 Unyaro Griffin
-1 Urborg
-1 Urborg Elf
-1 Urborg Panther
-1 Urborg Phantom
-1 Urborg Skeleton
-1 Urborg Uprising
-1 Urborg Volcano
-1 Urborg, Tomb of Yawgmoth
-1 Uruk-hai Berserker
-1 Urza's Armor
-1 Urza's Bauble
-1 Urza's Blueprints
-1 Urza's Engine
-1 Urza's Guilt
-2 Urza's Power Plant
-1 Utopia Tree
-1 Vagrant Plowbeasts
-1 Valeron Outlander
-1 Valiant Guard
-1 Vampire Bats
-1 Vampiric Dragon
-1 Vampiric Embrace
-1 Vampirism
-1 Vanquisher's Banner
-1 Vebulid
-1 Vec Townships
-1 Vectis Agents
-1 Vedalken Outlander
-1 Veil of Birds
-1 Veiled Apparition
-1 Veiled Crocodile
-1 Veiled Sentry
-1 Veiled Serpent
-1 Venarian Gold
-1 Vendetta
-3 Venerable Monk
-1 Vengeance
-1 Venom
-1 Venomous Dragonfly
-1 Venomous Fangs
-1 Verdant Field
-1 Verduran Emissary
-1 Verge Rangers
-2 Vernal Bloom
-1 Vertigo
-1 Veteran Brawlers
-1 Viashino Bey
-1 Viashino Grappler
-1 Viashino Outrider
-1 Viashino Runner
-1 Viashino Sandscout
-1 Viashino Sandswimmer
-1 Viashino Slaughtermaster
-1 Viashino Warrior
-1 Viashino Weaponsmith
-1 Vicious Hunger
-1 Vicious Kavu
-1 Victimize
-1 View from Above
-1 Vigilant Drake
-1 Vigorous Charge
-1 Vile Consumption
-1 Vile Requiem
-1 Village Bell-Ringer
-1 Vindicate
-1 Vine Trellis
-1 Vineglimmer Snarl
-1 Vintara Elephant
-1 Vintara Snapper
-1 Viseling
-1 Visions of Glory
-1 Vitalize
-1 Vitalizing Cascade
-1 Vitalizing Wind
-1 Vivify
-1 Vizzerdrix
-2 Vodalian Hypnotist
-1 Vodalian Mage
-2 Vodalian Merchant
-1 Vodalian Mystic
-2 Vodalian Serpent
-3 Vodalian Soldiers
-1 Vodalian Zombie
-1 Voice of All
-1 Voice of Duty
-1 Voice of Grace
-1 Voice of Law
-1 Voice of Reason
-1 Voices from the Void
-1 Volcanic Fallout
-1 Volcanic Hammer
-1 Volcanic Spray
-1 Volcanic Wind
-1 Volcano Imp
-1 Volrath's Curse
-1 Volrath's Laboratory
-1 Voracious Cobra
-1 Voracious Dragon
-1 Voracious Fell Beast
-1 Vug Lizard
-1 Wake the Dragon
-1 Walking Dead
-1 Walking Sponge
-1 Walking Wall
-2 Wall of Air
-1 Wall of Bone
-1 Wall of Caltrops
-1 Wall of Distortion
-1 Wall of Earth
-2 Wall of Fire
-1 Wall of Glare
-1 Wall of Heat
-1 Wall of Junk
-1 Wall of Light
-1 Wall of Resistance
-1 Wall of Reverence
-1 Wall of Roots
-1 Wall of Shadows
-2 Wall of Spears
-3 Wall of Swords
-1 Wall of Vipers
-2 Wall of Wonder
-1 Wand of Denial
-1 Wandering Eye
-1 Wandering Goblins
-1 Wandering Mage
-1 Wandering Stream
-1 War Cadence
-1 War Dance
-1 War of the Last Alliance
-1 Warbeast of Gorgoroth
-1 Warmonger
-1 Warmth
-1 Warning
-1 Warpath
-1 Warrior's Honor
-1 Warthog
-2 Wash Out
-1 Waste Away
-1 Watchdog
-1 Waterfront Bouncer
-1 Waterspout Djinn
-1 Waterspout Elemental
-1 Wave Elemental
-1 Wave of Reckoning
-1 Wayfarer's Bauble
-1 Wayfaring Giant
-1 Waylay
-1 Weathered Wayfarer
-1 Weatherseed Faeries
-1 Well of Life
-1 Well of Lost Dreams
-2 Well-Laid Plans
-1 Wellspring
-1 Werebear
-1 Westfold Rider
-1 Whetstone
-1 Whip Sergeant
-1 Whip Silk
-1 Whipkeeper
-1 Whipstitched Zombie
-1 Whirling Catapult
-1 Whirlpool Drake
-1 Whirlpool Rider
-1 Whirlwind
-1 Whispering Shade
-1 Whispersilk Cloak
-1 White Ward
-1 Wild Aesthir
-1 Wild Colos
-1 Wild Dogs
-1 Wild Elephant
-3 Wild Growth
-1 Wild Jhovall
-1 Wild Leotau
-1 Wild Might
-1 Wild Mongrel
-1 Wildfire
-1 Willow Faerie
-1 Willow-Wind
-1 Wind Dancer
-3 Wind Drake
-1 Wind Shear
-1 Wind-Scarred Crag
-1 Windbrisk Heights
-1 Windfall
-1 Winding Wurm
-1 Winds of Change
-1 Windscouter
-1 Windswift Slice
-1 Wing Snare
-1 Wing Storm
-1 Wings of Hope
-1 Winter's Chill
-1 Wishmonger
-1 Witch Engine
-2 Witch-king of Angmar
-1 Witch-king, Bringer of Ruin
-1 Withdraw
-1 Withering Boon
-1 Wizard Mentor
-1 Wizard's Rockets
-2 Wood Elves
-2 Wooden Sphere
-1 Woodfall Primus
-1 Woodland Cemetery
-1 Woodland Druid
-1 Woodland Stream
-1 Woodripper
-1 Woolly Mammoths
-1 Woolly Spider
-1 Word of Blasting
-1 Word of Undoing
-1 Words of Wisdom
-1 Worldheart Phoenix
-3 Worldly Counsel
-1 Worms of the Earth
-1 Worn Powerstone
-1 Worship
-1 Wose Pathfinder
-1 Wretched Banquet
-1 Yavimaya Barbarian
-1 Yavimaya Coast
-1 Yavimaya Elder
-2 Yavimaya Enchantress
-1 Yavimaya Granger
-1 Yavimaya Wurm
-1 Yavimaya's Embrace
-1 Yawgmoth's Agenda
-2 Yawgmoth's Edict
-1 Yoke of the Damned
-1 You Cannot Pass!
-2 Youthful Knight
-2 Zanam Djinn
-1 Zap
-1 Zealous Conscripts
-1 Zephyr Falcon
-1 Zerapa Minotaur
-1 Zhalfirin Knight
-1 Zirilan of the Claw
-1 Zombie Assassin
-1 Zombie Boa
-1 Zombie Cannibal
-1 Zombie Infestation
-1 Zombie Outlander
-1 Zombify
-1 Zoologist
-1 Zuran Orb
-1 Zuran Spellcaster
-1 Éomer of the Riddermark
-1 Éomer, King of Rohan
-1 Éomer, Marshal of Rohan
-1 Éowyn, Fearless Knight
-1 Éowyn, Lady of Rohan
-3 Éowyn, Shieldmaiden
-
-## ManaBox
-1 Abandoned Air Temple
-1 Adarkar Wastes
-1 Aggravated Assault
-1 All Will Be One
-1 Alora, Merry Thief
-1 Alrund's Epiphany
-1 Ancestral Communion
-1 Anthem of Champions
-1 Arc Reactor
-1 Arcane Adaptation
-1 Archivist of Oghma
-1 Atla Palani, Nest Tender
-1 Autumn's Veil
-1 Azorius Chancery
-1 Bala Ged Recovery // Bala Ged Sanctuary
-1 Balefire Liege
-1 Banner of Kinship
-1 Battlemage's Bracers
-1 Beastmaster Ascension
-1 Bident of Thassa
-1 Biting-Palm Ninja
-1 Blind Obedience
-1 Bloodletter of Aclazotz
-1 Boros Signet
-1 Brainsurge
-1 Brash Taunter
-1 Bre of Clan Stoutarm
-1 Bristly Bill, Spine Sower
-1 Casey Jones, Back Alley Brute
-1 Castle Embereth
-1 Caves of Koilos
-1 Chameleon, Master of Disguise
-1 Charix, the Raging Isle
-1 Chord of Calling
-1 Chronicle of Victory
-1 Chulane, Teller of Tales
-1 City on Fire
-1 Clone Legion
-1 Collective Blessing
-1 Collector Ouphe
-1 Command Beacon
-1 Conduit of Worlds
-1 Conjurer's Closet
-1 Continue?
-1 Counterbalance
-1 Covert Technician
-1 Curiosity Crafter
-1 Dark-Dweller Oracle
-1 Darksteel Mutation
-1 Dazzling Theater // Prop Room
-1 Deadeye Navigator
-1 Deafening Silence
-1 Deserted Beach
-1 Devilish Valet
-1 Dimir Keyrune
-1 Disciple of Freyalise // Garden of Freyalise
-1 Donatello, Gadget Master
-1 Donatello, the Brains
-1 Dreamroot Cascade
-1 Dropkick Bomber
-1 Dryad Arbor
-1 Echo, Perceptive Prodigy
-1 Eerie Interlude
-1 Elemental Bond
-1 Emerald Medallion
-1 Endless Foot Assault
-1 Enduring Courage
-1 Erode
-1 Eternal Scourge
-1 Everything Comes to Dust
-1 Evolution Witness
-1 Eye of Jace
-1 Ezuri's Predation
-1 Fetid Heath
-1 Finale of Devastation
-1 Finale of Glory
-1 Flare of Fortitude
-1 Frenzied Baloth
-1 From the Ashes
-1 Frozen Aether
-1 Furycalm Snarl
-1 Fynn, the Fangbearer
-1 Garruk, Primal Hunter
-1 Germination Practicum
-1 Get Lost
-1 Ghostway
-1 Glacierwood Siege
-1 Glaring Fleshraker
-1 Goblin King
-1 Goblin Piledriver
-1 Goblin Rabblemaster
-1 Goblin Razerunners
-1 Grenzo, Havoc Raiser
-1 Growing Rites of Itlimoc // Itlimoc, Cradle of the Sun
-1 Gruul Signet
-1 Harmonized Crescendo
-1 Heartless Summoning
-1 High Tide
-1 Higure, the Still Wind
-1 Hinterland Harbor
-1 Imperial Recruiter
-1 In Search of Greatness
-1 Ink-Eyes, Servant of Oni
-1 Inspiring Vantage
-1 Into the Flood Maw
-1 Into the Wilds
-1 Invasion of Karsus // Refraction Elemental
-1 Irenicus's Vile Duplication
-1 Joraga Warcaller
-1 Journey to Nowhere
-1 Kami of Whispered Hopes
-1 Karn's Temporal Sundering
-1 Keeper of the Nine Gales
-1 Kenrith, the Returned King
-1 Knight of the White Orchid
-1 Kodama of the East Tree
-1 Krenko, Baron of Tin Street
-1 Kykar, Zephyr Awakener
-1 Lae'zel's Acrobatics
-1 Lavinia, Azorius Renegade
-1 Leader, Super-Genius
-1 Leaf-Crowned Visionary
-1 Legion Leadership // Legion Stronghold
-1 Legion Warboss
-1 Legion's Initiative
-1 Leonardo, the Balance
-1 Leveler
-1 Leyline Immersion
-1 Lightning Crafter
-1 Llanowar Wastes
-1 Lotus Cobra
-1 Lurking Predators
-1 Magda, Brazen Outlaw
-1 Magewright's Stone
-1 Magus of the Moon
-1 Mana Geyser
-1 Mask of Riddles
-1 Maskwood Nexus
-1 Mass Hysteria
-1 Mightform Harmonizer
-1 Mirrorpool
-1 Mist-Syndicate Naga
-1 Monologue Tax
-1 Monster Manual // Zoological Study
-1 Monstrous Vortex
-1 Moonblade Shinobi
-1 Moonshaker Cavalry
-1 Muldrotha, the Gravetide
-1 Muraganda Petroglyphs
-1 Muxus, Goblin Grandee
-1 Mystic Gate
-1 Najeela, the Blade-Blossom
-1 Naya Charm
-1 Needleverge Pathway // Pillarverge Pathway
-1 Ninja Teen
-1 Ojer Kaslem, Deepest Growth // Temple of Cultivation
-1 Okiba-Gang Shinobi
-1 Oran-Rief, the Vastwood
-1 Orochi Soul-Reaver
-1 Oroku Saki, Shredder Rising
-1 Overgrown Farmland
-1 Patriar's Seal
-1 Pemmin's Aura
-1 Plains
-1 Pollywog Prodigy
-1 Prairie Stream
-1 Proft's Eidetic Memory
-1 Psychic Frog
-1 Pull from Tomorrow
-2 Radiant Summit
-1 Rampaging Baloths
-1 Ranger Class
-1 Razorverge Thicket
-1 Reflections of Littjara
-1 Reforge the Soul
-1 Regal Imperiosaur
-1 Reiterate
-1 Restless Anchorage
-1 Restless Spire
-1 Restore
-1 Return of the Wildspeaker
-1 Riptide Gearhulk
-1 Roil Elemental
-1 Sakura-Tribe Elder
-1 Sarkhan's Unsealing
-1 Scattering Stroke
-1 Scavenging Ooze
-1 Seaside Haven
-1 Seedborn Muse
-1 Selesnya Signet
-1 Sevinne's Reclamation
-1 Shamanic Revelation
-1 Shattered Sanctum
-1 Sheoldred's Edict
-1 Shivan Reef
-1 Shredder, Shadow Master
-1 Skirk Fire Marshal
-1 Smoldering Marsh
-1 Smuggler's Surprise
-1 Sodden Verdure
-1 Sol Talisman
-1 Solitary Cell
-1 Somberwald Sage
-1 Soul's Attendant
-1 Soulherder
-1 Spell Pierce
-1 Sphinx of Forgotten Lore
-1 Splinter, the Mentor
-1 Springheart Nantuko
-1 Squee, the Immortal
-1 Stasis
-1 Steelbane Hydra
-1 Stroke of Midnight
-1 Stump Stomp // Burnwillow Clearing
-1 Sulfurous Springs
-1 Sunken Ruins
-1 Swiftfoot Boots
-1 Sylvan Safekeeper
-1 Taeko, the Patient Avalanche
-1 Takeno, Samurai General
-1 Temple of the False God
-1 Temporal Manipulation
-1 Terastodon
-1 The Skullspore Nexus
-1 Thornbite Staff
-1 Thousand-Year Elixir
-1 Tiller Engine
-1 Together Forever
-1 Tolsimir Wolfblood
-1 Toski, Bearer of Secrets
-1 Training Grounds
-1 Treasure Cruise
-1 Turncoat Kunoichi
-1 Twilight Prophet
-1 U.S.S. Reliant, From Hell's Heart
-1 Umbral Mantle
-1 Undying Malice
-1 Up the Beanstalk
-1 Valakut Exploration
-1 Vanquish the Horde
-1 Varragoth, Bloodsky Sire
-1 Vernal Fen
-1 Vexing Bauble
-1 Vigor
-1 Void Mirror
-1 Voracious Dragon
-1 Voracious Hydra
-1 Walking Ballista
-1 Warren Instigator
-1 Wave Goodbye
-1 Wayward Swordtooth
-1 Windbrisk Heights
-1 Winter Orb
-1 Wolfcaller's Howl
-1 Wrath of God
-1 Zhao, the Moon Slayer
+# Le carte che possiedo: nome inglese, una per riga, senza doppioni. Aggiornato da build_collection.py.
+Abandoned Air Temple
+Abandoned Outpost
+Abbey Matron
+Abolish
+Abomination
+Aboshan's Desire
+About Face
+Absolute Grace
+Absolute Law
+Absorb Vis
+Abundance
+Abundant Growth
+Abyssal Horror
+Abyssal Specter
+Academy Researchers
+Accelerate
+Acceptable Losses
+Access Tunnel
+Accumulated Knowledge
+Acidic Soil
+Acorn Harvest
+Adarkar Unicorn
+Adarkar Wastes
+Addle
+Adventure Awaits
+Aerie Mystics
+Aether Barrier
+Aether Burst
+Aether Flash
+Aether Mutation
+Aether Sting
+Aether Tide
+Afflict
+Afterlife
+Agent of Shauku
+Agent of Stromgald
+Aggravated Assault
+Aggressive Urge
+Agonizing Demise
+Agonizing Memories
+Air Bladder
+Air Elemental
+Alabaster Potion
+Alabaster Wall
+Aladdin's Ring
+Alarum
+Alexi's Cloak
+Alhammarret's Archive
+Ali Baba
+All Will Be One
+Alley Grifters
+Allied Strategies
+Alora, Merry Thief
+Alpha Kavu
+Alpine Grizzly
+Alrund's Epiphany
+Ambassador Laquatus
+Ambush Party
+Aminatou's Augury
+Amphibious Kavu
+Amrou Kithkin
+An Offer You Can't Refuse
+Ana Disciple
+Ana Sanctuary
+Anaba Bodyguard
+Anaba Shaman
+Anaconda
+Anarchist
+Ancestral Communion
+Ancestral Mask
+Ancestral Memories
+Ancestral Tribute
+Ancient Cellarspawn
+Ancient Hydra
+Ancient Kavu
+Ancient Runes
+Ancient Silverback
+Ancient Spring
+Ancient Ziggurat
+Andúril, Flame of the West
+Angel of Mercy
+Angelfire Crusader
+Angelic Blessing
+Angelic Chorus
+Angelic Curator
+Angelic Page
+Angelic Wall
+Anger
+Anguished Unmaking
+Animal Boneyard
+Animate Artifact
+Animate Land
+Ankh of Mishra
+Antagonism
+Anthem of Champions
+Anti-Magic Aura
+Apocalypse Hydra
+Approach of the Second Sun
+Aquamoeba
+Aragorn and Arwen, Wed
+Aragorn, Company Leader
+Aragorn, King of Gondor
+Arbor Elf
+Arc Mage
+Arc Reactor
+Arcane Adaptation
+Arcane Denial
+Arcane Laboratory
+Arcane Signet
+Archaeological Dig
+Archdruid's Charm
+Archery Training
+Archivist of Gondor
+Archivist of Oghma
+Arctic Foxes
+Arctic Merfolk
+Ardent Militia
+Ardent Soldier
+Arenson's Aura
+Argothian Elder
+Argothian Swine
+Arid Mesa
+Armadillo Cloak
+Armillary Sphere
+Armor of Faith
+Armored Pegasus
+Armored Warhorse
+Army Ants
+Arnjlot's Ascent
+Arrest
+Artifact Mutation
+Arwen Undómiel
+Arwen, Mortal Queen
+Arwen, Weaver of Hope
+Asceticism
+Ash Barrens
+Asha's Favor
+Ashnod's Altar
+Assemble the Entmoot
+Atalya, Samite Master
+Atla Palani, Nest Tender
+Aura Blast
+Aura Flux
+Aura Fracture
+Aura Graft
+Aura Mutation
+Aura Shards
+Auramancer
+Aurochs
+Aurora Griffin
+Autumn's Veil
+Avacyn's Pilgrim
+Avatar of Might
+Aven Archer
+Aven Cloudchaser
+Aven Fisher
+Aven Flock
+Aven Shrine
+Aven Smokeweaver
+Aven Squire
+Aven Trailblazer
+Aven Trooper
+Aven Windreader
+Avenger en-Dal
+Aysen Bureaucrats
+Azami, Lady of Scrolls
+Azorius Chancery
+Backlash
+Baeloth Barrityl, Entertainer
+Bag End Porter
+Bala Ged Recovery // Bala Ged Sanctuary
+Balduvian Barbarians
+Balduvian Bears
+Balduvian Shaman
+Balduvian War-Makers
+Balefire Liege
+Baleful Stare
+Ballista Squad
+Balloon Peddler
+Balshan Collaborator
+Balshan Griffin
+Bamboozle
+Bandage
+Banefire
+Banish from Edoras
+Banishing Light
+Banner of Kinship
+Banquet Guests
+Barad-dûr
+Barbarian Guides
+Barbarian Lunatic
+Barbarian Outcast
+Barbarian Ring
+Barbed Field
+Barbed Sextant
+Barbed Wire
+Barishi
+Barrin's Codex
+Barrin's Unmaking
+Barrow-Blade
+Basalt Monolith
+Bash to Bits
+Basking Rootwalla
+Bastion Protector
+Battle Cry
+Battle of Wits
+Battle Rampart
+Battle Strain
+Battle-Scarred Goblin
+Battlefield Forge
+Battlefield Percher
+Battlemage's Bracers
+Beacon Behemoth
+Beast Attack
+Beast of Burden
+Beast Walkers
+Beast Within
+Beastmaster Ascension
+Befoul
+Belbe's Armor
+Belbe's Percher
+Belbe's Portal
+Belladonna Took
+Beloved Chaplain
+Benalish Emissary
+Benalish Heralds
+Benalish Knight
+Benalish Lancer
+Benalish Trapper
+Bereavement
+Beregond of the Guard
+Bewitching Leechcraft
+Bident of Thassa
+Bilbo's Ring
+Bilbo, Birthday Celebrant
+Bilbo, Retired Burglar
+Bill Ferny, Bree Swindler
+Bill the Pony
+Binding Agony
+Bird Maiden
+Birds of Paradise
+Biting-Palm Ninja
+Bitter Downfall
+Bitterbloom Bearer
+Blacksmith's Skill
+Blade of the Sixth Pride
+Blanchwood Armor
+Blanchwood Treefolk
+Blasphemous Act
+Blasted Landscape
+Blaster Mage
+Blastoderm
+Blaze
+Blazing Salvo
+Blessed Orator
+Blessed Reversal
+Blessed Wind
+Blessed Wine
+Blind Obedience
+Blinding Light
+Blockade Runner
+Blood Moon
+Blood Oath
+Blood of the Martyr
+Blood Pet
+Blood Tyrant
+Blood Vassal
+Bloodcurdler
+Bloodfire Colossus
+Bloodfire Dwarf
+Bloodfire Infusion
+Bloodfire Kavu
+Bloodhall Ooze
+Bloodletter of Aclazotz
+Bloodstained Mire
+Blossoming Sands
+Blurred Mongoose
+Boa Constrictor
+Body Snatcher
+Bog Down
+Bog Glider
+Bog Gnarr
+Bog Imp
+Bog Initiate
+Bog Raiders
+Bog Rats
+Bog Smugglers
+Bog Witch
+Bog Wraith
+Bog Wreckage
+Boil
+Bojuka Bog
+Bola Warrior
+Bolt Bend
+Bombadil's Song
+Bone Saw
+Bone Shaman
+Boneshard Slasher
+Book of Mazarbul
+Book of Rass
+Boomerang
+Boon of the Wish-Giver
+Borne Upon a Wind
+Boromir, Gondor's Hope
+Boromir, Warden of the Tower
+Boros Signet
+Botanical Plaza
+Bouncing Beebles
+Brackwater Elemental
+Braidwood Cup
+Braidwood Sextant
+Brainstorm
+Brainsurge
+Brainwash
+Brand
+Branded Brawlers
+Brandywine Farmer
+Brash Taunter
+Brass Herald
+Brass Secretary
+Brass-Talon Chimera
+Bravado
+Brawl
+Brazen Bluff
+Bre of Clan Stoutarm
+Breach
+Breaking of the Fellowship
+Breakthrough
+Breath of Darigaaz
+Breath of Life
+Breathstealer
+Briar Patch
+Bribery
+Brilliant Halo
+Brine Shaman
+Bristly Bill, Spine Sower
+Brood of Cockroaches
+Brothers of Fire
+Brown Ouphe
+Browse
+Brushland
+Bubbling Beebles
+Bubbling Muck
+Bugenhagen, Wise Elder
+Bull Hippo
+Bulwark
+Buoyancy
+Buried Alive
+Burning Sands
+Burning Shield Askari
+Burnt Offering
+Burrowing
+Burst of Energy
+Butterbur, Bree Innkeeper
+Cabal Inquisitor
+Cabal Pit
+Cabal Ritual
+Cabal Shrine
+Cabal Surgeon
+Cabal Torturer
+Cackling Counterpart
+Cackling Fiend
+Cackling Witch
+Caldera Kavu
+Call for Aid
+Call for Unity
+Call of the Conclave
+Call of the Herd
+Call of the Ring
+Call of the Wild
+Call to Arms
+Calming Verse
+Caltrops
+Cannibalize
+Canopy Spider
+Canopy Vista
+Canyon Minotaur
+Capashen Knight
+Capashen Standard
+Capashen Templar
+Capashen Unicorn
+Captain of Umbar
+Captain's Maneuver
+Carapace
+Careful Study
+Carnophage
+Carpet of Flowers
+Carrion Beetles
+Carrion Wall
+Carrion Wurm
+Cartographer
+Casey Jones, Back Alley Brute
+Cast into the Fire
+Casting of Bones
+Castle
+Castle Ardenvale
+Castle Embereth
+Cat Burglar
+Cat Warriors
+Catalog
+Catalyst Stone
+Catastrophe
+Cateran Brute
+Cateran Kidnappers
+Cateran Overlord
+Cateran Persuader
+Cateran Slaver
+Cateran Summons
+Cathodion
+Cauldron Dance
+Caustic Tar
+Caustic Wasps
+Cave People
+Cave Sense
+Cave Tiger
+Cavern Crawler
+Cavern Harpy
+Cavern-Hoard Dragon
+Caves of Koilos
+Cease-Fire
+Celeborn the Wise
+Celestial Dawn
+Celestial Purge
+Cemetery Gate
+Cemetery Prowler
+Centaur Garden
+Centaur Veteran
+Cephalid Aristocrat
+Cephalid Broker
+Cephalid Coliseum
+Cephalid Looter
+Cephalid Retainer
+Cephalid Scout
+Cephalid Shrine
+Cephalid Snitch
+Ceremonial Guard
+Ceta Disciple
+Ceta Sanctuary
+Chain Lightning
+Chainer's Edict
+Chainflinger
+Chamber of Manipulation
+Chameleon, Master of Disguise
+Champion of Lambholt
+Champions of Minas Tirith
+Chance-Met Elves
+Chandra's Ignition
+Change of Heart
+Channel
+Charcoal Diamond
+Charging Paladin
+Charging Troll
+Charix, the Raging Isle
+Charm Peddler
+Charmed Griffin
+Charnelhoard Wurm
+Chatter of the Squirrel
+Cheeky House-Mouse // Squeak By
+Chieftain en-Dal
+Child of Alara
+Childhood Horror
+Chill
+Chilling Apparition
+Chime of Night
+Chimeric Idol
+Chlorophant
+Cho-Arrim Bruiser
+Cho-Arrim Legate
+Cho-Manno's Blessing
+Cho-Manno, Revolutionary
+Choked Estuary
+Chord of Calling
+Chromatic Lantern
+Chronicle of Victory
+Chub Toad
+Chulane, Teller of Tales
+Churning Eddy
+Cinder Crawler
+Cinder Elemental
+Cinder Shade
+Circle of Protection: Black
+Circle of Protection: Blue
+Circle of Protection: Green
+Circle of Protection: Red
+Circle of Protection: White
+Cirith Ungol Patrol
+Citadel Gate
+Citadel of Pain
+Citanul Flute
+Citanul Hierophants
+City on Fire
+Clairvoyance
+Clarion Conqueror
+Claws of Gix
+Clear
+Clearwater Pathway // Murkwater Pathway
+Clergy of the Holy Nimbus
+Clever Impersonator
+Cliffhaven Sell-Sword
+Cliffrunner Behemoth
+Clifftop Retreat
+Cloak of Confusion
+Cloak of Invisibility
+Cloak of Mists
+Clockwork Steed
+Clone Legion
+Close Quarters
+Cloud Cover
+Cloud of Faeries
+Cloud Sprite
+Cloudchaser Eagle
+Cloudskate
+Cloudstone Curio
+Coalition Flag
+Coalition Honor Guard
+Coalition Victory
+Coastal Drake
+Coastal Hornclaw
+Coastal Piracy
+Coastal Tower
+Cocoon
+Coercion
+Coffin Purge
+Cognivore
+Coiled Tinviper
+Coiling Woodworm
+Cold Snap
+Collective Blessing
+Collective Unconscious
+Collector Ouphe
+Colos Yearling
+Colossal Majesty
+Colossal Whale
+Colossapede
+Combat Celebrant
+Command Beacon
+Command Tower
+Commander's Sphere
+Common Cause
+Commune with Nature
+Complex Automaton
+Compost
+Compulsion
+Concentrate
+Conduit of Worlds
+Confessor
+Confiscate
+Conflux
+Confound
+Conjurer's Closet
+Conquer
+Consider
+Constricting Tendrils
+Consume Strength
+Continue?
+Controlled Instincts
+Convalescence
+Conviction
+Cooperation
+Copper Gnomes
+Copper-Leaf Angel
+Coral Atoll
+Coral Helm
+Coral Merfolk
+Coral Net
+Cornered Market
+Corrupt
+Corrupted Roots
+Corsairs of Umbar
+Council's Deliberation
+Count on Luck
+Counterbalance
+Counterspell
+Countersquall
+Court Homunculus
+Court of Ire
+Covert Technician
+Cowl Prowler
+Crackling Club
+Crash
+Crash of Rhinos
+Crashing Centaur
+Craven Giant
+Crazed Firecat
+Crazed Skirge
+Creature Bond
+Credit Voucher
+Creeping Mold
+Crenellated Wall
+Crimson Acolyte
+Crimson Hellkite
+Crimson Kobolds
+Crippling Fatigue
+Cromat
+Crooked Scales
+Crop Rotation
+Crosis's Attendant
+Crosis's Catacombs
+Crosis's Charm
+Crossbow Infantry
+Crosswinds
+Crown of Flames
+Crown of Gondor
+Crumbling Necropolis
+Crumbling Sanctuary
+Crypt Creeper
+Crypt Incursion
+Crypt Rats
+Crystal Chimes
+Crystal Rod
+Crystal Vein
+Cultivate
+Cumber Stone
+Cuombajj Witches
+Curfew
+Curiosity
+Curiosity Crafter
+Cursecatcher
+Cursed Flesh
+Cursed Totem
+Customs Depot
+Cut Your Losses
+Cyclopean Mummy
+Cylian Sunsinger
+Círdan the Shipwright
+D'Avenant Archer
+Dakmor Lancer
+Damnation
+Daraja Griffin
+Darba
+Darigaaz's Attendant
+Darigaaz's Caldera
+Darigaaz's Charm
+Daring Apprentice
+Daring Leap
+Dark Banishing
+Dark Hatchling
+Dark Maze
+Dark Ritual
+Dark Sphere
+Dark Suspicions
+Dark Temper
+Dark Triumph
+Dark-Dweller Oracle
+Darkest Hour
+Darkling Stalker
+Darklit Gargoyle
+Darksteel Mutation
+Darkwater Catacombs
+Darkwater Egg
+Darting Merfolk
+Dauthi Jackal
+Dauthi Trapper
+Dauthi Voidwalker
+Dawn of a New Age
+Dawn of Hope
+Dawnstrider
+Daze
+Dazzling Theater // Prop Room
+Dead Ringers
+Deadapult
+Deadeye Navigator
+Deadly Insect
+Deafening Silence
+Dearly Departed
+Death Bomb
+Death Charmer
+Death Grasp
+Death Mutation
+Death or Glory
+Death Spark
+Death Stroke
+Death Ward
+Death's Duet
+Decanter of Endless Water
+Deceive the Messenger
+Deceptive Frostkite
+Decompose
+Decree of Pain
+Dedicated Martyr
+Deep Analysis
+Deep Reconnaissance
+Deep Water
+Deepwood Drummer
+Deepwood Elder
+Deepwood Ghoul
+Deepwood Legate
+Deepwood Tantiv
+Deepwood Wolverine
+Defender en-Vec
+Defender of Chaos
+Defender of Law
+Defensive Formation
+Defiant Falcon
+Defiant Vanguard
+Defiling Tears
+Dega Disciple
+Dega Sanctuary
+Dehydration
+Delay
+Delighted Halfling
+Delirium
+Delney, Streetwise Lookout
+Deluge
+Delusions of Mediocrity
+Dematerialize
+Demolish
+Demonic Consultation
+Demoralize
+Denethor, Ruling Steward
+Denethor, Stone Seer
+Dense Foliage
+Deprive
+Derelor
+Descent into Avernus
+Desert Twister
+Deserted Beach
+Desolate Lighthouse
+Desolation Angel
+Despoil
+Despondency
+Destructive Flow
+Destructive Urge
+Devastate
+Devastation Tide
+Devilish Valet
+Devilthorn Fox
+Devoted Caretaker
+Devoted Druid
+Devouring Deep
+Devout Witness
+Diabolic Servitude
+Diabolic Tutor
+Didgeridoo
+Diligent Farmhand
+Diminishing Returns
+Dimir Keyrune
+Diplomatic Escort
+Diplomatic Immunity
+Dire Wolves
+Dirtwater Wraith
+Dirty Wererat
+Disappear
+Disciple of Freyalise // Garden of Freyalise
+Disciple of Grace
+Disciple of Kangee
+Disciple of Law
+Discordant Dirge
+Discordant Spirit
+Disease Carriers
+Diseased Vermin
+Disempower
+Disenchant
+Dismantling Blow
+Dismiss
+Disorder
+Dispel
+Display of Power
+Disruptive Student
+Diversionary Tactics
+Divine Light
+Divine Offering
+Divine Retribution
+Divine Sacrament
+Diving Griffin
+Dizzying Gaze
+Dodecapod
+Dogged Hunter
+Dominaria's Judgment
+Dominate
+Donatello, Gadget Master
+Donatello, the Brains
+Doomsday
+Door of Destinies
+Doors of Durin
+Dormant Volcano
+Douse
+Downhill Charge
+Drag Down
+Dragon Arch
+Dragon Blood
+Dragon Mask
+Dragonskull Summit
+Dragonsoul Knight
+Drake Hatchling
+Drake-Skull Cameo
+Dralnu's Crusade
+Dralnu's Pet
+Dramatic Reversal
+Dreadwing
+Dream Cache
+Dream Harvest
+Dream Prowler
+Dream Thrush
+Dream Tides
+Dreamroot Cascade
+Dreams of the Dead
+Dreamwinder
+Dredge
+Dregs of Sorrow
+Dress Down
+Drift of the Dead
+Drifting Meadow
+Drivnod, Carnage Dominus
+Dromar's Attendant
+Dromar, the Banisher
+Dromoka Warrior
+Dromosaur
+Dropkick Bomber
+Drowned
+Drowned Catacomb
+Drudge Skeletons
+Drudge Spell
+Druid Lyrist
+Druid's Call
+Drumbellower
+Dry Spell
+Dryad Arbor
+Dungeon Shade
+Dunland Crebain
+Duress
+Durkwood Boars
+Dusk // Dawn
+Dusk Imp
+Duskwalker
+Dwarven Grunt
+Dwarven Landslide
+Dwarven Nomad
+Dwarven Patrol
+Dwarven Pony
+Dwarven Recruiter
+Dwarven Ruins
+Dwarven Sea Clan
+Dwarven Shrine
+Dwarven Strike Force
+Dwarven Trader
+Dwarven Weaponsmith
+Dwell on the Past
+Dying Wail
+Dúnedain Blade
+Dúnedain Rangers
+Eager Cadet
+Eagles of the North
+Earth Rift
+Earthlore
+Earthquake
+East-Mark Cavalier
+Easterling Vanguard
+Eastern Paladin
+Eastfarthing Farmer
+Ebony Treefolk
+Echo, Perceptive Prodigy
+Eerie Interlude
+Ekundu Griffin
+Elder Mastery
+Electryte
+Elemental Bond
+Elephant Ambush
+Elephant Grass
+Elephant Guide
+Elfhame Palace
+Elfhame Sanctuary
+Elite Archers
+Elite Vanguard
+Elkin Bottle
+Elrond of the White Council
+Elrond, Lord of Rivendell
+Elrond, Master of Healing
+Eluge, the Shoreless Sea
+Elven Cache
+Elven Farsight
+Elven Riders
+Elves of Deep Shadow
+Elvish Archdruid
+Elvish Archers
+Elvish Champion
+Elvish Healer
+Elvish Herder
+Elvish Lookout
+Elvish Lyrist
+Elvish Mariner
+Elvish Mystic
+Elvish Piper
+Elvish Ranger
+Elvish Visionary
+Elvish Warmaster
+Embargo
+Ember Beast
+Ember Weaver
+Emblazoned Golem
+Embolden
+Emerald Dragonfly
+Emerald Medallion
+Enchanted Being
+Enchantment Alteration
+Encroach
+Endangered Armodon
+Endbringer's Revel
+Endless Foot Assault
+Endoskeleton
+Enduring Courage
+Energy Flux
+Enervate
+Enfeeblement
+Engineered Plague
+Engulfing Flames
+Enlistment Officer
+Enraged Huorn
+Enslaved Dwarf
+Ensnare
+Ent's Fury
+Ent-Draught Basin
+Entangler
+Entish Restoration
+Ephemerate
+Equinox
+Erebor Flamesmith
+Erestor of the Council
+Erkenbrand, Lord of Westfold
+Erode
+Erosion
+Errant Minion
+Errantry
+Erratic Portal
+Ertai's Trickery
+Escape Artist
+Escape from Orthanc
+Escape Routes
+Esper Cormorants
+Esperzoa
+Esquire of the King
+Essence Filter
+Essence Flare
+Essence Vortex
+Essence Warden
+Eternal Scourge
+Ethersworn Adjudicator
+Evaporate
+Evasive Action
+Everflowing Chalice
+Everglades
+Everything Comes to Dust
+Evil Eye of Orms-by-Gore
+Evolution Witness
+Evolving Wilds
+Excavation
+Excise
+Exclude
+Execute
+Exhaustion
+Exhibition Tidecaller
+Exhume
+Exile
+Exotic Curse
+Exotic Disease
+Exotic Orchard
+Expendable Troops
+Exploding Borders
+Explore
+Explosive Growth
+Expunge
+Extortion
+Extract
+Extract from Darkness
+Extractor Demon
+Extruder
+Eye of Jace
+Eye of Yawgmoth
+Ezuri's Predation
+Fabled Passage
+Fabricate
+Face of Fear
+Faceless Butcher
+Fact or Fiction
+Fade Away
+Faerie Mechanist
+Faerie Squadron
+Faith Healer
+Faithless Looting
+Fall of Cair Andros
+Fall of Gil-galad
+Fallen Angel
+Fallen Shinobi
+Falling Timber
+Fallow Earth
+False Dawn
+False Demise
+Falter
+Familiar Ground
+Famished Ghoul
+Fanatic of Rhonas
+Fanatical Devotion
+Fangorn, Tree Shepherd
+Fanning the Flames
+Far Wanderings
+Faramir, Field Commander
+Faramir, Prince of Ithilien
+Faramir, Steward of Gondor
+Farhaven Elf
+Farmer Cotton
+Farseek
+Fatal Blow
+Fated Infatuation
+Fatigue
+Fault Riders
+Fealty to the Realm
+Fear
+Fear, Fire, Foes!
+Feast of the Unicorn
+Feast or Famine
+Feasting Hobbit
+Feat of Resistance
+Fecundity
+Feed the Swarm
+Fell the Mighty
+Fellwar Stone
+Femeref Archers
+Femeref Healer
+Femeref Scouts
+Fen Stalker
+Fend Off
+Feral Shadow
+Ferocious Zheng
+Ferocity
+Feroz's Ban
+Fertile Ground
+Fervent Charge
+Fervent Denial
+Festering Wound
+Festival
+Fetid Heath
+Fetid Horror
+Fevered Strength
+Field of Ruin
+Field Surgeon
+Field-Tested Frying Pan
+Fiend Hunter
+Fierce Guardianship
+Fiery Fall
+Fiery Inscription
+Fiery Mantle
+Fiery Temper
+Fighting Drake
+Filigree Fracture
+Filth
+Filthy Cur
+Final Fortune
+Finale of Devastation
+Finale of Glory
+Fire Ants
+Fire Diamond
+Fire Elemental
+Fire of Orthanc
+Firebolt
+Firebrand Ranger
+Firebreathing
+Fires of Mount Doom
+Fires of Yavimaya
+Firescreamer
+Fit of Rage
+Flailing Ogre
+Flailing Soldier
+Flame Burst
+Flame of Anor
+Flame Rift
+Flame Spirit
+Flame Wave
+Flamerush Rider
+Flameshot
+Flametongue Kavu
+Flaming Gambit
+Flaming Sword
+Flare
+Flare of Fortitude
+Flash Counter
+Flash of Defiance
+Flashfires
+Flawless Maneuver
+Flay
+Fledgling Djinn
+Fledgling Imp
+Fledgling Osprey
+Fleetfoot Panther
+Flesh Duplicate
+Flesh Reaver
+Fleshformer
+Flight
+Fling
+Flint Golem
+Floating Shield
+Flooded Grove
+Flooded Strand
+Floodgate
+Flowering Field
+Flowering of the White Tree
+Flowstone Armor
+Flowstone Blade
+Flowstone Charger
+Flowstone Hellion
+Flowstone Overseer
+Flowstone Shambler
+Flowstone Slide
+Flowstone Strike
+Flowstone Surge
+Flowstone Thopter
+Flowstone Wall
+Fluctuator
+Flying Carpet
+Fodder Cannon
+Fog
+Fog Bank
+Fog Elemental
+Fog of Gnats
+Fog on the Barrow-Downs
+Fog Patch
+Foil
+Folk of An-Havva
+Folk of the Pines
+Font of Mythos
+Foray of Orcs
+Forbidden Alchemy
+Force of Vigor
+Force Spike
+Foreboding Ruins
+Foreshadow
+Forest
+Forge Anew
+Forsaken City
+Forth Eorlingas!
+Fortified Village
+Fortitude
+Foul Familiar
+Foul Imp
+Foul Presence
+Fountain of Cho
+Fountain of Youth
+Fountain Watch
+Foxfire
+Frantic Purification
+Frenetic Ogre
+Frenzied Baloth
+Frenzied Tilling
+Fresh Volunteers
+Friendly Rivalry
+Frightcrawler
+Frodo Baggins
+Frodo, Adventurous Hobbit
+Frodo, Determined Hero
+Frodo, Sauron's Bane
+From the Ashes
+Frontier Warmonger
+Frontline Medic
+Frontline Sage
+Frostboil Snarl
+Frozen Aether
+Fugue
+Fumigate
+Fungal Shambler
+Furious Assault
+Furnace Brood
+Furnace Spirit
+Furycalm Snarl
+Fusion Elemental
+Fylgja
+Fyndhorn Brownie
+Fyndhorn Elder
+Fyndhorn Elves
+Fynn, the Fangbearer
+Gaea's Balance
+Gaea's Bounty
+Gaea's Embrace
+Gaea's Herald
+Gaea's Might
+Gaea's Skyfolk
+Gainsay
+Galadhrim Ambush
+Galadhrim Bow
+Galadhrim Guide
+Galadriel of Lothlórien
+Galadriel, Elven-Queen
+Galadriel, Gift-Giver
+Galecaster Colossus
+Galina's Knight
+Gallantry
+Gamekeeper
+Gandalf the White
+Gandalf's Sanction
+Gandalf, Friend of the Shire
+Gandalf, Party Guest
+Gandalf, Westward Voyager
+Gandalf, White Rider
+Gang of Elk
+Gangrenous Zombies
+Garruk's Gorehorn
+Garruk, Curse Breaker
+Garruk, Primal Hunter
+Gaseous Form
+Generous Ent
+Generous Gift
+Genesis Wave
+Geothermal Crevice
+Germination Practicum
+Gerrard Capashen
+Gerrard's Command
+Gerrard's Irregulars
+Gerrard's Verdict
+Gerrard's Wisdom
+Get Lost
+Ghastly Demise
+Ghitu Fire
+Ghitu Fire-Eater
+Ghitu Slinger
+Ghitu War Cry
+Ghost Quarter
+Ghost Ship
+Ghostly Flame
+Ghostly Wings
+Ghostway
+Giant Albatross
+Giant Caterpillar
+Giant Cockroach
+Giant Growth
+Giant Mantis
+Giant Octopus
+Giant Shark
+Giant Slug
+Giant Spider
+Giant Strength
+Giant Tortoise
+Giant Turtle
+Gift of Strands
+Gigantosaurus
+Giggling Skitterspike
+Gilded Goose
+Gilraen, Dúnedain Protector
+Giltspire Avenger
+Gimli of the Glittering Caves
+Gimli's Axe
+Gimli's Fury
+Gimli, Counter of Kills
+Gimli, Mournful Avenger
+Gingerbrute
+Glacial Fortress
+Glacial Wall
+Glacierwood Siege
+Glade Gnarr
+Glamdring
+Glaring Fleshraker
+Glasspool Mimic // Glasspool Shore
+Gleam of Resistance
+Gleaming Splendor
+Glimmering Angel
+Glittering Lion
+Glittering Lynx
+Global Ruin
+Glorfindel, Dauntless Rescuer
+Glorious Anthem
+Glorious Gale
+Gluttonous Slime
+Glyph of Delusion
+Glyph of Destruction
+Glyph of Doom
+Glyph of Life
+Glyph of Reincarnation
+Glóin, Dwarf Emissary
+Go for the Throat
+Goblin Assailant
+Goblin Berserker
+Goblin Chariot
+Goblin Cratermaker
+Goblin Dark-Dwellers
+Goblin Digging Team
+Goblin Elite Infantry
+Goblin Festival
+Goblin Fireleaper
+Goblin Gardener
+Goblin Glider
+Goblin Hero
+Goblin King
+Goblin Legionnaire
+Goblin Masons
+Goblin Matron
+Goblin Offensive
+Goblin Outlander
+Goblin Piledriver
+Goblin Rabblemaster
+Goblin Raider
+Goblin Razerunners
+Goblin Ringleader
+Goblin Sappers
+Goblin Ski Patrol
+Goblin Spelunkers
+Goblin Spy
+Goblin Trenches
+Goblin War Buggy
+Goham Djinn
+Goldberry, River-Daughter
+Goliath Beetle
+Gollum's Bite
+Gollum, Obsessed Stalker
+Gollum, Patient Plotter
+Gollum, Scheming Guide
+Gorbag of Minas Morgul
+Gorilla Chieftain
+Gorilla Pack
+Gorilla Shaman
+Gorilla Titan
+Gorilla Warrior
+Gothmog, Morgul Lieutenant
+Grafdigger's Cage
+Grand Coliseum
+Granite Grip
+Grapeshot Catapult
+Grave Defiler
+Grave Endeavor
+Grave Servitude
+Gravebane Zombie
+Gravebind
+Gravedigger
+Gravegouger
+Graypelt Refuge
+Great Defender
+Great Hall of the Citadel
+Great Oak Guardian
+Great Wall
+Greater Good
+Greater Realm of Preservation
+Greed
+Greel's Caress
+Greel, Mind Raker
+Greener Pastures
+Grenzo, Havoc Raiser
+Grey Havens Navigator
+Grey Host Reinforcements
+Grishnákh, Brash Instigator
+Grixis Illusionist
+Grixis Slavedriver
+Grizzled Outrider
+Grizzled Wolverine
+Grizzly Bears
+Grond, the Gatebreaker
+Groundskeeper
+Growing Rites of Itlimoc // Itlimoc, Cradle of the Sun
+Growth Spiral
+Gruul Signet
+Gríma Wormtongue
+Gríma, Saruman's Footman
+Guard Dogs
+Guardian Angel
+Guided Passage
+Gulf Squid
+Guma
+Gurzigost
+Gush
+Guttersnipe
+Gwafa Hazid, Profiteer
+Gwaihir the Windlord
+Gwaihir, Greatest of the Eagles
+Hail Storm
+Halam Djinn
+Halberdier
+Haldir, Lórien Lieutenant
+Hallowed Fountain
+Hallowed Healer
+Hammerhead Shark
+Hammerheim
+Haradrim Spearmaster
+Harbinger of the Seas
+Harmattan Efreet
+Harmless Offering
+Harmonic Convergence
+Harmonic Prodigy
+Harmonize
+Harmonized Crescendo
+Harrow
+Harsh Mentor
+Harvest Mage
+Harvest Wurm
+Hasran Ogress
+Haunt of the Dead Marshes
+Haunted Angel
+Haunting Apparition
+Havenwood Battleground
+Hawkeater Moth
+Hazy Homunculus
+Headless Horseman
+Headlong Rush
+Headstone
+Healer's Hawk
+Healing Salve
+Heart Warden
+Heartless Summoning
+Heat of Battle
+Heat Ray
+Heat Wave
+Heaven's Gate
+Heavy Ballista
+Hecatomb
+Heightened Awareness
+Heirloom Blade
+Heliod's Pilgrim
+Helionaut
+Hell-Bent Raider
+Hellkite Hatchling
+Hellspark Elemental
+Helm of Awakening
+Henge Guardian
+Henge of Ramos
+Herald's Horn
+Herd Heirloom
+Hermetic Study
+Hero's Resolve
+Heroic Defiance
+Heroic Intervention
+Hibernation
+Hickory Woodlot
+Hidden Guerrillas
+Hidden Herd
+Hidden Horror
+Hidden Predators
+Hidden Retreat
+Hidden Stag
+Hidetsugu and Kairi
+High Market
+High Seas
+High Tide
+Highway Robber
+Higure, the Still Wind
+Hill Giant
+Hinterland Harbor
+Hired Giant
+Hithlain Knots
+Hithlain Rope
+Hobbit's Sting
+Hobble
+Holistic Wisdom
+Hollow Dogs
+Holy Armor
+Holy Day
+Holy Light
+Holy Strength
+Honor Guard
+Honorable Scout
+Hooded Kavu
+Hoodwink
+Hopping Automaton
+Horn of Gondor
+Horn of Ramos
+Horn of the Mark
+Horned Cheetah
+Horned Kavu
+Horned Troll
+Horned Turtle
+Hornet Cobra
+Hornet Queen
+Horror of Horrors
+Horses of the Bruinen
+Horseshoe Crab
+Hostage Taker
+Howl from Beyond
+Howling Gale
+Howling Mine
+Howling Moon
+Howling Wolf
+Hulking Cyclops
+Hulking Ogre
+Hull Breach
+Humble
+Humble Defector
+Hunding Gjornersen
+Hungry Mist
+Hunted Wumpus
+Hunter's Insight
+Hunting Drake
+Hunting Kavu
+Hurloon Minotaur
+Hurricane
+Hush
+Hydromorph Guardian
+Hydromorph Gull
+Hymn of Rebirth
+Hyperion Blacksmith
+Hypnotic Cloud
+Hypochondria
+Ice Cave
+Iceberg
+Ichneumon Druid
+Ignite Disorder
+Ignoble Soldier
+Ill-Gotten Gains
+Illuminate
+Illuminated Wings
+Illusionary Forces
+Imaginary Pet
+Immobilizing Ink
+Imperial Recruiter
+Implode
+Imposing Visage
+Improvised Club
+Impulsive Maneuvers
+In Search of Greatness
+In the Darkness Bind Them
+Incendiary
+Incinerate
+Increasing Devotion
+Indentured Djinn
+Indestructible Aura
+Index
+Infantry Veteran
+Infected Vermin
+Infectious Horror
+Infernal Genesis
+Infernal Medusa
+Inferno Titan
+Infiltrate
+Inflame
+Infuse
+Ingenious Prodigy
+Inherited Envelope
+Ink-Eyes, Servant of Oni
+Inkwell Leviathan
+Innocent Blood
+Inquisition
+Inscription of Abundance
+Insight
+Insolence
+Inspiration
+Inspiring Vantage
+Instigator
+Insubordination
+Intimidation
+Into the Flood Maw
+Into the Wilds
+Intrepid Hero
+Invasion of Karsus // Refraction Elemental
+Invigorate
+Invigorating Falls
+Inviolability
+Ioreth of the Healing House
+Irenicus's Vile Duplication
+Iridescent Drake
+Irini Sengir
+Iroh, Tea Master
+Iron Star
+Iron Tusk Elephant
+Iron-Heart Chimera
+Ironclaw Curse
+Irrigation Ditch
+Island
+Isolated Chapel
+Isolation at Orthanc
+Ithilien Kingfisher
+Ivory Charm
+Ivory Cup
+Ivory Guardians
+Ivory Mask
+Ivy Seer
+Jabari's Banner
+Jaded Response
+Jagged Lightning
+Jalum Tome
+Jasmine Boreal of the Seven
+Jeweled Torque
+Jhessian Balmgiver
+Jhoira's Toolbox
+Jhovall Rider
+Jibbirik Omnivore
+Jilt
+Jinxed Ring
+Jolrael's Centaur
+Jolrael's Favor
+Jolt
+Jolting Merfolk
+Joraga Warcaller
+Journey to Nowhere
+Joven's Tools
+Juju Bubble
+Jump
+Jungle Barrier
+Jungle Basin
+Juniper Order Advocate
+Juniper Order Druid
+Kaleidostone
+Kalonian Tusker
+Kamahl's Desire
+Kamahl's Sledge
+Kamahl, Pit Fighter
+Kami of Whispered Hopes
+Karakas
+Karn's Temporal Sundering
+Karoo
+Karoo Meerkat
+Karplusan Forest
+Karplusan Giant
+Kasimir the Lone Wolf
+Kavu Aggressor
+Kavu Chameleon
+Kavu Climber
+Kavu Glider
+Kavu Howler
+Kavu Recluse
+Kavu Runner
+Kavu Scout
+Kederekt Parasite
+Keeper of the Flame
+Keeper of the Mind
+Keeper of the Nine Gales
+Keepers of the Faith
+Keldon Arsonist
+Keldon Battlewagon
+Keldon Berserker
+Keldon Mantle
+Keldon Twilight
+Keldon Vandals
+Kelsinko Ranger
+Kenrith's Transformation
+Kenrith, the Returned King
+Kindercatch
+King Crab
+King of the Oathbreakers
+Kingfisher
+Kirol, Attentive First-Year
+Kirtar's Desire
+Kismet
+Kjeldoran Dead
+Kjeldoran Guard
+Kjeldoran Phalanx
+Kjeldoran Skyknight
+Kjeldoran Warrior
+Knight Errant
+Knight of New Benalia
+Knight of the Keep
+Knight of the Reliquary
+Knight of the White Orchid
+Knighthood
+Knights of Dol Amroth
+Knollspine Dragon
+Knotvine Mystic
+Kobold Taskmaster
+Kodama of the East Tree
+Kor Chant
+Kor Haven
+Kranioceros
+Krenko, Baron of Tin Street
+Kris Mage
+Krosan Archer
+Krosan Avenger
+Krosan Constrictor
+Krovikan Plague
+Krovikan Sorcerer
+Kukemssa Serpent
+Kykar, Zephyr Awakener
+Kyren Archive
+Kyren Glider
+Kyren Legate
+Kyren Negotiations
+Kyren Sniper
+Kyren Toy
+Kyscu Drake
+Laboratory Maniac
+Laccolith Grunt
+Laccolith Rig
+Laccolith Whelp
+Lae'zel's Acrobatics
+Lancers en-Kor
+Land Grant
+Landroval, Horizon Witness
+Landslide
+Languish
+Lapse of Certainty
+Laquatus's Creativity
+Larceny
+Lash of the Balrog
+Lashknife
+Lashknife Barrier
+Last Caress
+Last March of the Ents
+Last Rites
+Last Stand
+Last-Ditch Effort
+Lat-Nam's Legacy
+Latulla's Orders
+Latulla, Keldon Overseer
+Launch
+Lava Axe
+Lava Blister
+Lava Burst
+Lava Zombie
+Lavinia, Azorius Renegade
+Lawbringer
+Lay of the Land
+Lay Waste
+Lead Golem
+Lead the Stampede
+Leader, Super-Genius
+Leaf Dancer
+Leaf-Crowned Visionary
+Leap
+Learn from the Past
+Leatherback Baloth
+Legacy Weapon
+Legion Leadership // Legion Stronghold
+Legion Warboss
+Legion's Initiative
+Legions of Lim-Dûl
+Legolas Greenleaf
+Legolas, Counter of Kills
+Legolas, Master Archer
+Lembas
+Leonardo, the Balance
+Leshrac's Rite
+Lesser Gargadon
+Level Up
+Leveler
+Levitation
+Ley Line
+Leyline Immersion
+Leyline of Anticipation
+Liberate
+Lidless Gaze
+Life Burst
+Life Chisel
+Lifetap
+Light of Day
+Lightbringer
+Lightning Angel
+Lightning Blast
+Lightning Crafter
+Lightning Dart
+Lightning Elemental
+Lightning Greaves
+Lightning Hounds
+Lightning Reflexes
+Lignify
+Lilting Refrain
+Lim-Dûl's Cohort
+Lim-Dûl's Vault
+Limestone Golem
+Lingering Mirage
+Liquid Fire
+Liquify
+Lithatog
+Living Airship
+Living Death
+Living Terrain
+Llanowar Cavalry
+Llanowar Dead
+Llanowar Elite
+Llanowar Elves
+Llanowar Knight
+Llanowar Vanguard
+Llanowar Wastes
+Loafing Giant
+Lobelia Sackville-Baggins
+Lobelia, Defender of Bag End
+Lobotomy
+Lone Wolf
+Lonely Sandbar
+Long List of the Ents
+Longbow Archer
+Longhorn Firebeast
+Looming Shade
+Lord of Atlantis
+Lord of the Nazgûl
+Lossarnach Captain
+Lost Isle Calling
+Lost Soul
+Lost to Legend
+Lothlórien Blade
+Lothlórien Lookout
+Lotho, Corrupt Shirriff
+Lotus Blossom
+Lotus Cobra
+Lull
+Lumbering Satyr
+Luminous Guardian
+Lunge
+Lure
+Lurking Evil
+Lurking Jackals
+Lurking Predators
+Lyra, Tolarian Archangel
+Lys Alana Huntmaster
+Lórien Revealed
+Mad Dog
+Maelstrom Archangel
+Magda, Brazen Outlaw
+Mage il-Vec
+Mageta the Lion
+Mageta's Boon
+Magewright's Stone
+Maggot Carrier
+Maggot Therapy
+Magister Sphinx
+Magistrate's Veto
+Magma Burst
+Magma Vein
+Magnetic Web
+Magnify
+Magnigoth Treefolk
+Magus of the Moon
+Malachite Talisman
+Malakir Rebirth // Malakir Mire
+Malevolent Awakening
+Malevolent Hermit // Benevolent Geist
+Malfegor
+Malicious Advice
+Mana Breach
+Mana Clash
+Mana Cylix
+Mana Geyser
+Mana Leak
+Mana Leech
+Mana Prism
+Manacles of Decay
+Manaforce Mace
+Maniacal Rage
+Manipulate Fate
+Manor Gate
+Manta Riders
+Mantis Engine
+Many Partings
+Marble Diamond
+March from the Black Gate
+Mark of Asylum
+Mark of Fury
+Marker Beetles
+Maro
+Marsh Boa
+Marsh Crocodile
+Marsh Flats
+Marsh Gas
+Marshal's Anthem
+Martial Coup
+Martyr's Cause
+Martyrs' Tomb
+Mask of Intolerance
+Mask of Law and Grace
+Mask of Riddles
+Mask of the Mimic
+Maskwood Nexus
+Mass Hysteria
+Massacre
+Master Healer
+Master Transmuter
+Matca Rioters
+Matopi Golem
+Mauhúr, Uruk-hai Captain
+Medicine Bag
+Meekstone
+Meglonoth
+Meltdown
+Memory Lapse
+Meneldor, Swift Savior
+Mental Discipline
+Mentor of the Meek
+Mercadia's Downfall
+Mercadian Bazaar
+Merciless Executioner
+Merfolk Looter
+Merfolk of the Pearl Trident
+Merfolk Raiders
+Merfolk Seer
+Meriadoc Brandybuck
+Merrow Commerce
+Merry, Esquire of Rohan
+Merry, Warden of Isengard
+Mesa Falcon
+Mesa Pegasus
+Mesmeric Fiend
+Mesmeric Trance
+Metallic Sliver
+Metamorphic Wurm
+Metathran Elite
+Metathran Soldier
+Metathran Zombie
+Meteor Crater
+Meteor Shower
+Metrognome
+Midnight Ritual
+Midsummer Revel
+Might of Alara
+Might of Oaks
+Might Weaver
+Mightform Harmonizer
+Militant Monk
+Millikin
+Millstone
+Miming Slime
+Minas Tirith
+Mind Burst
+Mind Extraction
+Mind Games
+Mind Over Matter
+Mind Peel
+Mind Ravel
+Mind Rot
+Mind Slash
+Mind Sludge
+Mind Stone
+Mind Swords
+Mind Warp
+Mindless Automaton
+Mindslicer
+Mine Bearer
+Mine Layer
+Mines of Moria
+Minotaur Explorer
+Minotaur Illusionist
+Minotaur Tactician
+Miraculous Recovery
+Mirage Mockery
+Mire Kavu
+Mirkwood Bats
+Mirkwood Elk
+Mirkwood Spider
+Mirkwood Trapper
+Mirror Image
+Mirror Mockery
+Mirror of Galadriel
+Mirror Strike
+Mirror-Sigil Sergeant
+Mirrorhall Mimic // Ghastly Mimicry
+Mirrormere Guardian
+Mirrorpool
+Mirrorwood Treefolk
+Mischievous Mystic
+Mischievous Poltergeist
+Misshapen Fiend
+Misstep
+Mist-Syndicate Naga
+Mistfolk
+Mithril Coat
+Mnemonic Deluge
+Mob Justice
+Mob Mentality
+Mobile Fort
+Model of Unity
+Mogg Jailer
+Mogg Salvage
+Mogg Sentry
+Mogg Toady
+Molten Frame
+Molting Harpy
+Moment of Silence
+Moment's Peace
+Momentum
+Monk Idealist
+Monk Realist
+Monologue Tax
+Monster Manual // Zoological Study
+Monstrosity of the Lake
+Monstrous Growth
+Monstrous Vortex
+Moonblade Shinobi
+Moonlit Wake
+Moonshaker Cavalry
+Moor Fiend
+Morale
+Morbid Hunger
+Mordor Muster
+Mordor Trebuchet
+Morgue Theft
+Morgue Thrull
+Morgue Toad
+Morgul-Knife Wound
+Moria Marauder
+Moria Scavenger
+Mortify
+Mortiphobia
+Mortivore
+Moss Diamond
+Moss Monster
+Mossdog
+Mossfire Valley
+Mosswort Bridge
+Motivated Pony
+Mount Doom
+Mountain
+Mountain Goat
+Mountain Stronghold
+Mournful Zombie
+Mourning
+Mulch
+Muldrotha, the Gravetide
+Multani's Acolyte
+Multani's Decree
+Multani's Harmony
+Mungha Wurm
+Muraganda Petroglyphs
+Murderous Betrayal
+Murmuring Bosk
+Muscle Burst
+Mushroom Watchdogs
+Muxus, Goblin Grandee
+Muzzle
+Mystic Compass
+Mystic Confluence
+Mystic Crusader
+Mystic Enforcer
+Mystic Familiar
+Mystic Gate
+Mystic Penitent
+Mystic Remora
+Mystic Snake
+Mystic Visionary
+Mystic Zealot
+Mystical Tutor
+Nacatl Hunt-Pride
+Nacatl Outlander
+Nacatl Savage
+Najeela, the Blade-Blossom
+Nakaya Shade
+Nameless Race
+Nantuko Calmer
+Nantuko Disciple
+Nantuko Elder
+Nantuko Mentor
+Nantuko Shrine
+Narcissism
+Narset, Enlightened Master
+Nashi, Moon Sage's Scion
+Nasty End
+Natural Order
+Nature's Lore
+Nausea
+Naya Charm
+Nazgûl
+Necra Disciple
+Necra Sanctuary
+Necravolver
+Necroblossom Snarl
+Necrologia
+Necromantic Selection
+Necropolis
+Needleverge Pathway // Pillarverge Pathway
+Nefarious Lich
+Negate
+Nesting Wurm
+Netter en-Dal
+Nicol Bolas, Planeswalker
+Night's Whisper
+Nightscape Apprentice
+Nightscape Battlemage
+Nightscape Familiar
+Nightwind Glider
+Nimble Hobbit
+Nimble Mongoose
+Nimrodel Watcher
+Ninja Teen
+Nissa, Leyline Tamer
+No Rest for the Wicked
+Noble Benefactor
+Noble Elephant
+Noble Hierarch
+Noble Panther
+Noble Purpose
+Noble Stand
+Noble Steeds
+Nocturnal Raid
+Noetic Scales
+Nomad Decoy
+Nomad Stadium
+Nomadic Elf
+Norritt
+Notion Thief
+Now for Wrath, Now for Ruin!
+Noxious Field
+Noxious Vapors
+Nyxathid
+Nyxborn Colossus
+Oath of Eorl
+Oath of the Grey Host
+Obelisk of Alara
+Obliterate
+Oblivion Ring
+Oboro, Palace in the Clouds
+Obsessive Search
+Obsianus Golem
+Obsidian Acolyte
+Obstinate Familiar
+Of Herbs and Stewed Rabbit
+Off Balance
+Ogre Taskmaster
+Ojer Kaslem, Deepest Growth // Temple of Cultivation
+Okiba-Gang Shinobi
+Okk
+Old Man Willow
+Oliphaunt
+Olog-hai Crusher
+Omenpath Journey
+One Ring to Rule Them All
+Onslaught
+Opal Acrolith
+Opal Archangel
+Opal Caryatid
+Opal Champion
+Opal Gargoyle
+Opal Titan
+Opportunity
+Opt
+Oran-Rief, the Vastwood
+Oraxid
+Orazca Frillback
+Orchard Strider
+Orcish Artillery
+Orcish Conscripts
+Orcish Farmer
+Orcish Healer
+Orcish Lumberjack
+Orcish Medicine
+Orcish Oriflamme
+Orcish Siegemaster
+Order of Yawgmoth
+Ordered Migration
+Oreskos Swiftclaw
+Organ Grinder
+Orim's Cure
+Orim's Thunder
+Orim's Touch
+Orochi Soul-Reaver
+Oroku Saki, Shredder Rising
+Orvar, the All-Form
+Osai Vultures
+Ostracize
+Otarian Juggernaut
+Outmaneuver
+Overeager Apprentice
+Overgrown Estate
+Overgrown Farmland
+Overgrowth
+Overlaid Terrain
+Overload
+Overmaster
+Overrun
+Overwhelming Stampede
+Ovinomancer
+Pacifism
+Pack Hunt
+Painbringer
+Painful Memories
+Palace Jailer
+Palantír of Orthanc
+Paleoloth
+Pangosaur
+Panic
+Panic Attack
+Panther Warriors
+Paradise Druid
+Paradox Haze
+Paragon of the Amesha
+Parallax Dementia
+Parallel Evolution
+Parasitic Bond
+Parasitic Strix
+Parch
+Pardic Arsonist
+Pardic Firecat
+Pardic Miner
+Pardic Swordsmith
+Patagia Golem
+Patchwork Banner
+Patchwork Gnomes
+Path of Ancestry
+Path of Peace
+Path to Exile
+Patriar's Seal
+Patriarch's Desire
+Patrol Hound
+Pattern of Rebirth
+Pay No Heed
+Peace and Quiet
+Peace of Mind
+Peace Talks
+Pearled Unicorn
+Peat Bog
+Pedantic Learning
+Peek
+Pegasus Charger
+Pegasus Stampede
+Pelargir Survivor
+Pemmin's Aura
+Pendant of Prosperity
+Pendrell Drake
+Pendrell Flux
+Penumbra Bobcat
+Penumbra Kavu
+Penumbra Wurm
+Peregrin Took
+Peregrine Drake
+Pernicious Deed
+Persuasion
+Pestilence
+Pestilence Rats
+Pestilent Kathari
+Petravark
+Petrified Field
+Phantasmal Mount
+Phantasmal Terrain
+Phantatog
+Phantom Warrior
+Phantom Whelp
+Phyrexian Battleflies
+Phyrexian Bloodstock
+Phyrexian Broodlings
+Phyrexian Debaser
+Phyrexian Defiler
+Phyrexian Denouncer
+Phyrexian Driver
+Phyrexian Gargantua
+Phyrexian Ghoul
+Phyrexian Hulk
+Phyrexian Infiltrator
+Phyrexian Metamorph
+Phyrexian Monitor
+Phyrexian Prowler
+Phyrexian Rager
+Phyrexian Reaper
+Phyrexian Reclamation
+Phyrexian Slayer
+Phyrexian Vault
+Phyrexian War Beast
+Pianna, Nomad Captain
+Pilgrim of Justice
+Pilgrim of Virtue
+Pillage
+Pincer Spider
+Pious Warrior
+Piper's Melody
+Pippin's Bravery
+Pippin, Guard of the Citadel
+Pippin, Warden of Isengard
+Pit Raptor
+Pit Scorpion
+Pit Trap
+Plagiarize
+Plague Beetle
+Plague Dogs
+Plague Fiend
+Plague Rats
+Plague Spores
+Plague Witch
+Plains
+Planar Birth
+Planar Despair
+Planar Overlay
+Planar Void
+Planeswalker's Mirth
+Planeswalker's Scorn
+Plated Rootwalla
+Plated Spider
+Plea for Power
+Plummet
+Pollen Remedy
+Polluted Delta
+Polluted Mire
+Pollywog Prodigy
+Ponder
+Port Inspector
+Port Town
+Portent
+Pouncing Kavu
+Power Armor
+Power Sink
+Power Taint
+Powerstone Minefield
+Prairie Stream
+Predict
+Preordain
+Presence of the Master
+Press the Enemy
+Pretender's Claim
+Prey Upon
+Price of Glory
+Pride of Lions
+Priest of Gix
+Primal Frenzy
+Primal Growth
+Primal Rage
+Primeval Shambler
+Primitive Justice
+Primordial Wurm
+Prince Imrahil the Fair
+Prismatic Boon
+Prismatic Ward
+Prison Barricade
+Pristine Talisman
+Prize Pig
+Probe
+Prodigal Sorcerer
+Proft's Eidetic Memory
+Progenitus
+Prohibit
+Prophetic Bolt
+Prosperity
+Prosperous Innkeeper
+Protective Sphere
+Protector of Gondor
+Provoke
+Prowling Caracal
+Prowling Serpopard
+Psionic Gift
+Psychatog
+Psychic Corrosion
+Psychic Frog
+Psychic Venom
+Psychosis Crawler
+Psychotic Haze
+Puffer Extract
+Pull from Tomorrow
+Pulsating Illusion
+Pulse of Llanowar
+Puppet's Verdict
+Puppeteer
+Purging Scythe
+Purify
+Putrefaction
+Putrid Imp
+Putrid Warrior
+Pygmy Kavu
+Pygmy Pyrosaur
+Pygmy Razorback
+Pyknite
+Pyric Salamander
+Pyroblast
+Pyroclasm
+Pyromania
+Pyrotechnics
+Python
+Quagmire
+Quagmire Druid
+Quagmire Lamprey
+Quarrel's End
+Quasiduplicate
+Quenchable Fire
+Questing Phelddagrif
+Quickbeam, Upstart Ent
+Quicksilver Dagger
+Quicksilver Wall
+Quirion Dryad
+Quirion Elves
+Quirion Sentinel
+Quirion Trailblazer
+Rabid Bite
+Rabid Elephant
+Rabid Rats
+Rackling
+Radagast the Brown
+Radagast, Wizard of Wilds
+Radiant Summit
+Radiant's Dragoons
+Radjan Spirit
+Rag Man
+Rage Weaver
+Raging Bull
+Raging Goblin
+Rain of Filth
+Rain of Tears
+Raise Dead
+Raise the Palisade
+Raka Disciple
+Raka Sanctuary
+Rakavolver
+Rakka Mar
+Rally
+Rally at the Hornburg
+Ram Through
+Ramosian Captain
+Ramosian Commander
+Ramosian Lieutenant
+Ramosian Rally
+Ramosian Sergeant
+Ramosian Sky Marshal
+Rampaging Baloths
+Rampaging War Mammoth
+Rampant Elephant
+Rampant Growth
+Rampart Crawler
+Rancid Earth
+Rancor
+Ranger Class
+Ranger's Firebrand
+Rank and File
+Rapacious Guest
+Rappelling Scouts
+Rashka the Slayer
+Rath's Edge
+Rathi Fiend
+Rathi Intimidator
+Raugrin Triome
+Ravaged Highlands
+Ravenous Rats
+Ravenous Skirge
+Ray of Command
+Ray of Distortion
+Ray of Erasure
+Rayne, Academy Chancellor
+Raze
+Razing Snidd
+Razorfin Hunter
+Razorfoot Griffin
+Razortooth Rats
+Razorverge Thicket
+Reality Shift
+Realm Seekers
+Reanimate
+Reaping the Rewards
+Recantation
+Reckless Abandon
+Reckless Charge
+Reckless Embermage
+Reclaim
+Reclamation Sage
+Reclusive Wight
+Recoil
+Recoup
+Recover
+Red Ward
+Redeem
+Redirect Lightning
+Redwood Treefolk
+Reef Shaman
+Reflecting Pool
+Reflections of Littjara
+Reflexes
+Reforge the Soul
+Refresh
+Refreshing Rain
+Regal Imperiosaur
+Regal Unicorn
+Regeneration
+Reign of Terror
+Reiterate
+Rejuvenate
+Rejuvenating Springs
+Rejuvenation Chamber
+Relearn
+Relentless Rohirrim
+Relic Barrier
+Relic of Sauron
+Relic Ward
+Reliquary Monk
+Reliquary Tower
+Remedy
+Remembrance
+Remote Farm
+Remote Isle
+Remove Enchantments
+Remove Soul
+Repel
+Replication Technique
+Replicator
+Repopulate
+Reprieve
+Reprisal
+Reprobation
+Reprocess
+Repulse
+Rescind
+Rescue
+Resilient Wanderer
+Resistance Fighter
+Resonating Lute
+Restless Anchorage
+Restless Spire
+Restore
+Restrain
+Resurrection
+Retaliation
+Rethink
+Retromancer
+Return of the Wildspeaker
+Reveille Squad
+Revenant
+Revenge of Ravens
+Revered Elder
+Reverent Silence
+Reverse Damage
+Reverse Polarity
+Revive
+Revive the Shire
+Reviving Dose
+Rewards of Diversity
+Reya Dawnbringer
+Rhox
+Rhox Bodyguard
+Rhox Meditant
+Rhystic Cave
+Rhystic Circle
+Rhystic Deluge
+Rhystic Lightning
+Rhystic Shield
+Rhystic Study
+Rib Cage Spider
+Ribbon Snake
+Riders of Rohan
+Righteous Avengers
+Righteous Indignation
+Rime Dryad
+Ringsight
+Ringwraiths
+Riptide Gearhulk
+Rise of the Witch-king
+Rishadan Airship
+Rishadan Cutpurse
+Rishadan Footpad
+Rishadan Pawnshop
+Rishkar's Expertise
+Rising of the Day
+Rites of Initiation
+Rites of Refusal
+Rites of Spring
+Rith's Charm
+Ritual of Steel
+Ritual of Subdual
+Rivalry
+Rivendell
+River Boa
+Roaming Throne
+Roar of the Wurm
+Robber Fly
+Rock Badger
+Rod of Ruin
+Rofellos's Gift
+Rogue Kavu
+Rogue's Passage
+Rohirrim Lancer
+Roil Elemental
+Root Greevil
+Rootbound Crag
+Rooting Kavu
+Rootwater Commando
+Rootwater Mystic
+Rootwater Thief
+Rosie Cotton of South Lane
+Roterothopter
+Rotting Giant
+Rotting Rats
+Rouse
+Rout
+Royal Herbalist
+Ruby Leech
+Ruham Djinn
+Ruins of Trokair
+Rumbling Baloth
+Rumbling Crescendo
+Rune of Protection: Artifacts
+Rune of Protection: Black
+Rune of Protection: Blue
+Rune of Protection: Green
+Rune of Protection: Lands
+Rune of Protection: Red
+Rune of Protection: White
+Runeclaw Bear
+Rupture Spire
+Rush the Room
+Rushing River
+Rushwood Dryad
+Rushwood Elemental
+Rushwood Herbalist
+Rust
+Rusting Golem
+Saber Ants
+Sabertooth Cobra
+Sabertooth Nishoba
+Sabretooth Tiger
+Sacellum Archers
+Sacred Foundry
+Sacred Nectar
+Sacred Prey
+Sacred Rites
+Sadistic Glee
+Sadistic Hypnotist
+Sage Owl
+Saheeli's Artistry
+Sail into the West
+Sakura-Tribe Elder
+Salt Marsh
+Salvage Slasher
+Sam, Loyal Attendant
+Samite Alchemist
+Samite Archer
+Samite Elder
+Samite Healer
+Samite Ministration
+Samite Pilgrim
+Samite Sanctuary
+Samwise Gamgee
+Samwise the Stouthearted
+Sanctimony
+Sanctum Custodian
+Sanctum Guardian
+Sandbar Crocodile
+Sandbar Merfolk
+Sandbar Serpent
+Sandsteppe Citadel
+Sandstone Deadfall
+Sandstone Needle
+Sandstorm
+Sanguine Bond
+Sanguine Guard
+Saprazzan Breaker
+Saprazzan Cove
+Saprazzan Legate
+Saprazzan Outrigger
+Saprazzan Raider
+Saprazzan Skerry
+Saproling Cluster
+Sarcatog
+Sardian Avenger
+Sarkhan's Unsealing
+Saruman of Many Colors
+Saruman the White
+Saruman's Trickery
+Saruman, the White Hand
+Satoru, the Infiltrator
+Sauron's Ransom
+Sauron, Lord of the Rings
+Sauron, the Lidless Eye
+Sauron, the Necromancer
+Savage Firecat
+Savage Gorilla
+Savage Offensive
+Savannah Lions
+Savvy Hunter
+Saw in Half
+Sawtooth Loon
+Scald
+Scalding Tarn
+Scalebane's Elite
+Scaled Wurm
+Scandalmonger
+Scapegoat
+Scarab of the Unseen
+Scare Tactics
+Scarland Thrinax
+Scarred Puma
+Scars of the Veteran
+Scathe Zombies
+Scattered Groves
+Scattering Stroke
+Scattershot Archer
+Scavenged Weaponry
+Scavenger Folk
+Scavenging Ooze
+Scent of Brine
+Scent of Ivy
+Scent of Jasmine
+Scent of Nightshade
+Scepter of Dominance
+Scepter of Fugue
+Scepter of Insight
+Scheming Symmetry
+Scorching Lava
+Scorching Missile
+Scoria Cat
+Scoria Wurm
+Scornful Aether-Lich
+Scoured Barrens
+Scourge of the Throne
+Scouting Trek
+Scragnoth
+Scrap
+Screeching Harpy
+Scrivener
+Scroll of Isildur
+Scroll Rack
+Scythecat Cub
+Sea Monster
+Sea of Clouds
+Sea Scryer
+Sea Snidd
+Sea Sprite
+Seafloor Debris
+Seal of Cleansing
+Seal of Doom
+Seal of Fire
+Seal of Removal
+Seal of Strength
+Searing Rays
+Seashell Cameo
+Seaside Haven
+Season of Weaving
+Seasoned Marshal
+Secluded Courtyard
+Secluded Steppe
+Second Breakfast
+Second Thoughts
+Secret Tunnel
+Security Detail
+Sedraxis Alchemist
+See Double
+Seedborn Muse
+Seeds of Innocence
+Seeds of Renewal
+Seeker of Skybreak
+Seer's Vision
+Seize the Day
+Seizures
+Selesnya Cluestone
+Selesnya Signet
+Self-Reflection
+Selfless Squire
+Selvala, Heart of the Wilds
+Sengir Autocrat
+Serpent Warrior
+Serpentine Kavu
+Serra Advocate
+Serra Bestiary
+Serra Inquisitors
+Serra Paladin
+Serra Zealot
+Serra's Blessing
+Serra's Embrace
+Serra's Hymn
+Serra's Liturgy
+Seton's Desire
+Seton's Scout
+Sever Soul
+Sevinne's Reclamation
+Sewer Rats
+Shackles
+Shade's Form
+Shadow of the Enemy
+Shadow Summoning
+Shadowblood Egg
+Shadowfax, Lord of Horses
+Shadowmage Infiltrator
+Shadowspear
+Shagrat, Loot Bearer
+Shamanic Revelation
+Shambling Remains
+Shambling Strider
+Shambling Swarm
+Shanodin Dryads
+Shaper Guildmage
+Shard Convergence
+Shared Animosity
+Sharkey, Tyrant of the Shire
+Shatter
+Shattered Sanctum
+Shattering Pulse
+Shauku's Minion
+Shelob's Ambush
+Shelob, Child of Ungoliant
+Shelob, Dread Weaver
+Shelter
+Sheoldred's Edict
+Shield Bearer
+Shield Dancer
+Shield Mate
+Shield of Duty and Reason
+Shield of the Ages
+Shield of the Oversoul
+Shield Wall
+Shifting Sky
+Shifting Wall
+Shimian Night Stalker
+Shimmering Barrier
+Shimmering Efreet
+Shimmering Mirage
+Shimmering Wings
+Shineshadow Snarl
+Shinka, the Bloodsoaked Keep
+Shiny Impetus
+Shipwreck Marsh
+Shire Scarecrow
+Shire Shirriff
+Shire Terrace
+Shivan Gorge
+Shivan Harvest
+Shivan Hellkite
+Shivan Oasis
+Shivan Reef
+Shivan Zombie
+Shock
+Shock Troops
+Shoreline Raider
+Shortcut to Mushrooms
+Shoving Match
+Shower of Arrows
+Shower of Coals
+Shower of Sparks
+Shredder, Shadow Master
+Shriek of Dread
+Shrouded Serpent
+Sibilant Spirit
+Sick and Tired
+Sicken
+Sickening Dreams
+Siege-Gang Commander
+Sift
+Sigil of Sleep
+Sigil of the Empty Throne
+Silent Assassin
+Silent Attendant
+Silent-Blade Oni
+Silkenfist Fighter
+Silt Crawler
+Silver Drake
+Silverglade Elemental
+Simian Grunts
+Simoon
+Simplify
+Singe
+Sinister Strength
+Siren Stormtamer
+Sisay's Ingenuity
+Sisay's Ring
+Sivvi's Ruse
+Sivvi's Valor
+Sizzle
+Skeletal Scrying
+Skirk Fire Marshal
+Skittering Horror
+Skittering Skirge
+Skittish Kavu
+Skulking Fugitive
+Skulking Ghost
+Skull Catapult
+Skull Fracture
+Skull of Orm
+Skull of Ramos
+Skullscorch
+Sky Diamond
+Sky Weaver
+Skycloud Egg
+Skyshaper
+Skyshooter
+Skyshroud Behemoth
+Skyshroud Blessing
+Skyshroud Claim
+Skyshroud Cutter
+Skyshroud Falcon
+Skyshroud Ridgeback
+Skyshroud Sentinel
+Skyward Eye Prophets
+Skywing Aven
+Slay
+Sleeper Agent
+Sleeper's Guile
+Sleeper's Robe
+Sleight of Hand
+Sleight of Mind
+Slime Molding
+Slimy Kavu
+Slingshot Goblin
+Slinking Serpent
+Slinking Skirge
+Slippery Karst
+Slither Blade
+Slow Motion
+Sludge Strider
+Sluggishness
+Smash
+Smite
+Smite the Deathless
+Smoldering Crater
+Smoldering Marsh
+Smoldering Tar
+Smuggler's Surprise
+Sméagol, Helpful Guide
+Snag
+Snake Pit
+Snakeskin Veil
+Snarling Warg
+Sneaky Homunculus
+Snorting Gahr
+Snow Devil
+Snow Hound
+Snow-Covered Plains
+Snowfall
+Snuff Out
+Soar
+Sodden Verdure
+Sol Ring
+Sol Talisman
+Soldevi Heretic
+Soldevi Machinist
+Soldevi Sage
+Soldevi Simulacrum
+Soldier of the Grey Host
+Solidarity
+Solitary Cell
+Soltari Visionary
+Somberwald Sage
+Song of Eärendil
+Song of the Dryads
+Songs of the Damned
+Songstitcher
+Soothing Balm
+Soothing of Sméagol
+Soraya the Falconer
+Soul Burn
+Soul Channeling
+Soul Charmer
+Soul Feast
+Soul Kiss
+Soul Link
+Soul Net
+Soul Rend
+Soul Scourge
+Soul Sculptor
+Soul Strings
+Soul Warden
+Soul's Attendant
+Soul's Majesty
+Soulcatcher
+Soulcatchers' Aerie
+Soulherder
+Soulshriek
+Sowing Salt
+Spark Mage
+Sparkcaster
+Spectator Seating
+Specter's Wail
+Spectral Bears
+Spectral Lynx
+Spectral Sailor
+Spell Blast
+Spell Pierce
+Spellbane Centaur
+Spellbook
+Sphere of Duty
+Sphere of Grace
+Sphere of Law
+Sphere of Reason
+Sphere of Truth
+Sphinx of Forgotten Lore
+Sphinx Summoner
+Spidersilk Armor
+Spike Feeder
+Spike Soldier
+Spike Worker
+Spiketail Hatchling
+Spindrift Drake
+Spined Fluke
+Spined Wurm
+Spineless Thug
+Spire Owl
+Spirit en-Kor
+Spirit Flare
+Spirit Link
+Spirit of Resistance
+Spirit Weaver
+Spiritmonger
+Spiteful Banditry
+Spiteful Bully
+Spitting Drake
+Spitting Earth
+Spitting Spider
+Splinter's Technique
+Splinter, the Mentor
+Splintering Wind
+Spontaneous Generation
+Spore Burst
+Spore Frog
+Sporogenesis
+Spreading Algae
+Springheart Nantuko
+Springing Tiger
+Spur Grappler
+Squall
+Squallmonger
+Squee's Embrace
+Squee's Revenge
+Squee's Toy
+Squee, the Immortal
+Squirming Mass
+Squirrel Nest
+Staff of Domination
+Stalking Bloodsucker
+Stalking Stones
+Stalking Tiger
+Stalwarts of Osgiliath
+Stampede Driver
+Stand or Fall
+Standard Bearer
+Standing Troops
+Standstill
+Star Compass
+Starlight
+Stasis
+Staunch Defenders
+Steadfast Guard
+Steal Artifact
+Steal Strength
+Steam Vents
+Steam Vines
+Steamclaw
+Steel Leaf Paladin
+Steelbane Hydra
+Sterling Grove
+Stern Proctor
+Stern Scolding
+Stew the Coneys
+Still Life
+Stiltzkin, Moogle Merchant
+Sting, the Glinting Dagger
+Stinging Barrier
+Stolen Identity
+Stone Kavu
+Stone of Erech
+Stone Rain
+Stone-Tongue Basilisk
+Stonehands
+Storm Cauldron
+Storm Crow
+Storm of Saruman
+Storm Shaman
+Stormscape Apprentice
+Stormscape Battlemage
+Stormwatch Eagle
+Story Circle
+Strafe
+Strands of Night
+Stratadon
+Straw Golem
+Stream of Life
+Strength of Lunacy
+Strength of Night
+Strength of Unity
+Strider, Ranger of the North
+Strionic Resonator
+Stroke of Midnight
+Strongarm Thug
+Stronghold Discipline
+Stronghold Machinist
+Stronghold Zeppelin
+Stump Stomp // Burnwillow Clearing
+Stun
+Stupor
+Subjugate the Hobbits
+Submerge
+Sudden Impact
+Suffocation
+Suicidal Charge
+Sulam Djinn
+Suleiman's Legacy
+Sulfur Falls
+Sulfur Vent
+Sulfuric Vapors
+Sulfurous Springs
+Summer Bloom
+Summons of Saruman
+Sunbillow Verge
+Sunder
+Sundering Eruption // Volcanic Fissure
+Sundering Growth
+Sungrass Egg
+Sunken Hollow
+Sunken Hope
+Sunken Ruins
+Sunpetal Grove
+Sunscape Apprentice
+Sunscape Battlemage
+Sunscape Familiar
+Sunset Revelry
+Superior Numbers
+Suppress
+Supreme Verdict
+Suq'Ata Assassin
+Surprise Deployment
+Sustainer of the Realm
+Sustenance
+Svyelunite Temple
+Swamp
+Swan Song
+Swarming of Moria
+Swat
+Swiftfoot Boots
+Sword Dancer
+Swords to Plowshares
+Swordwise Centaur
+Sylvan Bounty
+Sylvan Library
+Sylvan Messenger
+Sylvan Might
+Sylvan Offering
+Sylvan Safekeeper
+Sylvan Scrying
+Symbiotic Deployment
+Syncopate
+Syphon Soul
+Taeko, the Patient Avalanche
+Tahngarth's Glare
+Tahngarth, Talruum Hero
+Tainted Aether
+Tainted Field
+Tainted Well
+Takeno, Samurai General
+Takklemaggot
+Tale of Tinúviel
+Talisman of Conviction
+Talisman of Creativity
+Talisman of Dominance
+Talisman of Progress
+Talruum Minotaur
+Talruum Piper
+Tamiyo's Safekeeping
+Tarnished Citadel
+Tarpan
+Task Force
+Task Mage Assembly
+Tattoo Ward
+Taunt from the Rampart
+Taunting Elf
+Taurean Mauler
+Tawnos, the Toymaker
+Tectonic Instability
+Teferi's Care
+Teferi's Drake
+Teferi's Honor Guard
+Teferi's Puzzle Box
+Teferi's Response
+Telemin Performance
+Telepathic Spies
+Telepathy
+Telim'Tor
+Tempest Drake
+Temple of the False God
+Temporal Adept
+Temporal Aperture
+Temporal Manipulation
+Temporal Spring
+Tempt with Reflections
+Terastodon
+Teremko Griffin
+Terminal Moraine
+Terminate
+Teroh's Faithful
+Terrain Elemental
+Terrain Generator
+Terramorphic Expanse
+Terror
+Testament of Faith
+Tethered Griffin
+Tethered Skirge
+Thalakos Scout
+Thaumatog
+The Balrog of Moria
+The Balrog, Durin's Bane
+The Balrog, Flame of Udûn
+The Bath Song
+The Battle of Bywater
+The Black Breath
+The Black Gate
+The Fair Basilica
+The Gaffer
+The Grey Havens
+The Mouth of Sauron
+The One Ring
+The Reality Chip
+The Red Terror
+The Shire
+The Skullspore Nexus
+The Torment of Gollum
+The Watcher in the Water
+Theft of Dreams
+There and Back Again
+Thermal Blast
+Thermal Glider
+Thicket Elemental
+Thieving Magpie
+Thorn Elemental
+Thornbite Staff
+Thornglint Bridge
+Thornling
+Thornscape Apprentice
+Thornscape Battlemage
+Thornscape Familiar
+Thornscape Master
+Thornwind Faeries
+Thornwood Falls
+Thought Eater
+Thought Nibbler
+Thought Vessel
+Thoughtleech
+Thousand-Year Elixir
+Thran Turbine
+Thran War Machine
+Three Steps Ahead
+Three Visits
+Thresher Beast
+Thrill of Possibility
+Thrive
+Thriving Heath
+Throat Slitter
+Throne of Bone
+Throne of the High City
+Thunder Wall
+Thunderbolt
+Thunderclap
+Thunderscape Apprentice
+Thunderscape Battlemage
+Thunderscape Familiar
+Thwart
+Théoden, King of Rohan
+Ticking Gnomes
+Tidal Bore
+Tidal Courier
+Tidal Surge
+Tidal Visionary
+Tidal Warrior
+Tidal Wave
+Tiger Claws
+Tigereye Cameo
+Tiller Engine
+Timberland Ruins
+Time and Tide
+Time Stretch
+Timid Drake
+Tinder Farm
+Tinder Wall
+Tireless Provisioner
+Tireless Tribe
+Tishana's Tidebinder
+Titania's Boon
+Together Forever
+Tolarian Emissary
+Tolarian Winds
+Tolsimir Wolfblood
+Tom Bombadil
+Too Greedily, Too Deep
+Took Reaper
+Topple
+Tor Giant
+Torch Song
+Torment
+Tormented Angel
+Tormented Soul
+Tormod's Crypt
+Torture
+Tortured Existence
+Toski, Bearer of Secrets
+Touch of Death
+Touch of Invisibility
+Touch of Vitae
+Tower Drake
+Toxic Deluge
+Toxic Iguanar
+Toymaker
+Trading Post
+Trained Armodon
+Trained Orgg
+Training Center
+Training Grounds
+Tranquil Cove
+Tranquil Domain
+Tranquil Expanse
+Tranquil Grove
+Tranquil Path
+Tranquil Thicket
+Tranquility
+Transcendence
+Transmutation
+Trap Runner
+Trap the Trespassers
+Traumatic Visions
+Traumatize
+Travel Through Caradhras
+Traveler's Cloak
+Treacherous Link
+Treason of Isengard
+Treasure Cruise
+Treasure Nabber
+Treasure Trove
+Treebeard, Gracious Host
+Treefolk Healer
+Treefolk Mystic
+Treefolk Seedlings
+Treetop Bracers
+Treetop Rangers
+Treetop Sentinel
+Tremble
+Tremor
+Treva's Charm
+Treva's Ruins
+Tribal Flames
+Trickster Mage
+Trinket Mage
+Triton Shorestalker
+Troll of Khazad-dûm
+Troll-Horn Cameo
+Troubled Healer
+Troublesome Spirit
+Trumpet Blast
+Tsabo's Assassin
+Tukatongue Thallid
+Tundra Kavu
+Tundra Wolves
+Tunnel
+Turbulent Shore
+Turbulent Springs
+Turf Wound
+Turnabout
+Turncoat Kunoichi
+Twiddle
+Twigwalker
+Twilight Prophet
+Twisted Experiment
+Twitch
+U.S.S. Reliant, From Hell's Heart
+Uglúk of the White Hand
+Umbilicus
+Umbral Mantle
+Unbreakable Formation
+Uncle Istvan
+Uncover the Moon-Letters
+Underground River
+Undertaker
+Undertow
+Undying Malice
+Unearth
+Unerring Sling
+Unhinge
+Unholy Citadel
+Unholy Strength
+Unmask
+Unnatural Hunger
+Unnatural Selection
+Unnerve
+Unstable Frontier
+Unsummon
+Untamed Wilds
+Unworthy Dead
+Unyaro Griffin
+Up the Beanstalk
+Urborg
+Urborg Elf
+Urborg Panther
+Urborg Phantom
+Urborg Skeleton
+Urborg Uprising
+Urborg Volcano
+Urborg, Tomb of Yawgmoth
+Uruk-hai Berserker
+Urza's Armor
+Urza's Bauble
+Urza's Blueprints
+Urza's Engine
+Urza's Guilt
+Urza's Power Plant
+Utopia Sprawl
+Utopia Tree
+Vagrant Plowbeasts
+Valakut Exploration
+Valeron Outlander
+Valiant Guard
+Vampire Bats
+Vampiric Dragon
+Vampiric Embrace
+Vampirism
+Vanquish the Horde
+Vanquisher's Banner
+Varragoth, Bloodsky Sire
+Vebulid
+Vec Townships
+Vectis Agents
+Vedalken Outlander
+Veil of Birds
+Veiled Apparition
+Veiled Crocodile
+Veiled Sentry
+Veiled Serpent
+Veilstone Amulet
+Venarian Gold
+Vendetta
+Venerable Monk
+Vengeance
+Venom
+Venomous Dragonfly
+Venomous Fangs
+Verdant Field
+Verduran Emissary
+Verge Rangers
+Vernal Bloom
+Vernal Fen
+Vertigo
+Veteran Brawlers
+Vexing Bauble
+Viashino Bey
+Viashino Grappler
+Viashino Outrider
+Viashino Runner
+Viashino Sandscout
+Viashino Sandswimmer
+Viashino Slaughtermaster
+Viashino Warrior
+Viashino Weaponsmith
+Vicious Hunger
+Vicious Kavu
+Victimize
+View from Above
+Vigilant Drake
+Vigor
+Vigorous Charge
+Vile Consumption
+Vile Requiem
+Village Bell-Ringer
+Vindicate
+Vine Trellis
+Vineglimmer Snarl
+Vines of Vastwood
+Vintara Elephant
+Vintara Snapper
+Visage Bandit
+Viseling
+Visions of Glory
+Vitalize
+Vitalizing Cascade
+Vitalizing Wind
+Vivify
+Vizzerdrix
+Vodalian Hypnotist
+Vodalian Mage
+Vodalian Merchant
+Vodalian Mystic
+Vodalian Serpent
+Vodalian Soldiers
+Vodalian Zombie
+Voice of All
+Voice of Duty
+Voice of Grace
+Voice of Law
+Voice of Reason
+Voices from the Void
+Void Mirror
+Voidmage Prodigy
+Volatile Stormdrake
+Volcanic Fallout
+Volcanic Hammer
+Volcanic Spray
+Volcanic Wind
+Volcano Imp
+Volrath's Curse
+Volrath's Laboratory
+Voracious Cobra
+Voracious Dragon
+Voracious Fell Beast
+Voracious Hydra
+Vug Lizard
+Wake the Dragon
+Walking Ballista
+Walking Dead
+Walking Sponge
+Walking Wall
+Wall of Air
+Wall of Bone
+Wall of Caltrops
+Wall of Distortion
+Wall of Earth
+Wall of Fire
+Wall of Glare
+Wall of Heat
+Wall of Junk
+Wall of Light
+Wall of Resistance
+Wall of Reverence
+Wall of Roots
+Wall of Shadows
+Wall of Spears
+Wall of Swords
+Wall of Vipers
+Wall of Wonder
+Wand of Denial
+Wandering Eye
+Wandering Goblins
+Wandering Mage
+Wandering Stream
+War Cadence
+War Dance
+War of the Last Alliance
+War Room
+Warbeast of Gorgoroth
+Warmonger
+Warmth
+Warning
+Warpath
+Warren Instigator
+Warrior's Honor
+Warthog
+Wash Out
+Waste Away
+Watchdog
+Waterfront Bouncer
+Waterspout Djinn
+Waterspout Elemental
+Wave Elemental
+Wave Goodbye
+Wave of Reckoning
+Waxen Shapethief
+Wayfarer's Bauble
+Wayfaring Giant
+Waylay
+Wayward Swordtooth
+Weathered Runestone
+Weathered Wayfarer
+Weatherseed Faeries
+Well of Life
+Well of Lost Dreams
+Well-Laid Plans
+Wellspring
+Werebear
+Westfold Rider
+Whetstone
+Whip Sergeant
+Whip Silk
+Whipkeeper
+Whipstitched Zombie
+Whirling Catapult
+Whirlpool Drake
+Whirlpool Rider
+Whirlwind
+Whispering Shade
+Whispersilk Cloak
+White Ward
+Wild Aesthir
+Wild Colos
+Wild Dogs
+Wild Elephant
+Wild Growth
+Wild Jhovall
+Wild Leotau
+Wild Might
+Wild Mongrel
+Wildfire
+Will of the Temur
+Willow Faerie
+Willow-Wind
+Wind Dancer
+Wind Drake
+Wind Shear
+Wind-Scarred Crag
+Windbrisk Heights
+Windfall
+Winding Wurm
+Winds of Change
+Windscouter
+Windswept Heath
+Windswift Slice
+Wing Snare
+Wing Storm
+Wings of Hope
+Winter Moon
+Winter Orb
+Winter's Chill
+Wishmonger
+Witch Engine
+Witch-king of Angmar
+Witch-king, Bringer of Ruin
+Withdraw
+Withering Boon
+Wizard Mentor
+Wizard's Rockets
+Wolfcaller's Howl
+Wood Elves
+Wooded Foothills
+Wooden Sphere
+Woodfall Primus
+Woodland Cemetery
+Woodland Druid
+Woodland Stream
+Woodripper
+Woolly Mammoths
+Woolly Spider
+Word of Blasting
+Word of Undoing
+Words of Wisdom
+Worldheart Phoenix
+Worldly Counsel
+Worms of the Earth
+Worn Powerstone
+Worship
+Wose Pathfinder
+Wrath of God
+Wretched Banquet
+Xantid Swarm
+Yavimaya Barbarian
+Yavimaya Coast
+Yavimaya Elder
+Yavimaya Enchantress
+Yavimaya Granger
+Yavimaya Wurm
+Yavimaya's Embrace
+Yavimaya, Cradle of Growth
+Yawgmoth's Agenda
+Yawgmoth's Edict
+Yoke of the Damned
+You Cannot Pass!
+You Meet in a Tavern
+Youthful Knight
+Zanam Djinn
+Zap
+Zealous Conscripts
+Zephyr Falcon
+Zerapa Minotaur
+Zhalfirin Knight
+Zhao, the Moon Slayer
+Zirilan of the Claw
+Zombie Assassin
+Zombie Boa
+Zombie Cannibal
+Zombie Infestation
+Zombie Outlander
+Zombify
+Zoologist
+Zuran Orb
+Zuran Spellcaster
+Éomer of the Riddermark
+Éomer, King of Rohan
+Éomer, Marshal of Rohan
+Éowyn, Fearless Knight
+Éowyn, Lady of Rohan
+Éowyn, Shieldmaiden

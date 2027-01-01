@@ -17,5 +17,12 @@ ids.forEach(function (id) {
   if (total !== 100) bad.push(id + ": " + total + " carte invece di 100");
   if (nome !== first) bad.push(id + ": la prima carta deve essere il comandante (" + nome + ")");
 });
+var seenOwn = {};
+fs.readFileSync(path.join(dir, "..", "collezione.txt"), "utf8").split(/\r?\n/).forEach(function (n) {
+  if (!n || n[0] === "#") return;
+  var k = n.split(" // ")[0].toLowerCase();
+  if (seenOwn[k]) bad.push("collezione: doppione, " + n);
+  seenOwn[k] = true;
+});
 if (bad.length) { console.error(bad.join("\n")); process.exit(1); }
 console.log(ids.length + " mazzi a posto");

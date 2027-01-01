@@ -36,36 +36,26 @@
     });
   }
 
-  /* Carte possedute, da collezione.txt: { chiave: { n, name } }. Se il file è vuoto o manca, null. */
+  /* Carte possedute, da collezione.txt: { chiave: nome }. Conta solo se una carta c'è, non quante copie. Se il file è vuoto o manca, null. */
   function loadOwned() {
     return get("collezione.txt").then(function (r) { return r.text(); }).then(function (t) {
       var own = {}, any = false;
       t.split(/\r?\n/).forEach(function (raw) {
-        var m = /^(\d+)\s+(.+?)\s*$/.exec(raw);
-        if (!m) return;
-        any = true; var k = key(m[2]);
-        own[k] = { n: (own[k] ? own[k].n : 0) + +m[1], name: m[2] };
+        var name = raw.trim();
+        if (name && name[0] !== "#") { own[key(name)] = name; any = true; }
       });
       return any ? own : null;
     }).catch(function () { return null; });
   }
-  /* Segna ogni carta del mazzo: ce l'ho o no. Le terre base normali si danno per possedute. */
-  var BASIC = /^(plains|island|swamp|mountain|forest|wastes)$/;
   function check(deck, own) {
     var sum = { have: 0, missing: [] };
     deck.cards.forEach(function (c) {
-      var k = key(c.name), n = BASIC.test(k) ? c.qty : own[k] ? own[k].n : 0;
-      c.have = n;
-      sum.have += Math.min(n, c.qty);
-      if (n < c.qty) sum.missing.push((c.qty - n) + " " + c.name);
+      c.own = key(c.name) in own;
+      if (c.own) sum.have += c.qty; else sum.missing.push(c.qty + " " + c.name);
     });
     return sum;
   }
-  function ownHTML(c) {
-    if (c.have === undefined) return "";
-    if (c.have >= c.qty) return '<span class="mz-own si">Ce l\'hai</span>';
-    return '<span class="mz-own no">' + (c.have ? "Ne hai " + c.have + " su " + c.qty : "Non ce l\'hai") + "</span>";
-  }
+  function ownHTML(own) { return '<span class="mz-own ' + (own ? "si\">Ce l'hai" : "no\">Non ce l'hai") + "</span>"; }
 
   /* Dati delle carte da Scryfall, tenuti un giorno nel browser. Se Scryfall non risponde, resta la lista dei nomi. */
   function loadCards(names) {
@@ -104,7 +94,7 @@
       var info = cards[key(c.name)], g = "Altre carte";
       if (i === 0) g = "Comandante";
       else if (info) GROUPS.some(function (p) { if (info.type.indexOf(p[0]) > -1) { g = p[1]; return true; } return false; });
-      (out[g] = out[g] || []).push({ qty: c.qty, name: c.name, info: info, have: c.have });
+      (out[g] = out[g] || []).push({ qty: c.qty, name: c.name, info: info, own: c.own });
     });
     return ORDER.filter(function (g) { return out[g]; }).map(function (g) {
       return { title: g, cards: out[g].sort(byName), n: out[g].reduce(function (s, c) { return s + c.qty; }, 0) };
@@ -138,12 +128,11 @@
         d.cards.forEach(function (c) { if (c.name.toLowerCase().indexOf(q) > -1) (found[c.name] = found[c.name] || []).push(d); });
       });
       if (own) Object.keys(own).forEach(function (k) {
-        if (k.indexOf(q) > -1 && !Object.keys(found).some(function (n) { return key(n) === k; })) found[own[k].name] = [];
+        if (k.indexOf(q) > -1 && !Object.keys(found).some(function (n) { return key(n) === k; })) found[own[k]] = [];
       });
       var names = Object.keys(found).sort();
       box.innerHTML = names.length ? '<ul class="mz-hits">' + names.slice(0, 15).map(function (n) {
-        var have = own ? (own[key(n)] ? own[key(n)].n : 0) : 0;
-        return "<li><b>" + esc(n) + "</b>" + (own ? '<span class="mz-own ' + (have ? "si" : "no") + '">' + (have ? "Ne hai " + have : "Non ce l\'hai") + "</span> " : "") + found[n].map(function (d) { return '<a href="mazzi.html?m=' + encodeURIComponent(d.id) + '">' + esc(d.nome) + "</a>"; }).join(" · ") + "</li>";
+        return "<li><b>" + esc(n) + "</b>" + (own ? ownHTML(key(n) in own) + " " : "") + found[n].map(function (d) { return '<a href="mazzi.html?m=' + encodeURIComponent(d.id) + '">' + esc(d.nome) + "</a>"; }).join(" · ") + "</li>";
       }).join("") + "</ul>" : '<p class="hint" style="margin-top:12px">' + (own ? "Non ce l\'hai e non è in nessun mazzo." : "Nessun mazzo contiene questa carta.") + "</p>";
     });
   }
@@ -202,9 +191,9 @@
   }
   function cardHTML(c) {
     return '<div class="mz-card">' + (c.info && c.info.img ? '<img data-zoom src="' + esc(c.info.img) + '" alt="' + esc(c.name) + '" width="146" height="204" loading="lazy">' : "") +
-      (c.qty > 1 ? '<span class="qty">' + c.qty + "×</span>" : "") + link(c) + ownHTML(c) + "</div>";
+      (c.qty > 1 ? '<span class="qty">' + c.qty + "×</span>" : "") + link(c) + (c.own === undefined ? "" : ownHTML(c.own)) + "</div>";
   }
-  function rowHTML(c) { return '<li><span class="n">' + c.qty + "</span>" + "<span>" + link(c) + (c.have >= c.qty ? "" : " " + ownHTML(c)) + '</span><span class="c">' + (c.info ? manaHTML(c.info.cost) : "") + "</span></li>"; }
+  function rowHTML(c) { return '<li><span class="n">' + c.qty + "</span>" + "<span>" + link(c) + (c.own === false ? " " + ownHTML(false) : "") + '</span><span class="c">' + (c.info ? manaHTML(c.info.cost) : "") + "</span></li>"; }
 
   document.addEventListener("DOMContentLoaded", function () {
     var head = $("#site-header"), main = $("#main"), id = qs().get("m");
