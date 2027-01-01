@@ -15,6 +15,13 @@ Sito statico: tutta la ricerca gira nel browser, non serve un server.
 ## Mazzo
 `docs/deck.html`: si incolla una lista in testo (Moxfield: `1 Sol Ring`, `1x Sol Ring`, `1 Sol Ring (CMM) 301`, `*F*`, carte doppie `A // B`, intestazioni `SIDEBOARD:` / `Commander`). Ogni riga mostra la carta e i primi 5 risultati della ricerca singola. Il testo resta nel `localStorage` del browser. Parser e righe sono in `docs/engine.js` (`parseDeckList`, `findCard`, `deckRow`) e coperti dai test.
 
+## I miei mazzi
+`docs/mazzi.html` mostra i mazzi Commander salvati in `docs/mazzi/`. L'archivio è fatto di file di testo, uno per mazzo: in alto `Nome:`, `Bracket:`, `Aggiornato:`, `Piano:` (e `Nota:` se serve), poi una riga vuota e la lista, con il comandante come prima carta. `docs/mazzi/indice.json` dice quali mazzi mostrare e in che ordine.
+
+Per aggiornare un mazzo si cambia il suo file `.txt` (lista e riga `Aggiornato:`), si controlla con `node tests/mazzi.test.js` e si pubblica su `main`. Le versioni precedenti restano nella cronologia di GitHub.
+
+`docs/collezione.txt` elenca le carte possedute (`2 Sol Ring`, una per riga, nome inglese). Se contiene carte, ogni mazzo segna quali ci sono, quali mancano e quali servono anche a un altro mazzo. Le terre base normali si danno per possedute.
+
 ## Test
 `docs/engine.js` è il motore di ricerca (nessuna dipendenza dal browser). I casi corretti a mano (Nimble Obstructionist, Counterspell, Sol Ring, Lightning Bolt, Mana Leak) sono in `tests/regression.test.js`:
 

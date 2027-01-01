@@ -1,0 +1,1 @@
+# Le carte che possiedo: quantità e nome inglese, una per riga. Finché è vuoto, la pagina dei mazzi non segna nulla.
