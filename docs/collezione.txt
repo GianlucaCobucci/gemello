@@ -1973,6 +1973,7 @@ Knollspine Dragon
 Knotvine Mystic
 Kobold Taskmaster
 Kodama of the East Tree
+Kodama of the West Tree
 Kodama's Reach
 Kogla and Yidaro
 Kogla, the Titan Ape
@@ -2781,6 +2782,7 @@ Quicksilver Wall
 Quina, Qu Gourmet
 Quirion Dryad
 Quirion Elves
+Quirion Ranger
 Quirion Sentinel
 Quirion Trailblazer
 Quistis Trepe
