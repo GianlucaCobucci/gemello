@@ -1,5 +1,48 @@
 # Le carte che possiedo: quantità e nome inglese, una per riga. Generato da build_collection.py.
 
+## Altre carte
+1 Alhammarret's Archive
+1 An Offer You Can't Refuse
+1 Approach of the Second Sun
+1 Arid Mesa
+1 Bloodstained Mire
+1 Delney, Streetwise Lookout
+1 Ephemerate
+1 Fabled Passage
+1 Fierce Guardianship
+1 Flawless Maneuver
+1 Flooded Strand
+1 Generous Gift
+1 Gleaming Splendor
+1 Hallowed Fountain
+1 Harmless Offering
+1 Iroh, Tea Master
+1 Laboratory Maniac
+1 Marsh Flats
+1 Paradox Haze
+1 Pendant of Prosperity
+1 Polluted Delta
+1 Psychic Corrosion
+1 Psychosis Crawler
+1 Raugrin Triome
+1 Reflecting Pool
+1 Roaming Throne
+1 Sacred Foundry
+1 Scalding Tarn
+1 Sea of Clouds
+1 Spectator Seating
+1 Steam Vents
+1 Stiltzkin, Moogle Merchant
+1 Strionic Resonator
+1 Sunbillow Verge
+1 Talisman of Creativity
+1 Training Center
+1 Turbulent Shore
+1 Turbulent Springs
+1 Volatile Stormdrake
+1 Windswept Heath
+1 Wooded Foothills
+
 ## Dragon Shield
 1 Abandoned Outpost
 1 Abbey Matron

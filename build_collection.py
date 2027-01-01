@@ -1,9 +1,11 @@
 """Aggiorna docs/collezione.txt dai CSV delle app di scansione.
 
     python3 build_collection.py manabox.csv all-folders.csv
+    python3 build_collection.py --solo-nuove mazzo.csv
 
 Riconosce da solo ManaBox e Dragon Shield. Ogni app ha la sua sezione: un CSV nuovo sostituisce
-solo la sezione della sua app, le altre restano. Nel file finiscono solo quantità e nome.
+solo la sezione della sua app, le altre restano. Con --solo-nuove (le scansioni dei mazzi) aggiunge
+soltanto le carte che non ci sono ancora, confrontando i nomi. Nel file finiscono solo quantità e nome.
 """
 import csv, re, sys
 from collections import Counter
@@ -36,7 +38,13 @@ def read(path):
     sys.exit(f"{path}: non è un CSV di ManaBox o Dragon Shield")
 
 
-def main(paths):
+def key(name):
+    return name.split(" // ")[0].lower()
+
+
+def main(args):
+    only_new = "--solo-nuove" in args
+    paths = [a for a in args if a != "--solo-nuove"]
     parts, name = {}, None
     for line in OUT.read_text(encoding="utf-8").splitlines() if OUT.exists() else []:
         if line.startswith("## "):
@@ -45,7 +53,13 @@ def main(paths):
             parts[name][m[2]] += int(m[1])
     for p in paths:
         name, cards = read(p)
-        parts[name] = cards
+        if only_new:
+            have = {key(c) for part in parts.values() for c in part}
+            new = {c: n for c, n in cards.items() if key(c) not in have}
+            parts.setdefault("Altre carte", Counter()).update(new)
+            print(f"{Path(p).name}: {len(cards)} nomi, {len(cards) - len(new)} già presenti, {len(new)} aggiunti: {', '.join(sorted(new))}")
+        else:
+            parts[name] = cards
     text = [HEAD]
     for name in sorted(parts):
         text += ["", f"## {name}"] + [f"{parts[name][c]} {c}" for c in sorted(parts[name], key=str.lower)]

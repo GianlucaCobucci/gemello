@@ -20,7 +20,7 @@ Sito statico: tutta la ricerca gira nel browser, non serve un server.
 
 Per aggiornare un mazzo si cambia il suo file `.txt` (lista e riga `Aggiornato:`), si controlla con `node tests/mazzi.test.js` e si pubblica su `main`. Le versioni precedenti restano nella cronologia di GitHub.
 
-`docs/collezione.txt` elenca le carte degli album (solo quantità e nome inglese). Si genera dai CSV delle app di scansione, ManaBox e Dragon Shield: `python3 build_collection.py file.csv`. Ogni mazzo segna quali carte sono negli album e quali vengono usate anche da un altro mazzo. Le terre base normali si danno per possedute.
+`docs/collezione.txt` elenca le carte possedute (solo quantità e nome inglese). Si genera dai CSV delle app di scansione, ManaBox e Dragon Shield: `python3 build_collection.py file.csv`. Per le scansioni dei mazzi si usa `python3 build_collection.py --solo-nuove file.csv`, che aggiunge solo le carte non ancora presenti. Ogni mazzo dice soltanto quali carte ci sono e quali no, mai dove si trovano. Le terre base normali si danno per possedute.
 
 ## Test
 `docs/engine.js` è il motore di ricerca (nessuna dipendenza dal browser). I casi corretti a mano (Nimble Obstructionist, Counterspell, Sol Ring, Lightning Bolt, Mana Leak) sono in `tests/regression.test.js`:

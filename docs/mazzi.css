@@ -53,7 +53,6 @@
 .mz-own{display:inline-block;font-size:12px;font-weight:600;border-radius:999px;padding:1px 8px;margin-top:4px}
 .mz-own.si{background:var(--ok-bg);color:var(--ok)}
 .mz-own.no{background:#fbe3e0;color:#9a2b1c}
-.mz-own.altro{background:var(--warn-bg);color:var(--warn);border-radius:8px}
 .mz-rows .mz-own,.mz-hits .mz-own{margin:0 6px 0 2px}
 .mz-rows li{break-inside:avoid}
 .mz-have{font-size:15px}
