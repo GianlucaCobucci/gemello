@@ -31,6 +31,7 @@ Adelbert Steiner
 Adventure Awaits
 Adventurer's Airship
 Adventurer's Inn
+Aerial Extortionist
 Aerie Mystics
 Aerith Rescue Mission
 Aerith, Last Ancient
@@ -76,10 +77,12 @@ Alphinaud Leveilleur
 Alpine Grizzly
 Alrund's Epiphany
 Ambassador Laquatus
+Ambrosia Whiteheart
 Ambush Party
 Aminatou's Augury
 Amphibious Kavu
 Amrou Kithkin
+Amulet of Vigor
 An Offer You Can't Refuse
 Ana Disciple
 Ana Sanctuary
@@ -196,6 +199,8 @@ Aven Archer
 Aven Cloudchaser
 Aven Fisher
 Aven Flock
+Aven Interrupter
+Aven Mindcensor
 Aven Shrine
 Aven Smokeweaver
 Aven Squire
@@ -410,6 +415,7 @@ Breakthrough
 Breath of Darigaaz
 Breath of Life
 Breathstealer
+Breeding Pool
 Briar Patch
 Bribery
 Brilliant Halo
@@ -568,9 +574,12 @@ Cho-Arrim Bruiser
 Cho-Arrim Legate
 Cho-Manno's Blessing
 Cho-Manno, Revolutionary
+Choco, Seeker of Paradise
 Choco-Comet
+Chocobo Camp
 Chocobo Kick
 Chocobo Knights
+Chocobo Racetrack
 Choked Estuary
 Chomping Changeling
 Chord of Calling
@@ -813,6 +822,7 @@ Dawn of Hope
 Dawn's Truce
 Dawnstrider
 Daze
+Dazzling Denial
 Dazzling Theater // Prop Room
 Dead Ringers
 Deadapult
@@ -874,6 +884,7 @@ Denethor, Stone Seer
 Dense Foliage
 Deprive
 Derelor
+Derevi, Empyrial Tactician
 Descent into Avernus
 Desert Twister
 Deserted Beach
@@ -945,6 +956,7 @@ Door of Destinies
 Doors of Durin
 Dormant Volcano
 Douse
+Dovin's Veto
 Downhill Charge
 Draco
 Drag Down
@@ -1079,8 +1091,10 @@ Emblazoned Golem
 Embolden
 Emerald Dragonfly
 Emerald Medallion
+Emeria Angel
 Emet-Selch of the Third Seat
 Emet-Selch, Unsundered // Hades, Sorcerer of Eld
+Empyrean Eagle
 Enchanted Being
 Enchantment Alteration
 Encroach
@@ -1117,6 +1131,7 @@ Ertai's Trickery
 Escape Artist
 Escape from Orthanc
 Escape Routes
+Esior, Wardwing Familiar
 Esper Cormorants
 Esper Origins // Summon: Esper Maduin
 Espers to Magicite
@@ -1221,6 +1236,7 @@ Feasting Hobbit
 Feat of Resistance
 Fecundity
 Feed the Swarm
+Felidar Retreat
 Fell the Mighty
 Fell the Profane // Fell Mire
 Fellwar Stone
@@ -1310,6 +1326,7 @@ Flint Golem
 Floating Shield
 Flooded Grove
 Flooded Strand
+Floodfarm Verge
 Floodgate
 Flowering Field
 Flowering of the White Tree
@@ -1325,6 +1342,7 @@ Flowstone Surge
 Flowstone Thopter
 Flowstone Wall
 Fluctuator
+Flurry of Wings
 Flusterstorm
 Flying Carpet
 Fodder Cannon
@@ -1778,6 +1796,7 @@ Iceberg
 Ichneumon Druid
 Idolized
 Idyllic Beachfront
+Idyllic Tutor
 Ignis Scientia
 Ignite Disorder
 Ignoble Hierarch
@@ -1856,6 +1875,7 @@ Iron Tusk Elephant
 Iron-Heart Chimera
 Ironclaw Curse
 Irrigation Ditch
+Ishai, Ojutai Dragonspeaker
 Ishgard, the Holy See // Faith & Grief
 Island
 Isolated Chapel
@@ -1886,13 +1906,16 @@ Jinxed Ring
 Jolene, the Plunder Queen
 Jolrael's Centaur
 Jolrael's Favor
+Jolrael, Voice of Zhalfir
 Jolt
 Jolting Merfolk
 Joraga Warcaller
 Joshua, Phoenix's Dominant // Phoenix, Warden of Fire
 Journey to Nowhere
 Joven's Tools
+Jubilant Skybonder
 Judge Magister Gabranth
+Judge's Familiar
 Judgment Bolt
 Juju Bubble
 Jumbo Cactuar
@@ -1922,6 +1945,7 @@ Karoo Meerkat
 Karplusan Forest
 Karplusan Giant
 Kasimir the Lone Wolf
+Kastral, the Windcrested
 Kavu Aggressor
 Kavu Chameleon
 Kavu Climber
@@ -1950,6 +1974,7 @@ Key to the City
 Kibo, Uktabi Prince
 Killmonger, Ruthless Usurper
 Kindercatch
+Kindred Discovery
 King Crab
 King of the Oathbreakers
 Kingfisher
@@ -2041,6 +2066,7 @@ Leaf-Crowned Visionary
 Leap
 Learn from the Past
 Leatherback Baloth
+Ledger Shredder
 Legacy Weapon
 Legion Leadership // Legion Stronghold
 Legion Warboss
@@ -2299,6 +2325,7 @@ Mirkwood Bats
 Mirkwood Elk
 Mirkwood Spider
 Mirkwood Trapper
+Mirror Entity
 Mirror Image
 Mirror Mockery
 Mirror of Galadriel
@@ -2317,6 +2344,7 @@ Mist-Syndicate Naga
 Mistblade Shinobi
 Mister Gutsy
 Mistfolk
+Mistrise Village
 Misty Rainforest
 Mithril Coat
 Mnemonic Deluge
@@ -2371,6 +2399,7 @@ Moss Monster
 Mossdog
 Mossfire Valley
 Mosswort Bridge
+Most Decrepit Old Bird // Speak Secrets
 Mothdust Changeling
 Motivated Pony
 Mount Doom
@@ -2388,10 +2417,12 @@ Mungha Wurm
 Muraganda Petroglyphs
 Murderous Betrayal
 Murderous Rider // Swift End
+Murmuration
 Murmuring Bosk
 Muscle Burst
 Mushroom Watchdogs
 Mutable Explorer
+Mutational Advantage
 Mutavault
 Muxus, Goblin Grandee
 Muzzle
@@ -2452,6 +2483,7 @@ Nightscape Familiar
 Nightwind Glider
 Nimble Hobbit
 Nimble Mongoose
+Nimble Obstructionist
 Nimrodel Watcher
 Ninja Teen
 Ninja's Blades
@@ -2679,6 +2711,7 @@ Planeswalker's Scorn
 Plated Rootwalla
 Plated Spider
 Plea for Power
+Plumecreed Escort
 Plummet
 Poison the Waters
 Pollen Remedy
@@ -2729,6 +2762,7 @@ Proft's Eidetic Memory
 Progenitus
 Prohibit
 Prompto Argentum
+Propaganda
 Prophetic Bolt
 Prosperity
 Prosperous Innkeeper
@@ -3071,6 +3105,7 @@ Sakashima's Student
 Sakura-Tribe Elder
 Salt Marsh
 Salvage Slasher
+Salvation Swan
 Sam, Loyal Attendant
 Samite Alchemist
 Samite Archer
@@ -3167,6 +3202,7 @@ Screeching Harpy
 Scrivener
 Scroll of Isildur
 Scroll Rack
+Scute Swarm
 Scythecat Cub
 Sea Gate Restoration // Sea Gate, Reborn
 Sea Monster
@@ -3228,6 +3264,7 @@ Serra's Hymn
 Serra's Liturgy
 Seton's Desire
 Seton's Scout
+Settle the Wreckage
 Setzer, Wandering Gambler
 Sever Soul
 Sevinne's Reclamation
@@ -3459,6 +3496,7 @@ Soulcatchers' Aerie
 Soulherder
 Soulshriek
 Sowing Salt
+Spara's Headquarters
 Spark Mage
 Sparkcaster
 Spectator Seating
@@ -3534,6 +3572,7 @@ Standard Bearer
 Standing Troops
 Standstill
 Star Compass
+Starfield Vocalist
 Starlight
 Stasis
 Staunch Defenders
@@ -3765,6 +3804,7 @@ The Final Days
 The Fire Crystal
 The Gaffer
 The Gold Saucer
+The Goose Mother
 The Grey Havens
 The Lunar Whale
 The Mouth of Sauron
@@ -3906,6 +3946,7 @@ Traumatize
 Travel the Overworld
 Travel Through Caradhras
 Traveler's Cloak
+Traveling Chocobo
 Treacherous Link
 Treason of Isengard
 Treasure Cruise
@@ -4153,6 +4194,7 @@ Wall of Spears
 Wall of Swords
 Wall of Vipers
 Wall of Wonder
+Wan Shi Tong, Librarian
 Wand of Denial
 Wandering Eye
 Wandering Goblins
@@ -4163,6 +4205,7 @@ War Dance
 War of the Last Alliance
 War Room
 Warbeast of Gorgoroth
+Warden of Evos Isle
 Wargling
 Warmonger
 Warmth
