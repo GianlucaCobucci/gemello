@@ -15,7 +15,7 @@ Piano: Voja in campo al massimo al turno 3, poi attaccare. Aggressivo, senza com
 1 Elvish Visionary
 1 Taunting Elf
 1 Wood Elves
-1 Imperious Perfect
+1 Joraga Treespeaker
 1 Grand Warlord Radha
 1 Beastcaller Savant
 1 Universal Automaton
@@ -35,7 +35,7 @@ Piano: Voja in campo al massimo al turno 3, poi attaccare. Aggressivo, senza com
 1 Shalai and Hallar
 1 Elvish Warmaster
 1 Selvala, Heart of the Wilds
-1 Arwen, Weaver of Hope
+1 Elvish Mystic
 1 Marwyn, the Nurturer
 1 Eladamri, Korvecdal
 1 Elvish Champion
